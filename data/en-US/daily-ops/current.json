@@ -1,17 +1,17 @@
 {
   "enemies": "Pint-Sized Phantoms",
-  "generated_at": "2026-11-27T21:13:42.565279838Z",
+  "generated_at": "2026-11-28T19:58:21.121740393Z",
   "locale": "en-US",
-  "location": "The Burning Mine",
-  "mode": "Uplink",
+  "location": "Garrahan Mining Headquarter",
+  "mode": "Decryption",
   "mutations": [
-    "Piercing Gaze",
-    "Group Regeneration"
+    "Savage Strike",
+    "Active Camouflage"
   ],
-  "period_start": "2026-11-27T17:00:00Z",
-  "period_start_local": "2026-11-27T12:00:00-05:00",
-  "reset_at": "2026-11-28T17:00:00Z",
-  "reset_at_local": "2026-11-28T12:00:00-05:00",
+  "period_start": "2026-11-28T17:00:00Z",
+  "period_start_local": "2026-11-28T12:00:00-05:00",
+  "reset_at": "2026-11-29T17:00:00Z",
+  "reset_at_local": "2026-11-29T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

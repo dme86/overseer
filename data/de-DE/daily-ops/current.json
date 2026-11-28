@@ -1,17 +1,17 @@
 {
   "enemies": "Westentaschenphantome",
-  "generated_at": "2026-11-27T21:13:42.565279838Z",
+  "generated_at": "2026-11-28T19:58:21.121740393Z",
   "locale": "de-DE",
-  "location": "Das brennende Bergwerk",
-  "mode": "Verbindungsgerät",
+  "location": "Garrahan Mining Hauptquartier",
+  "mode": "Entschlüsselung",
   "mutations": [
-    "Tödlicher Blick",
-    "Gruppen Regeneration"
+    "Wilder Schlag",
+    "Aktive Tarnung"
   ],
-  "period_start": "2026-11-27T17:00:00Z",
-  "period_start_local": "2026-11-27T18:00:00+01:00",
-  "reset_at": "2026-11-28T17:00:00Z",
-  "reset_at_local": "2026-11-28T18:00:00+01:00",
+  "period_start": "2026-11-28T17:00:00Z",
+  "period_start_local": "2026-11-28T18:00:00+01:00",
+  "reset_at": "2026-11-29T17:00:00Z",
+  "reset_at_local": "2026-11-29T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

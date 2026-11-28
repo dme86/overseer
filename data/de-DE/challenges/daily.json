@@ -1,7 +1,7 @@
 {
   "challenges": [
     {
-      "name": "Iss Vorkriegsnahrung.",
+      "name": "Töte einen Gegner in der Ash-Heap-Region.",
       "score_reward": 250,
       "target": 5
     },
@@ -11,42 +11,42 @@
       "target": 6
     },
     {
-      "name": "Baue im Freie-Kamera-Modus eine Dekoration in einer Unterkunft.",
+      "name": "Sammle Seife.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Sammle irgendeine Nuka-Cola-Sorte.",
       "score_reward": 250,
       "target": 5
     },
     {
-      "name": "Iss ein vegetarisches Gericht.",
+      "name": "Schließe ein mutiertes öffentliches Event ab.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Stelle Munition an einer Werkbank her.",
+      "score_reward": 250,
+      "target": 50
+    },
+    {
+      "name": "Töte einen mutierten Gegner.",
       "score_reward": 250,
       "target": 10
     },
     {
-      "name": "Ernte eine Wildpflanze oder einen Pilz.",
+      "name": "Töte einen Gegner bei einem Befall, während du einem Team angehörst.",
       "score_reward": 250,
-      "target": 12
-    },
-    {
-      "name": "Töte eine Kreatur, während du in einem Team bist.",
-      "score_reward": 250,
-      "target": 10
-    },
-    {
-      "name": "Töte während eines Befalls ein Westentaschenphantom, während du einem Team angehörst.",
-      "score_reward": 250,
-      "target": 6
-    },
-    {
-      "name": "Töte während einer Routinejagd einen Gegner mit einer scharfen oder durchbohrenden Waffe.",
-      "score_reward": 250,
-      "target": 5
+      "target": 3
     }
   ],
-  "generated_at": "2026-11-27T21:13:42.565279838Z",
+  "generated_at": "2026-11-28T19:58:21.121740393Z",
   "locale": "de-DE",
-  "period_start": "2026-11-27T17:00:00Z",
-  "period_start_local": "2026-11-27T18:00:00+01:00",
-  "reset_at": "2026-11-28T17:00:00Z",
-  "reset_at_local": "2026-11-28T18:00:00+01:00",
+  "period_start": "2026-11-28T17:00:00Z",
+  "period_start_local": "2026-11-28T18:00:00+01:00",
+  "reset_at": "2026-11-29T17:00:00Z",
+  "reset_at_local": "2026-11-29T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

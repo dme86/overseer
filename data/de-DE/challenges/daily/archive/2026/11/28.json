@@ -1,0 +1,56 @@
+{
+  "challenges": [
+    {
+      "name": "Töte einen Gegner in der Ash-Heap-Region.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Sammle Seife.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Sammle irgendeine Nuka-Cola-Sorte.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Schließe ein mutiertes öffentliches Event ab.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Stelle Munition an einer Werkbank her.",
+      "score_reward": 250,
+      "target": 50
+    },
+    {
+      "name": "Töte einen mutierten Gegner.",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Töte einen Gegner bei einem Befall, während du einem Team angehörst.",
+      "score_reward": 250,
+      "target": 3
+    }
+  ],
+  "generated_at": "2026-11-28T19:58:21.121740393Z",
+  "locale": "de-DE",
+  "period_start": "2026-11-28T17:00:00Z",
+  "period_start_local": "2026-11-28T18:00:00+01:00",
+  "reset_at": "2026-11-29T17:00:00Z",
+  "reset_at_local": "2026-11-29T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}
