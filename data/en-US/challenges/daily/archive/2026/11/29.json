@@ -1,0 +1,56 @@
+{
+  "challenges": [
+    {
+      "name": "Cook Yao Guai Ribs",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Collect a Lighter, Cigarette or Cigar",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Complete an Event or Activity while in a Team",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Cripple enemy limbs",
+      "score_reward": 250,
+      "target": 6
+    },
+    {
+      "name": "Kill a Pint-Sized Phantom during an Infestation",
+      "score_reward": 250,
+      "target": 6
+    },
+    {
+      "name": "Plant a Crop in a Workshop or C.A.M.P.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Use Photomode in your own C.A.M.P.",
+      "score_reward": 250,
+      "target": null
+    }
+  ],
+  "generated_at": "2026-11-29T20:28:19.055671358Z",
+  "locale": "en-US",
+  "period_start": "2026-11-29T17:00:00Z",
+  "period_start_local": "2026-11-29T12:00:00-05:00",
+  "reset_at": "2026-11-30T17:00:00Z",
+  "reset_at_local": "2026-11-30T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Töte einen Gegner in der Ash-Heap-Region.",
+      "name": "Bereite Yao-Guai-Rippchen zu.",
       "score_reward": 250,
-      "target": 5
+      "target": null
     },
     {
       "name": "Goldstern: Schließe eine tägliche Challenge ab.",
@@ -11,42 +11,42 @@
       "target": 6
     },
     {
-      "name": "Sammle Seife.",
-      "score_reward": 250,
-      "target": 2
-    },
-    {
-      "name": "Sammle irgendeine Nuka-Cola-Sorte.",
+      "name": "Beschaffe ein Feuerzeug, eine Zigarette oder Zigarre.",
       "score_reward": 250,
       "target": 5
     },
     {
-      "name": "Schließe ein mutiertes öffentliches Event ab.",
+      "name": "Schließe ein Event oder eine Aktivität ab, während du in einem Team bist.",
       "score_reward": 250,
       "target": null
     },
     {
-      "name": "Stelle Munition an einer Werkbank her.",
+      "name": "Verkrüppelt Körperteile von Gegnern.",
       "score_reward": 250,
-      "target": 50
+      "target": 6
     },
     {
-      "name": "Töte einen mutierten Gegner.",
+      "name": "Töte ein Westentaschenphantom während eines Befalls.",
       "score_reward": 250,
-      "target": 10
+      "target": 6
     },
     {
-      "name": "Töte einen Gegner bei einem Befall, während du einem Team angehörst.",
+      "name": "Pflanze etwas in einer Werkstatt oder einem C.A.M.P. an.",
       "score_reward": 250,
-      "target": 3
+      "target": 5
+    },
+    {
+      "name": "Benutze den Fotomodus in deinem C.A.M.P.",
+      "score_reward": 250,
+      "target": null
     }
   ],
-  "generated_at": "2026-11-28T19:58:21.121740393Z",
+  "generated_at": "2026-11-29T20:28:19.055671358Z",
   "locale": "de-DE",
-  "period_start": "2026-11-28T17:00:00Z",
-  "period_start_local": "2026-11-28T18:00:00+01:00",
-  "reset_at": "2026-11-29T17:00:00Z",
-  "reset_at_local": "2026-11-29T18:00:00+01:00",
+  "period_start": "2026-11-29T17:00:00Z",
+  "period_start_local": "2026-11-29T18:00:00+01:00",
+  "reset_at": "2026-11-30T17:00:00Z",
+  "reset_at_local": "2026-11-30T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
