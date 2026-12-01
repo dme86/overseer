@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Cook Yao Guai Ribs",
+      "name": "Scrap junk to produce Aluminum",
       "score_reward": 250,
-      "target": null
+      "target": 5
     },
     {
       "name": "Gold Star: Complete a Daily Challenge",
@@ -11,42 +11,42 @@
       "target": 6
     },
     {
-      "name": "Collect a Lighter, Cigarette or Cigar",
+      "name": "Collect Mirelurk Eggs",
       "score_reward": 250,
-      "target": 5
+      "target": 3
     },
     {
-      "name": "Complete an Event or Activity while in a Team",
+      "name": "Complete a Mutated Public Event",
       "score_reward": 250,
       "target": null
     },
     {
-      "name": "Cripple enemy limbs",
+      "name": "Craft any Plushie at a Tinkerer's Bench",
       "score_reward": 250,
-      "target": 6
+      "target": null
     },
     {
-      "name": "Kill a Pint-Sized Phantom during an Infestation",
+      "name": "Kill a Mutated Enemy",
       "score_reward": 250,
-      "target": 6
+      "target": 10
     },
     {
-      "name": "Plant a Crop in a Workshop or C.A.M.P.",
+      "name": "Kill an Enemy in the Toxic Valley Region",
       "score_reward": 250,
       "target": 5
     },
     {
-      "name": "Use Photomode in your own C.A.M.P.",
+      "name": "Sell a Shotgun to an NPC vendor",
       "score_reward": 250,
       "target": null
     }
   ],
-  "generated_at": "2026-11-29T20:28:19.055671358Z",
+  "generated_at": "2026-12-01T01:55:48.083413397Z",
   "locale": "en-US",
-  "period_start": "2026-11-29T17:00:00Z",
-  "period_start_local": "2026-11-29T12:00:00-05:00",
-  "reset_at": "2026-11-30T17:00:00Z",
-  "reset_at_local": "2026-11-30T12:00:00-05:00",
+  "period_start": "2026-11-30T17:00:00Z",
+  "period_start_local": "2026-11-30T12:00:00-05:00",
+  "reset_at": "2026-12-01T17:00:00Z",
+  "reset_at_local": "2026-12-01T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
