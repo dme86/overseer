@@ -16,19 +16,19 @@
       "target": 3
     },
     {
-      "name": "Build a Decoration in a Shelter",
+      "name": "Build Anything in a Workshop or C.A.M.P.",
       "score_reward": 1000,
-      "target": 15
+      "target": 25
     },
     {
-      "name": "Buy an item from or Sell an item to another Player",
+      "name": "Collect Pre-war Food",
       "score_reward": 1000,
-      "target": 15
+      "target": 20
     },
     {
-      "name": "Collect Caps",
+      "name": "Collect any flavor of Nuka-Cola",
       "score_reward": 1000,
-      "target": 2500
+      "target": 20
     },
     {
       "name": "Complete an Event or Activity",
@@ -36,37 +36,37 @@
       "target": 3
     },
     {
-      "name": "Complete an Infestation",
+      "name": "Craft Bulk Wood",
       "score_reward": 1000,
       "target": 3
     },
     {
-      "name": "Kill The Reborn Pint-Sized Slasher",
+      "name": "Drink Nuka-Cola",
       "score_reward": 1000,
-      "target": null
+      "target": 25
     },
     {
-      "name": "Kill a Mutated Enemy",
+      "name": "Kill Insects",
       "score_reward": 1000,
       "target": 30
     },
     {
-      "name": "Kill a Pint-Sized Phantom during an Infestation",
+      "name": "Kill a Scorched",
       "score_reward": 1000,
-      "target": 20
+      "target": 30
     },
     {
-      "name": "Kill a Legendary Creature",
+      "name": "Scrap junk to produce Acid",
       "score_reward": 1000,
-      "target": 5
+      "target": 15
     }
   ],
-  "generated_at": "2026-11-24T22:23:24.707225278Z",
+  "generated_at": "2026-12-02T02:16:55.965010077Z",
   "locale": "en-US",
-  "period_start": "2026-11-24T17:00:00Z",
-  "period_start_local": "2026-11-24T12:00:00-05:00",
-  "reset_at": "2026-12-01T17:00:00Z",
-  "reset_at_local": "2026-12-01T12:00:00-05:00",
+  "period_start": "2026-12-01T17:00:00Z",
+  "period_start_local": "2026-12-01T12:00:00-05:00",
+  "reset_at": "2026-12-08T17:00:00Z",
+  "reset_at_local": "2026-12-08T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

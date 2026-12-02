@@ -1,13 +1,70 @@
 {
-  "generated_at": "2026-12-01T01:55:48.083413397Z",
+  "generated_at": "2026-12-02T02:16:55.965010077Z",
   "locale": "de-DE",
   "sale": {
     "active": false,
     "big_sale": false,
     "ends_at": "2026-12-09T17:00:00Z",
     "ends_at_local": "2026-12-09T18:00:00+01:00",
-    "inventory_complete": false,
-    "items": [],
+    "inventory_complete": true,
+    "items": [
+      {
+        "name": "Bauplan: Solarrüstung - Linker Arm",
+        "price_gold": 563
+      },
+      {
+        "name": "Bauplan: Solarrüstung - Rechter Arm",
+        "price_gold": 563
+      },
+      {
+        "name": "Bauplan: Solarrüstung - Linkes Bein",
+        "price_gold": 563
+      },
+      {
+        "name": "Bauplan: Solarrüstung - Rechtes Bein",
+        "price_gold": 563
+      },
+      {
+        "name": "Bauplan: Solarrüstung - Brustteil",
+        "price_gold": 750
+      },
+      {
+        "name": "Bauplan: Plasmawerfer (solider verlängerter Lauf)",
+        "price_gold": 113
+      },
+      {
+        "name": "Bauplan: Plasmawerfer (solider Kondensator)",
+        "price_gold": 150
+      },
+      {
+        "name": "Bauplan: Eis-Floater-Granate",
+        "price_gold": 113
+      },
+      {
+        "name": "Bauplan: Supermutanten-Röhre",
+        "price_gold": 1500
+      },
+      {
+        "name": "Bauplan: Wissenschafts-Kreidetafeln",
+        "price_gold": 750
+      },
+      {
+        "name": "Bauplan: Plasmaschneider (Kryo-Klinge)",
+        "price_gold": 150
+      },
+      {
+        "name": "Bauplan: Plasmaschneider (Flammen-Klinge)",
+        "price_gold": 150
+      },
+      {
+        "name": "Bauplan: Plasmaschneider (Schock-Klinge)",
+        "price_gold": 150
+      },
+      {
+        "name": "Bauplan: Floater-Röhre",
+        "price_gold": 1500
+      }
+    ],
     "list": 11,
     "location": "Fort Atlas",
     "starts_at": "2026-12-07T17:00:00Z",

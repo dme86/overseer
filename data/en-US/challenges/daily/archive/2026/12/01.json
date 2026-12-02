@@ -1,0 +1,56 @@
+{
+  "challenges": [
+    {
+      "name": "Drink Purified Water",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Complete an Event or Activity",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Craft or Scrap Armor",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Cripple a Human's Head",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Kill a Deathclaw",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Kill a Scorched",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Scrap junk to produce Glass",
+      "score_reward": 250,
+      "target": 10
+    }
+  ],
+  "generated_at": "2026-12-02T02:16:55.965010077Z",
+  "locale": "en-US",
+  "period_start": "2026-12-01T17:00:00Z",
+  "period_start_local": "2026-12-01T12:00:00-05:00",
+  "reset_at": "2026-12-02T17:00:00Z",
+  "reset_at_local": "2026-12-02T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

@@ -16,19 +16,19 @@
       "target": 3
     },
     {
-      "name": "Baue eine Dekoration in einer Unterkunft.",
+      "name": "Baue etwas in Werkstätten oder C.A.M.P.s.",
       "score_reward": 1000,
-      "target": 15
+      "target": 25
     },
     {
-      "name": "Von einem anderen Spieler kaufen oder an ihn verkaufen.",
+      "name": "Sammle Vorkriegsnahrung.",
       "score_reward": 1000,
-      "target": 15
+      "target": 20
     },
     {
-      "name": "Sammle Kronkorken.",
+      "name": "Sammle irgendeine Nuka-Cola-Sorte.",
       "score_reward": 1000,
-      "target": 2500
+      "target": 20
     },
     {
       "name": "Schließe ein Event oder eine Aktivität ab.",
@@ -36,37 +36,37 @@
       "target": 3
     },
     {
-      "name": "Schließe einen Befall ab.",
+      "name": "Stelle eine große Menge Holz her.",
       "score_reward": 1000,
       "target": 3
     },
     {
-      "name": "Töte die Wiedergeburt des Westentaschenschlitzers",
+      "name": "Trinke eine Nuka-Cola.",
       "score_reward": 1000,
-      "target": null
+      "target": 25
     },
     {
-      "name": "Töte einen mutierten Gegner.",
+      "name": "Töte Insekten.",
       "score_reward": 1000,
       "target": 30
     },
     {
-      "name": "Töte ein Westentaschenphantom während eines Befalls.",
+      "name": "Töte einen Verbrannten.",
       "score_reward": 1000,
-      "target": 20
+      "target": 30
     },
     {
-      "name": "Töte eine legendäre Kreatur.",
+      "name": "Verwerte Schrott, um Säure herzustellen.",
       "score_reward": 1000,
-      "target": 5
+      "target": 15
     }
   ],
-  "generated_at": "2026-11-24T22:23:24.707225278Z",
+  "generated_at": "2026-12-02T02:16:55.965010077Z",
   "locale": "de-DE",
-  "period_start": "2026-11-24T17:00:00Z",
-  "period_start_local": "2026-11-24T18:00:00+01:00",
-  "reset_at": "2026-12-01T17:00:00Z",
-  "reset_at_local": "2026-12-01T18:00:00+01:00",
+  "period_start": "2026-12-01T17:00:00Z",
+  "period_start_local": "2026-12-01T18:00:00+01:00",
+  "reset_at": "2026-12-08T17:00:00Z",
+  "reset_at_local": "2026-12-08T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
