@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Sammle Vorkriegsgeld auf.",
+      "name": "Kaue Kaugummi.",
       "score_reward": 250,
-      "target": 10
+      "target": null
     },
     {
       "name": "Goldstern: Schließe eine tägliche Challenge ab.",
@@ -11,42 +11,37 @@
       "target": 6
     },
     {
-      "name": "Sammle irgendeine Nuka-Cola-Sorte.",
+      "name": "Schließe eine tägliche Operation ab!",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Bereite Maulwurfsratten-Brocken zu.",
+      "score_reward": 250,
+      "target": 3
+    },
+    {
+      "name": "Töte eine Maulwurfsratte.",
       "score_reward": 250,
       "target": 5
     },
     {
-      "name": "Trinke eine Nuka-Cola.",
+      "name": "Töte einen Gegner mit einer Energiewaffe.",
       "score_reward": 250,
-      "target": 3
+      "target": 8
     },
     {
-      "name": "Erhalte EP.",
-      "score_reward": 250,
-      "target": 2500
-    },
-    {
-      "name": "Töte einen Mutantenhund.",
-      "score_reward": 250,
-      "target": 3
-    },
-    {
-      "name": "Töte einen Supermutanten.",
+      "name": "Verwerte Schrott, um Säure herzustellen.",
       "score_reward": 250,
       "target": 5
-    },
-    {
-      "name": "Verwerte Schrott, um Glasfaser-Optik herzustellen.",
-      "score_reward": 250,
-      "target": 3
     }
   ],
-  "generated_at": "2026-12-03T07:09:15.990806546Z",
+  "generated_at": "2026-12-03T18:50:56.150572344Z",
   "locale": "de-DE",
-  "period_start": "2026-12-02T17:00:00Z",
-  "period_start_local": "2026-12-02T18:00:00+01:00",
-  "reset_at": "2026-12-03T17:00:00Z",
-  "reset_at_local": "2026-12-03T18:00:00+01:00",
+  "period_start": "2026-12-03T17:00:00Z",
+  "period_start_local": "2026-12-03T18:00:00+01:00",
+  "reset_at": "2026-12-04T17:00:00Z",
+  "reset_at_local": "2026-12-04T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

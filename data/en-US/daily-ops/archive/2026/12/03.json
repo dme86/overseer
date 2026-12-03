@@ -1,0 +1,21 @@
+{
+  "enemies": "Super Mutants",
+  "generated_at": "2026-12-03T18:50:56.150572344Z",
+  "locale": "en-US",
+  "location": "Watoga Raider Arena",
+  "mode": "Uplink",
+  "mutations": [
+    "Piercing Gaze",
+    "Toxic Blood"
+  ],
+  "period_start": "2026-12-03T17:00:00Z",
+  "period_start_local": "2026-12-03T12:00:00-05:00",
+  "reset_at": "2026-12-04T17:00:00Z",
+  "reset_at_local": "2026-12-04T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

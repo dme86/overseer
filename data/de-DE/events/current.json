@@ -1,16 +1,7 @@
 {
-  "active": [],
-  "generated_at": "2026-12-03T07:09:15.990806546Z",
-  "locale": "de-DE",
-  "schema_version": 1,
-  "source": {
-    "provider": "Nuka Knights",
-    "url": "https://nukaknights.com/events-kalender.html"
-  },
-  "timezone": "Europe/Berlin",
-  "upcoming": [
+  "active": [
     {
-      "active": false,
+      "active": true,
       "ends_at": "2026-12-07T17:00:00Z",
       "ends_at_local": "2026-12-07T18:00:00+01:00",
       "starts_at": "2026-12-03T17:00:00Z",
@@ -22,7 +13,17 @@
       ],
       "title": "Schatzsucher und Doppelmutationen",
       "url": "https://nukaknights.com/event/6260987344018990/schatzsucher-und-doppelmutationen/"
-    },
+    }
+  ],
+  "generated_at": "2026-12-03T18:50:56.150572344Z",
+  "locale": "de-DE",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/events-kalender.html"
+  },
+  "timezone": "Europe/Berlin",
+  "upcoming": [
     {
       "active": false,
       "ends_at": "2026-12-09T17:00:00Z",

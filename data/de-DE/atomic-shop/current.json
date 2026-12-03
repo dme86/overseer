@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:09:15.990806546Z",
+  "generated_at": "2026-12-03T18:50:56.150572344Z",
   "locale": "de-DE",
   "offers": [
     {
@@ -117,15 +117,15 @@
     {
       "active": true,
       "discount_percent": 50,
-      "ends_at": "2026-12-03T17:00:00Z",
-      "ends_at_local": "2026-12-03T18:00:00+01:00",
-      "item": "Modern Fireplace",
+      "ends_at": "2026-12-04T17:00:00Z",
+      "ends_at_local": "2026-12-04T18:00:00+01:00",
+      "item": "Tickled Pink Gauss Minigun Paint",
       "offer_type": "daily",
       "price_atoms": 250,
       "price_text": "250 (50% off!)",
       "section": "",
-      "starts_at": "2026-12-02T17:00:00Z",
-      "starts_at_local": "2026-12-02T18:00:00+01:00",
+      "starts_at": "2026-12-03T17:00:00Z",
+      "starts_at_local": "2026-12-03T18:00:00+01:00",
       "subsection": "Week of December 1"
     }
   ],

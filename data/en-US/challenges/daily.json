@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Collect Pre-War Money",
+      "name": "Chew some Bubblegum",
       "score_reward": 250,
-      "target": 10
+      "target": null
     },
     {
       "name": "Gold Star: Complete a Daily Challenge",
@@ -11,42 +11,37 @@
       "target": 6
     },
     {
-      "name": "Collect any flavor of Nuka-Cola",
+      "name": "Complete a Daily Operation!",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Cook Mole Rat Chunks",
+      "score_reward": 250,
+      "target": 3
+    },
+    {
+      "name": "Kill a Mole Rat",
       "score_reward": 250,
       "target": 5
     },
     {
-      "name": "Drink Nuka-Cola",
+      "name": "Kill an Enemy with any Energy Weapon",
       "score_reward": 250,
-      "target": 3
+      "target": 8
     },
     {
-      "name": "Gain XP",
-      "score_reward": 250,
-      "target": 2500
-    },
-    {
-      "name": "Kill a Mutant Hound",
-      "score_reward": 250,
-      "target": 3
-    },
-    {
-      "name": "Kill a Super Mutant",
+      "name": "Scrap junk to produce Acid",
       "score_reward": 250,
       "target": 5
-    },
-    {
-      "name": "Scrap junk to produce Fiber Optics",
-      "score_reward": 250,
-      "target": 3
     }
   ],
-  "generated_at": "2026-12-03T07:09:15.990806546Z",
+  "generated_at": "2026-12-03T18:50:56.150572344Z",
   "locale": "en-US",
-  "period_start": "2026-12-02T17:00:00Z",
-  "period_start_local": "2026-12-02T12:00:00-05:00",
-  "reset_at": "2026-12-03T17:00:00Z",
-  "reset_at_local": "2026-12-03T12:00:00-05:00",
+  "period_start": "2026-12-03T17:00:00Z",
+  "period_start_local": "2026-12-03T12:00:00-05:00",
+  "reset_at": "2026-12-04T17:00:00Z",
+  "reset_at_local": "2026-12-04T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

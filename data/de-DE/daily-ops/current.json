@@ -1,17 +1,17 @@
 {
-  "enemies": "Verbrannte",
-  "generated_at": "2026-12-03T07:09:15.990806546Z",
+  "enemies": "Supermutanten",
+  "generated_at": "2026-12-03T18:50:56.150572344Z",
   "locale": "de-DE",
-  "location": "Garrahan Mining Hauptquartier",
-  "mode": "Entschlüsselung",
+  "location": "Watoga Raider Arena",
+  "mode": "Verbindungsgerät",
   "mutations": [
-    "Wilder Schlag",
-    "Abgehärtet"
+    "Tödlicher Blick",
+    "Giftiges Blut"
   ],
-  "period_start": "2026-12-02T17:00:00Z",
-  "period_start_local": "2026-12-02T18:00:00+01:00",
-  "reset_at": "2026-12-03T17:00:00Z",
-  "reset_at_local": "2026-12-03T18:00:00+01:00",
+  "period_start": "2026-12-03T17:00:00Z",
+  "period_start_local": "2026-12-03T18:00:00+01:00",
+  "reset_at": "2026-12-04T17:00:00Z",
+  "reset_at_local": "2026-12-04T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
