@@ -1,0 +1,56 @@
+{
+  "challenges": [
+    {
+      "name": "Sammle Vorkriegsgeld auf.",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Sammle irgendeine Nuka-Cola-Sorte.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Trinke eine Nuka-Cola.",
+      "score_reward": 250,
+      "target": 3
+    },
+    {
+      "name": "Erhalte EP.",
+      "score_reward": 250,
+      "target": 2500
+    },
+    {
+      "name": "Töte einen Mutantenhund.",
+      "score_reward": 250,
+      "target": 3
+    },
+    {
+      "name": "Töte einen Supermutanten.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Verwerte Schrott, um Glasfaser-Optik herzustellen.",
+      "score_reward": 250,
+      "target": 3
+    }
+  ],
+  "generated_at": "2026-12-03T07:09:15.990806546Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-02T17:00:00Z",
+  "period_start_local": "2026-12-02T18:00:00+01:00",
+  "reset_at": "2026-12-03T17:00:00Z",
+  "reset_at_local": "2026-12-03T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

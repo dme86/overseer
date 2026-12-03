@@ -1,76 +1,7 @@
 {
-  "generated_at": "2026-12-02T02:16:55.965010077Z",
+  "generated_at": "2026-12-03T07:09:15.990806546Z",
   "locale": "en-US",
   "schedule": [
-    {
-      "active": true,
-      "big_sale": false,
-      "ends_at": "2026-12-02T17:00:00Z",
-      "ends_at_local": "2026-12-02T12:00:00-05:00",
-      "inventory_complete": true,
-      "items": [
-        {
-          "name": "Plan: Gauntlet",
-          "price_gold": 188
-        },
-        {
-          "name": "Plan: Gauss shotgun precise stock",
-          "price_gold": 75
-        },
-        {
-          "name": "Plan: Gauss shotgun vicious receiver",
-          "price_gold": 150
-        },
-        {
-          "name": "Plan: Gauss shotgun refined receiver",
-          "price_gold": 150
-        },
-        {
-          "name": "Plan: Gauss minigun triple barrel",
-          "price_gold": 113
-        },
-        {
-          "name": "Plan: Flare",
-          "price_gold": 38
-        },
-        {
-          "name": "Plan: Brotherhood recon pocketed armor limb",
-          "price_gold": 188
-        },
-        {
-          "name": "Plan: Brotherhood recon pocketed armor torso",
-          "price_gold": 188
-        },
-        {
-          "name": "Plan: Turbo-Fert fertilizer",
-          "price_gold": 563
-        },
-        {
-          "name": "Plan: Hellstorm missile launcher",
-          "price_gold": 2000
-        },
-        {
-          "name": "Plan: Unstoppable Monster",
-          "price_gold": 1000
-        },
-        {
-          "name": "Bauplan: Cowboy Chaps",
-          "price_gold": 113
-        },
-        {
-          "name": "Plan: Cowboy Duster",
-          "price_gold": 113
-        },
-        {
-          "name": "Bauplan: Cowboy Hat",
-          "price_gold": 75
-        }
-      ],
-      "list": 10,
-      "location": "Crater",
-      "starts_at": "2026-11-30T17:00:00Z",
-      "starts_at_local": "2026-11-30T12:00:00-05:00"
-    },
     {
       "active": false,
       "big_sale": false,

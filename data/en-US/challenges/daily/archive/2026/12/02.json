@@ -1,0 +1,56 @@
+{
+  "challenges": [
+    {
+      "name": "Collect Pre-War Money",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Collect any flavor of Nuka-Cola",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Drink Nuka-Cola",
+      "score_reward": 250,
+      "target": 3
+    },
+    {
+      "name": "Gain XP",
+      "score_reward": 250,
+      "target": 2500
+    },
+    {
+      "name": "Kill a Mutant Hound",
+      "score_reward": 250,
+      "target": 3
+    },
+    {
+      "name": "Kill a Super Mutant",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Scrap junk to produce Fiber Optics",
+      "score_reward": 250,
+      "target": 3
+    }
+  ],
+  "generated_at": "2026-12-03T07:09:15.990806546Z",
+  "locale": "en-US",
+  "period_start": "2026-12-02T17:00:00Z",
+  "period_start_local": "2026-12-02T12:00:00-05:00",
+  "reset_at": "2026-12-03T17:00:00Z",
+  "reset_at_local": "2026-12-03T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

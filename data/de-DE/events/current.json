@@ -1,19 +1,6 @@
 {
-  "active": [
-    {
-      "active": true,
-      "ends_at": "2026-12-02T17:00:00Z",
-      "ends_at_local": "2026-12-02T18:00:00+01:00",
-      "starts_at": "2026-11-30T17:00:00Z",
-      "starts_at_local": "2026-11-30T18:00:00+01:00",
-      "tags": [
-        "minerva"
-      ],
-      "title": "Minerva (Liste 10)",
-      "url": "https://nukaknights.com/event/6260987344018972/minerva-liste-10/"
-    }
-  ],
-  "generated_at": "2026-12-02T02:16:55.965010077Z",
+  "active": [],
+  "generated_at": "2026-12-03T07:09:15.990806546Z",
   "locale": "de-DE",
   "schema_version": 1,
   "source": {

@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Drink Purified Water",
+      "name": "Collect Pre-War Money",
       "score_reward": 250,
-      "target": 2
+      "target": 10
     },
     {
       "name": "Gold Star: Complete a Daily Challenge",
@@ -11,42 +11,42 @@
       "target": 6
     },
     {
-      "name": "Complete an Event or Activity",
-      "score_reward": 250,
-      "target": null
-    },
-    {
-      "name": "Craft or Scrap Armor",
+      "name": "Collect any flavor of Nuka-Cola",
       "score_reward": 250,
       "target": 5
     },
     {
-      "name": "Cripple a Human's Head",
+      "name": "Drink Nuka-Cola",
       "score_reward": 250,
-      "target": 2
+      "target": 3
     },
     {
-      "name": "Kill a Deathclaw",
+      "name": "Gain XP",
       "score_reward": 250,
-      "target": null
+      "target": 2500
     },
     {
-      "name": "Kill a Scorched",
+      "name": "Kill a Mutant Hound",
       "score_reward": 250,
-      "target": 10
+      "target": 3
     },
     {
-      "name": "Scrap junk to produce Glass",
+      "name": "Kill a Super Mutant",
       "score_reward": 250,
-      "target": 10
+      "target": 5
+    },
+    {
+      "name": "Scrap junk to produce Fiber Optics",
+      "score_reward": 250,
+      "target": 3
     }
   ],
-  "generated_at": "2026-12-02T02:16:55.965010077Z",
+  "generated_at": "2026-12-03T07:09:15.990806546Z",
   "locale": "en-US",
-  "period_start": "2026-12-01T17:00:00Z",
-  "period_start_local": "2026-12-01T12:00:00-05:00",
-  "reset_at": "2026-12-02T17:00:00Z",
-  "reset_at_local": "2026-12-02T12:00:00-05:00",
+  "period_start": "2026-12-02T17:00:00Z",
+  "period_start_local": "2026-12-02T12:00:00-05:00",
+  "reset_at": "2026-12-03T17:00:00Z",
+  "reset_at_local": "2026-12-03T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
