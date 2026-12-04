@@ -1,7 +1,7 @@
 {
   "challenges": [
     {
-      "name": "Chew some Bubblegum",
+      "name": "Drink Tea",
       "score_reward": 250,
       "target": null
     },
@@ -11,37 +11,42 @@
       "target": 6
     },
     {
-      "name": "Complete a Daily Operation!",
+      "name": "Collect Caps",
+      "score_reward": 250,
+      "target": 250
+    },
+    {
+      "name": "Collect a box of InstaMash",
       "score_reward": 250,
       "target": null
     },
     {
-      "name": "Cook Mole Rat Chunks",
+      "name": "Eat a box of InstaMash",
       "score_reward": 250,
-      "target": 3
+      "target": null
     },
     {
-      "name": "Kill a Mole Rat",
+      "name": "Kill Insects",
       "score_reward": 250,
       "target": 5
     },
     {
-      "name": "Kill an Enemy with any Energy Weapon",
+      "name": "Kill an Enemy with any Shotgun",
       "score_reward": 250,
       "target": 8
     },
     {
-      "name": "Scrap junk to produce Acid",
+      "name": "Travel on foot (KM)",
       "score_reward": 250,
-      "target": 5
+      "target": 10
     }
   ],
-  "generated_at": "2026-12-03T18:50:56.150572344Z",
+  "generated_at": "2026-12-04T20:46:16.967455688Z",
   "locale": "en-US",
-  "period_start": "2026-12-03T17:00:00Z",
-  "period_start_local": "2026-12-03T12:00:00-05:00",
-  "reset_at": "2026-12-04T17:00:00Z",
-  "reset_at_local": "2026-12-04T12:00:00-05:00",
+  "period_start": "2026-12-04T17:00:00Z",
+  "period_start_local": "2026-12-04T12:00:00-05:00",
+  "reset_at": "2026-12-05T17:00:00Z",
+  "reset_at_local": "2026-12-05T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

@@ -1,0 +1,56 @@
+{
+  "challenges": [
+    {
+      "name": "Drink Tea",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Collect Caps",
+      "score_reward": 250,
+      "target": 250
+    },
+    {
+      "name": "Collect a box of InstaMash",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Eat a box of InstaMash",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Kill Insects",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Kill an Enemy with any Shotgun",
+      "score_reward": 250,
+      "target": 8
+    },
+    {
+      "name": "Travel on foot (KM)",
+      "score_reward": 250,
+      "target": 10
+    }
+  ],
+  "generated_at": "2026-12-04T20:46:16.967455688Z",
+  "locale": "en-US",
+  "period_start": "2026-12-04T17:00:00Z",
+  "period_start_local": "2026-12-04T12:00:00-05:00",
+  "reset_at": "2026-12-05T17:00:00Z",
+  "reset_at_local": "2026-12-05T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

@@ -1,17 +1,17 @@
 {
-  "enemies": "Supermutanten",
-  "generated_at": "2026-12-03T18:50:56.150572344Z",
+  "enemies": "Verbrannte",
+  "generated_at": "2026-12-04T20:46:16.967455688Z",
   "locale": "de-DE",
-  "location": "Watoga Raider Arena",
-  "mode": "Verbindungsgerät",
+  "location": "Charleston Capitol Building",
+  "mode": "Entschlüsselung",
   "mutations": [
-    "Tödlicher Blick",
-    "Giftiges Blut"
+    "Wilder Schlag",
+    "Flink + Eisige Berührung"
   ],
-  "period_start": "2026-12-03T17:00:00Z",
-  "period_start_local": "2026-12-03T18:00:00+01:00",
-  "reset_at": "2026-12-04T17:00:00Z",
-  "reset_at_local": "2026-12-04T18:00:00+01:00",
+  "period_start": "2026-12-04T17:00:00Z",
+  "period_start_local": "2026-12-04T18:00:00+01:00",
+  "reset_at": "2026-12-05T17:00:00Z",
+  "reset_at_local": "2026-12-05T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

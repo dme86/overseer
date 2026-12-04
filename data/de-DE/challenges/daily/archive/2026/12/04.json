@@ -1,0 +1,56 @@
+{
+  "challenges": [
+    {
+      "name": "Trinke Tee.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Sammle Kronkorken.",
+      "score_reward": 250,
+      "target": 250
+    },
+    {
+      "name": "Sammle eine Packung InstaPüree auf.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Iss eine Packung InstaPüree.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Töte Insekten.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Töte einen Gegner mit einer Schrotflinte.",
+      "score_reward": 250,
+      "target": 8
+    },
+    {
+      "name": "Gehe zu Fuß (km).",
+      "score_reward": 250,
+      "target": 10
+    }
+  ],
+  "generated_at": "2026-12-04T20:46:16.967455688Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-04T17:00:00Z",
+  "period_start_local": "2026-12-04T18:00:00+01:00",
+  "reset_at": "2026-12-05T17:00:00Z",
+  "reset_at_local": "2026-12-05T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

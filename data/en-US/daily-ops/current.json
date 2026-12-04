@@ -1,17 +1,17 @@
 {
-  "enemies": "Super Mutants",
-  "generated_at": "2026-12-03T18:50:56.150572344Z",
+  "enemies": "Scorched",
+  "generated_at": "2026-12-04T20:46:16.967455688Z",
   "locale": "en-US",
-  "location": "Watoga Raider Arena",
-  "mode": "Uplink",
+  "location": "Charleston Capitol Building",
+  "mode": "Decryption",
   "mutations": [
-    "Piercing Gaze",
-    "Toxic Blood"
+    "Savage Strike",
+    "Swift-Footed + Freezing Touch"
   ],
-  "period_start": "2026-12-03T17:00:00Z",
-  "period_start_local": "2026-12-03T12:00:00-05:00",
-  "reset_at": "2026-12-04T17:00:00Z",
-  "reset_at_local": "2026-12-04T12:00:00-05:00",
+  "period_start": "2026-12-04T17:00:00Z",
+  "period_start_local": "2026-12-04T12:00:00-05:00",
+  "reset_at": "2026-12-05T17:00:00Z",
+  "reset_at_local": "2026-12-05T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
