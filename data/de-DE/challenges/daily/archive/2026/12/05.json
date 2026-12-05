@@ -1,0 +1,56 @@
+{
+  "challenges": [
+    {
+      "name": "Trinke ein alkoholisches Getränk.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Sammle Stimpaks oder Chems.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Sammle eine Teddybären.",
+      "score_reward": 250,
+      "target": 3
+    },
+    {
+      "name": "Verkrüppele ein Blutadler-Bein.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Tritt mit einem anderen Spieler einem Team bei.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Töte einen Blutadler.",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Verwerte Schrott, um Holz herzustellen.",
+      "score_reward": 250,
+      "target": 10
+    }
+  ],
+  "generated_at": "2026-12-05T20:26:18.960258028Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-05T17:00:00Z",
+  "period_start_local": "2026-12-05T18:00:00+01:00",
+  "reset_at": "2026-12-06T17:00:00Z",
+  "reset_at_local": "2026-12-06T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}
