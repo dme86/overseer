@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Consume an Alcoholic Beverage",
+      "name": "Scrap junk to produce Glass",
       "score_reward": 250,
-      "target": 5
+      "target": 10
     },
     {
       "name": "Gold Star: Complete a Daily Challenge",
@@ -11,42 +11,42 @@
       "target": 6
     },
     {
-      "name": "Collect Stimpaks or Chems",
-      "score_reward": 250,
-      "target": 5
-    },
-    {
-      "name": "Collect a Teddy Bear",
-      "score_reward": 250,
-      "target": 3
-    },
-    {
-      "name": "Cripple a Blood Eagle's Leg",
-      "score_reward": 250,
-      "target": 2
-    },
-    {
-      "name": "Join a Team with another Player",
+      "name": "Complete a Daily Quest",
       "score_reward": 250,
       "target": null
     },
     {
-      "name": "Kill a Blood Eagle",
+      "name": "Craft a Grenade, Mine, or Thrown Weapon",
       "score_reward": 250,
-      "target": 10
+      "target": 5
     },
     {
-      "name": "Scrap junk to produce Wood",
+      "name": "Cripple a Mirelurk's Limb",
       "score_reward": 250,
-      "target": 10
+      "target": 2
+    },
+    {
+      "name": "Eat a box of Dandy Boy Apples",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Kill a Mirelurk",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Rank up a Perk Card",
+      "score_reward": 250,
+      "target": null
     }
   ],
-  "generated_at": "2026-12-05T20:26:18.960258028Z",
+  "generated_at": "2026-12-06T20:27:19.161024511Z",
   "locale": "en-US",
-  "period_start": "2026-12-05T17:00:00Z",
-  "period_start_local": "2026-12-05T12:00:00-05:00",
-  "reset_at": "2026-12-06T17:00:00Z",
-  "reset_at_local": "2026-12-06T12:00:00-05:00",
+  "period_start": "2026-12-06T17:00:00Z",
+  "period_start_local": "2026-12-06T12:00:00-05:00",
+  "reset_at": "2026-12-07T17:00:00Z",
+  "reset_at_local": "2026-12-07T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

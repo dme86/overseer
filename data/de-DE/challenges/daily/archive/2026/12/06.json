@@ -1,0 +1,56 @@
+{
+  "challenges": [
+    {
+      "name": "Verwerte Schrott, um Glas herzustellen.",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Schließe eine Tagesquest ab.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Stelle eine Granate, Mine oder Wurfwaffe her.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Verkrüppele ein Mirelurk-Körperteil.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Iss eine Kiste Dandy-Boy-Äpfel.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Töte einen Mirelurk.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Erhöhe den Rang einer Skill-Karte.",
+      "score_reward": 250,
+      "target": null
+    }
+  ],
+  "generated_at": "2026-12-06T20:27:19.161024511Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-06T17:00:00Z",
+  "period_start_local": "2026-12-06T18:00:00+01:00",
+  "reset_at": "2026-12-07T17:00:00Z",
+  "reset_at_local": "2026-12-07T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

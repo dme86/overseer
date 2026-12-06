@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Trinke ein alkoholisches Getränk.",
+      "name": "Verwerte Schrott, um Glas herzustellen.",
       "score_reward": 250,
-      "target": 5
+      "target": 10
     },
     {
       "name": "Goldstern: Schließe eine tägliche Challenge ab.",
@@ -11,42 +11,42 @@
       "target": 6
     },
     {
-      "name": "Sammle Stimpaks oder Chems.",
-      "score_reward": 250,
-      "target": 5
-    },
-    {
-      "name": "Sammle eine Teddybären.",
-      "score_reward": 250,
-      "target": 3
-    },
-    {
-      "name": "Verkrüppele ein Blutadler-Bein.",
-      "score_reward": 250,
-      "target": 2
-    },
-    {
-      "name": "Tritt mit einem anderen Spieler einem Team bei.",
+      "name": "Schließe eine Tagesquest ab.",
       "score_reward": 250,
       "target": null
     },
     {
-      "name": "Töte einen Blutadler.",
+      "name": "Stelle eine Granate, Mine oder Wurfwaffe her.",
       "score_reward": 250,
-      "target": 10
+      "target": 5
     },
     {
-      "name": "Verwerte Schrott, um Holz herzustellen.",
+      "name": "Verkrüppele ein Mirelurk-Körperteil.",
       "score_reward": 250,
-      "target": 10
+      "target": 2
+    },
+    {
+      "name": "Iss eine Kiste Dandy-Boy-Äpfel.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Töte einen Mirelurk.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Erhöhe den Rang einer Skill-Karte.",
+      "score_reward": 250,
+      "target": null
     }
   ],
-  "generated_at": "2026-12-05T20:26:18.960258028Z",
+  "generated_at": "2026-12-06T20:27:19.161024511Z",
   "locale": "de-DE",
-  "period_start": "2026-12-05T17:00:00Z",
-  "period_start_local": "2026-12-05T18:00:00+01:00",
-  "reset_at": "2026-12-06T17:00:00Z",
-  "reset_at_local": "2026-12-06T18:00:00+01:00",
+  "period_start": "2026-12-06T17:00:00Z",
+  "period_start_local": "2026-12-06T18:00:00+01:00",
+  "reset_at": "2026-12-07T17:00:00Z",
+  "reset_at_local": "2026-12-07T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
