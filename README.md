@@ -125,6 +125,15 @@ https://dme86.github.io/overseer/de-DE/challenges/weekly.json
 https://dme86.github.io/overseer/en-US/challenges/weekly.json
 ```
 
+Each challenge may include an optional `tips` array of `{title, url}` objects,
+extracted from its own Nuka Knights guide modal during the existing sync. Older
+feeds without this field remain compatible. The dashboard adds deterministic,
+bilingual quick tips for known challenge names (including the craftable bulk
+material rules, junk examples and farming locations), links to the source guides,
+and an explicit Challenge Navigator fallback for unknown challenges. Hover over
+the independent **?** button to preview a tip, or click/tap to keep it open.
+No AI, additional browser requests or frontend build is involved.
+
 Challenge archives use the daily or weekly reset period start, not the sync time:
 
 ```text

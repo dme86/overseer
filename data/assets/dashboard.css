@@ -7,3 +7,19 @@
 
 /* External game wiki lookups: subtle, visible and keyboard-accessible. */
 .wiki-link{text-decoration:underline;text-decoration-color:#8fa67b77;text-decoration-style:dotted;text-underline-offset:3px;overflow-wrap:anywhere}.wiki-link:hover,.wiki-link:focus-visible{color:var(--lime);text-decoration-style:solid;text-decoration-color:var(--lime)}.wiki-arrow{display:inline-block;margin-left:.3em;font:600 .85em var(--mono);color:var(--lime);opacity:.8}.inventory-item .wiki-link{min-width:0}.brief-title .wiki-arrow{font-size:.55em;vertical-align:middle}.offer h3 .wiki-link{font-weight:inherit}
+
+/* Challenge field tips: inline disclosure, no clipped popovers or touch-only gestures. */
+.challenge-row{border-bottom:1px solid var(--line)}
+.challenge-row:last-of-type{border-bottom:0}
+.challenge-main{display:flex;align-items:center;gap:8px}
+.challenge-main .challenge{flex:1;min-width:0;border-bottom:0}
+.tip-trigger{flex:none;display:grid;place-items:center;width:30px;height:30px;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--panel2);color:var(--cyan);font:700 14px var(--mono);transition:background .15s,color .15s,border-color .15s}
+.tip-trigger:hover,.tip-trigger[aria-expanded="true"]{background:#30483d;color:var(--lime);border-color:var(--lime)}
+.challenge-tip{margin:0 0 10px 24px;padding:12px 14px;border:1px solid #46594a;border-left:3px solid var(--cyan);border-radius:8px;background:#1f3029;color:var(--text);font-size:13px;overflow-wrap:anywhere}
+.challenge-tip[hidden]{display:none}
+.tip-kicker{color:var(--cyan);font:700 10px var(--mono);letter-spacing:.11em}
+.challenge-tip p{margin:6px 0 0;line-height:1.55}
+.tip-links{display:flex;flex-direction:column;align-items:flex-start;gap:5px;margin-top:8px}
+.tip-links a{font-size:12px;color:var(--lime);text-decoration:underline;text-underline-offset:3px}
+.tip-links a::after{content:" ↗";display:inline-block;margin-left:3px}
+@media (pointer:coarse){.tip-trigger{width:44px;height:44px}.challenge-tip{margin-left:0}.tip-links a{padding:7px 0}}

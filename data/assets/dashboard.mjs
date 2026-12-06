@@ -1,3 +1,4 @@
+import {challengeHint} from './challenge-tips.mjs';
 import {FEEDS, timestamp, isExpired, phase, countdown, saleFor, shopOffers, isDeal, mapSignals, wikiTarget} from './model.mjs';
 const $ = id => document.getElementById(id);
 const EN = {overview:'Overview',challenges:'Challenges',minerva:'Minerva',events:'Events',shop:'Atomic Shop',transmission:'APPALACHIA / FIELD REPORT',hero:'The wasteland at a glance.',intro:'Your daily intel, mission briefings and market signals. Everything you need before heading out.',loading:'Receiving transmission…',refresh:'Refresh data',mapKicker:'01 / GEOGRAPHIC INTEL',map:'Appalachia signal map',schematic:'SCHEMATIC',mapNote:'Approximate locations · not an in-game navigation map',dailyOps:'Daily Ops',silos:'Silos',showSilos:'Show silos',mission:'02 / MISSION BRIEF',launch:'03 / LAUNCH CONTROL',codes:'Nuke codes',objectives:'04 / OBJECTIVES',localProgress:'Your checklist is saved on this browser.',daily:'Daily challenges',weekly:'Weekly challenges',exchange:'05 / GOLD EXCHANGE',goldBullion:'Prices in gold bullion',sale:'Sale inventory',schedule:'Travel schedule',calendar:'06 / TRANSMISSIONS',timeZone:'All times in your local timezone.',market:'07 / MARKET INTEL',current:'Current',upcoming:'Upcoming',deals:'Deals / free only',unofficial:'Independent fan project. Not affiliated with Bethesda or ZeniMax.',api:'JSON API',season:'Season',resets:'Resets',activeEvents:'Active events',nextSale:'Minerva',nextReset:'Daily reset',unknown:'Not announced',offAir:'No data available',noSale:'No known sale',pending:'Inventory not published yet.',available:'Available now',next:'Next visit',bigSale:'Big sale',list:'List',enemies:'Enemies',mode:'Operation',mutations:'Mutations',expired:'Expired — awaiting sync',copy:'Copy',copied:'Copied!',copyError:'Select code manually',score:'SCORE',done:'completed',total:'SCORE in list',search:'Search items…',items:'items',noMatches:'No matching offers.',noEvents:'No upcoming or active events in the feed.',source:'Source',signal:'Select a signal on the map for details.',unmapped:'Location not mapped yet',signalOk:'Feeds loaded',signalPartial:'Partial feed availability',signalError:'Unable to receive feeds',lastChange:'Latest feed change',partial:'Some feeds could not be loaded. Unavailable data is marked below; please retry.',stale:'One or more periods have expired. Awaiting the next source synchronization.',dateUnknown:'Date not announced',silo:'Silo',openCodes:'View launch codes',openSale:'View inventory',openOps:'View mission',free:'FREE',active:'Active',ended:'Ended',noCodes:'Codes are not currently valid.',noOffers:'No published offers in this period.',offers:'offers'};
@@ -7,6 +8,7 @@ const saveStore = (key,value) => {try{localStorage.setItem(key,JSON.stringify(va
 let locale = readStore('overseer.locale', 'en-US');
 if(!['en-US','de-DE'].includes(locale)) locale='en-US';
 let data={}, failures=[], selected='ops', shopUpcoming=false, generation=0, isLoading=false;
+const pinnedTips=new Set();
 const t = name => (locale==='de-DE'?DE:EN)[name] ?? EN[name] ?? name;
 const esc = value => String(value ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const num = value => Number.isFinite(value)?new Intl.NumberFormat(locale).format(value):'—';
@@ -88,6 +90,16 @@ function renderMapDetail(signals){
  set('map-detail','<strong>'+esc(title)+'</strong>'+esc(description)+' · '+action+missingNote);
 }
 function checkKey(kind,feed){return 'overseer.check.'+locale+'.'+kind+'.'+feed.period_start;}
+function renderChallengeRow(c,i,kind,feed,checked){
+ const hint=challengeHint(c,locale), de=locale==='de-DE';
+ const key=checkKey(kind,feed)+'.'+i+'.'+c.name, id=kind+'-tip-'+i, open=pinnedTips.has(key);
+ const tipLabel=de?'Tipp anzeigen':'Show tip';
+ return '<div class="challenge-row" data-tip-key="'+esc(key)+'"><div class="challenge-main">'+
+ '<label class="challenge '+(checked?'checked':'')+'"><input type="checkbox" data-check="'+kind+'" data-index="'+i+'" '+(checked?'checked':'')+'><span class="challenge-name">'+esc(c.name)+(c.target!==null&&c.target!==undefined?' <span class="target">×'+num(c.target)+'</span>':'')+'</span><span class="reward">+'+num(c.score_reward)+'</span></label>'+
+ '<button type="button" class="tip-trigger" aria-expanded="'+open+'" aria-controls="'+id+'" aria-label="'+esc(tipLabel+': '+c.name)+'" title="'+esc(tipLabel)+'">?</button></div>'+
+ '<div class="challenge-tip" id="'+id+'" '+(open?'':'hidden')+'><div class="tip-kicker">'+esc(de?'FELD-TIPP':'FIELD TIP')+'</div><p>'+esc(hint.text)+'</p>'+
+ (hint.links.length?'<div class="tip-links">'+hint.links.map(o=>link(o.url,o.title)).join('')+'</div>':'')+'</div></div>';
+}
 function renderChallenge(kind){
  const o=data[kind], body=kind+'-body';
  if(!o){$(kind+'-count').textContent='—';set(body,empty());return;}
@@ -95,7 +107,7 @@ function renderChallenge(kind){
  const done=list.filter((v,i)=>checked.has(i)).length,total=list.reduce((n,x)=>n+(x.score_reward??0),0);
  $(kind+'-count').textContent=done+'/'+list.length;
  set(body,'<div class="time-row"><span>'+num(done)+' '+esc(t('done'))+'</span><span class="reward">'+num(total)+' '+esc(t('total'))+'</span></div><div class="progress-track" role="progressbar" aria-label="'+esc(t('done'))+'" aria-valuenow="'+done+'" aria-valuemin="0" aria-valuemax="'+list.length+'"><span style="width:'+(list.length?done/list.length*100:0)+'%"></span></div>'+
- list.map((c,i)=>'<label class="challenge '+(checked.has(i)?'checked':'')+'"><input type="checkbox" data-check="'+kind+'" data-index="'+i+'" '+(checked.has(i)?'checked':'')+'><span class="challenge-name">'+esc(c.name)+(c.target!==null&&c.target!==undefined?' <span class="target">×'+num(c.target)+'</span>':'')+'</span><span class="reward">+'+num(c.score_reward)+'</span></label>').join('')+time(t('resets'),o.reset_at)+source(o));
+ list.map((c,i)=>renderChallengeRow(c,i,kind,o,checked.has(i))).join('')+time(t('resets'),o.reset_at)+source(o));
 }
 function renderMinerva(){
  const sale=saleFor(data);
@@ -142,7 +154,7 @@ async function load(){
  if(request!==generation)return;
  data=Object.fromEntries(entries);failures=entries.filter(([,v])=>!v).map(([k])=>k);isLoading=false;$('refresh').disabled=false;render();
 }
-$('locale').addEventListener('change',()=>{locale=$('locale').value;saveStore('overseer.locale',locale);data={};failures=[];selected='ops';translate();render();load();});
+$('locale').addEventListener('change',()=>{locale=$('locale').value;pinnedTips.clear();saveStore('overseer.locale',locale);data={};failures=[];selected='ops';translate();render();load();});
 $('refresh').addEventListener('click',load);
 $('show-silos').addEventListener('change',renderMap);
 $('shop-current').addEventListener('click',()=>{shopUpcoming=false;renderShop();});
@@ -151,6 +163,36 @@ $('shop-search').addEventListener('input',renderShop);
 $('shop-deals').addEventListener('change',renderShop);
 $('map-panel').addEventListener('click',ev=>{const b=ev.target.closest('[data-marker]');if(!b)return;selected=b.dataset.marker;document.querySelectorAll('.marker').forEach(m=>{m.classList.toggle('selected',m.dataset.marker===selected);m.setAttribute('aria-pressed',String(m.dataset.marker===selected));});renderMapDetail(mapSignals(data,$('show-silos').checked));});
 $('codes-body').addEventListener('click',async ev=>{const b=ev.target.closest('[data-copy]');if(!b||b.disabled)return;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent=t('copied');}catch{b.textContent=t('copyError');}setTimeout(()=>{if(b.isConnected)b.textContent=t('copy');},1800);});
+// The help button is independent of the checkbox. Hover is a preview;
+// clicking (including touch and keyboard) pins or collapses the inline tip.
+function showTip(row,open){
+ row.querySelector('.tip-trigger').setAttribute('aria-expanded',String(open));
+ row.querySelector('.challenge-tip').hidden=!open;
+}
+$('challenges').addEventListener('pointerover',ev=>{
+ const trigger=ev.target.closest('.tip-trigger');
+ if(trigger&&ev.pointerType==='mouse')showTip(trigger.closest('.challenge-row'),true);
+});
+$('challenges').addEventListener('pointerout',ev=>{
+ const row=ev.target.closest('.challenge-row');
+ if(row&&ev.pointerType==='mouse'&&!row.contains(ev.relatedTarget)&&!row.contains(document.activeElement)&&!pinnedTips.has(row.dataset.tipKey))showTip(row,false);
+});
+$('challenges').addEventListener('click',ev=>{
+ const trigger=ev.target.closest('.tip-trigger');if(!trigger)return;
+ const row=trigger.closest('.challenge-row'), key=row.dataset.tipKey;
+ if(pinnedTips.has(key)){pinnedTips.delete(key);showTip(row,false);}
+ else {pinnedTips.add(key);showTip(row,true);}
+});
+$('challenges').addEventListener('focusout',ev=>{
+ const row=ev.target.closest('.challenge-row');
+ if(row&&!row.contains(ev.relatedTarget)&&!row.matches(':hover')&&!pinnedTips.has(row.dataset.tipKey))showTip(row,false);
+});
+$('challenges').addEventListener('keydown',ev=>{
+ const row=ev.target.closest('.challenge-row');
+ if(ev.key==='Escape'&&row&&!row.querySelector('.challenge-tip').hidden){
+  pinnedTips.delete(row.dataset.tipKey);showTip(row,false);row.querySelector('.tip-trigger').focus();
+ }
+});
 $('challenges').addEventListener('change',ev=>{
  const el=ev.target,kind=el.dataset.check;if(!kind||!data[kind])return;
  const key=checkKey(kind,data[kind]), stored=readStore(key,[]), values=new Set(Array.isArray(stored)?stored:[]), i=Number(el.dataset.index);

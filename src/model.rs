@@ -48,10 +48,18 @@ pub struct Event {
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct ChallengeTip {
+    pub title: String,
+    pub url: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Challenge {
     pub name: String,
     pub target: Option<u32>,
     pub score_reward: u32,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub tips: Vec<ChallengeTip>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]

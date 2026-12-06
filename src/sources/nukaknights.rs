@@ -9,7 +9,7 @@ use url::Url;
 use crate::config::LocaleConfig;
 use crate::http::HttpClient;
 use crate::model::{
-    Challenge, ChallengesFeed, DailyOpsFeed, Event, EventsFeed, MinervaFeed, MinervaItem,
+    Challenge, ChallengeTip, ChallengesFeed, DailyOpsFeed, Event, EventsFeed, MinervaFeed, MinervaItem,
     MinervaSale, NukaHomeFeed, NukeCodesFeed, SeasonFeed, SourceRef,
 };
 use crate::timeparse::{
@@ -193,6 +193,7 @@ fn parse_challenges(
                     name,
                     target,
                     score_reward,
+                    tips: parse_challenge_tips(&name_element, locale),
                 });
             }
         }
@@ -214,6 +215,44 @@ fn parse_challenges(
         reset_at_local: to_local_string(reset_at, locale.timezone),
         challenges,
     })
+}
+
+// Only use guide links from the challenge's own modal. The surrounding
+// markup also contains share, login, comment and image links.
+fn parse_challenge_tips(
+    name_element: &scraper::ElementRef<'_>,
+    locale: &LocaleConfig,
+) -> Vec<ChallengeTip> {
+    let selector = Selector::parse(".modal-body article h3 a[href]").expect("valid selector");
+    let Ok(base) = Url::parse(locale.nuka_home_url) else {
+        return Vec::new();
+    };
+    let mut tips: Vec<ChallengeTip> = Vec::new();
+    for anchor in name_element.select(&selector) {
+        let Some(href) = anchor.value().attr("href") else {
+            continue;
+        };
+        let Ok(mut url) = base.join(href) else {
+            continue;
+        };
+        if url.scheme() != "https"
+            || !url.username().is_empty()
+            || url.password().is_some()
+            || url.port().is_some()
+            || !matches!(url.host_str(), Some("nukaknights.com" | "www.nukaknights.com"))
+            || !(url.path().starts_with("/articles/") || url.path().starts_with("/blog/"))
+        {
+            continue;
+        }
+        let title = normalize_ws(&anchor.text().collect::<Vec<_>>().join(" "));
+        url.set_fragment(None);
+        url.set_query(None);
+        let url = url.to_string();
+        if !title.is_empty() && !tips.iter().any(|tip| tip.url == url) {
+            tips.push(ChallengeTip { title, url });
+        }
+    }
+    tips
 }
 
 fn find_challenge_root_by_heading<'a>(
@@ -969,6 +1008,57 @@ mod tests {
         assert_eq!(feed.challenges[0].name, "Kill a Gulper");
         assert_eq!(feed.challenges[0].target, Some(3));
         assert_eq!(feed.challenges[0].score_reward, 250);
+    }
+
+    #[test]
+    fn extracts_only_guide_links_from_each_challenge_modal() {
+        let document = Html::parse_document(
+            r#"
+            <div class="mod_fallout76challenges_weekly">
+              <ul><li class="list-group-item">
+                <div class="col-9">Scrap junk to produce Acid (<b>15</b>)
+                  <button>Tips</button>
+                  <div class="modal"><div class="modal-body">
+                    <article><figure><a href="/articles/ignore-image.html">image</a></figure>
+                      <h3><a href="/articles/tip-for-all-scrap-junk-challenges.html">Scrapping guide</a></h3>
+                      <a href="/articles/tip-for-all-scrap-junk-challenges.html#comments">comments</a>
+                    </article>
+                    <article><h3><a href="/articles/tip-for-all-scrap-junk-challenges.html?x=1">Duplicate</a></h3></article>
+                    <article><h3><a href="https://evil.example/articles/fake.html">Invalid host</a></h3></article>
+                    <article><h3><a href="/login">Invalid path</a></h3></article>
+                    <article><h3><a href="https://nukaknights.com/articles/another-guide.html">Another guide</a></h3></article>
+                  </div></div>
+                </div>
+                <span class="badge-secondary">1000</span>
+              </li><li class="list-group-item">
+                <div class="col-9">Kill a Scorched (<b>30</b>)</div>
+                <span class="badge-secondary">1000</span>
+              </li></ul>
+            </div>
+            "#,
+        );
+        let start = Utc.with_ymd_and_hms(2026, 12, 1, 17, 0, 0).unwrap();
+        let feed = parse_challenges(
+            &document, ".mod_fallout76challenges_weekly", locale("en-US"),
+            start,
+            SourceRef { provider: "Nuka Knights".to_string(), url: "https://nukaknights.com/en/".to_string() },
+            start, start + Duration::days(7),
+        ).unwrap();
+        assert_eq!(feed.challenges[0].name, "Scrap junk to produce Acid");
+        assert_eq!(feed.challenges[0].target, Some(15));
+        assert_eq!(feed.challenges[0].tips.len(), 2);
+        assert_eq!(feed.challenges[0].tips[0].title, "Scrapping guide");
+        assert_eq!(feed.challenges[0].tips[0].url, "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html");
+        assert!(feed.challenges[1].tips.is_empty());
+    }
+
+    #[test]
+    fn older_challenges_deserialize_without_tips() {
+        let challenge: Challenge = serde_json::from_str(
+            r#"{"name":"Kill a Scorched","target":30,"score_reward":1000}"#
+        ).unwrap();
+        assert!(challenge.tips.is_empty());
+        assert!(serde_json::to_value(challenge).unwrap().get("tips").is_none());
     }
 
     #[test]
