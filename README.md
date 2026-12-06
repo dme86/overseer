@@ -12,7 +12,22 @@ https://dme86.github.io/overseer/
 
 The root URL also hosts the interactive **Overseer Field Intelligence** dashboard. It reads the same public JSON feeds, with a schematic location map, Daily Ops, Minerva inventory and schedule, Nuke Codes, a browser-local challenge checklist, events and Atomic Shop filters. The map uses approximate location aliases, not an extracted game map; new unrecognized locations are shown by name rather than assigned invented coordinates.
 
-Dashboard assets live in `data/assets/`; no frontend build or backend is required. Preview with `python3 -m http.server 8000 -d data` and run the frontend model tests with `node --test tests/dashboard.test.mjs` (Node.js 22+). GitHub Pages publishes the dashboard together with the existing JSON endpoints.
+Dashboard assets live in `data/assets/`; no frontend build or backend is required. Preview with `python3 -m http.server 8000 -d data` and run the frontend model tests with `node --test tests/*.test.mjs` (Node.js 22+). GitHub Pages publishes the dashboard together with the existing JSON endpoints.
+
+The optional Wiki resolver runs after the main sync (`node scripts/sync-wiki.mjs data`).
+It queries the MediaWiki Action API in bounded batches (up to 35 titles, 9
+requests per run), follows redirects, rejects missing/disambiguation pages and
+requires Fallout 76 context or an explicit reviewed alias. It does not use
+the unreliable Fandom search endpoint or guess URLs. Identical titles share
+the persistent `data/wiki-cache.json`: confirmed pages are rechecked every
+30 days, misses every 3 days; entries older than 180 days are pruned. Provider
+errors pause requests for six hours without poisoning the negative cache.
+Only fresh confirmed links are published in `data/wiki-links.json`; the
+dashboard reads this optional static index and never contacts the Wiki itself.
+Unknown shop items link to the already-synced official Bethesda announcement
+(not an item-specific Wiki page); other unresolved entries remain plain text.
+The core feeds and Pages deployment continue even if Wiki enrichment fails.
+
 
 Currently supported locales:
 

@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "links": {
+    "[\"de-DE\",\"enemy\",\"überwucherte\"]": {
+      "url": "https://fallout.fandom.com/wiki/Overgrown",
+      "title": "Overgrown",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: eis-floater-granate\"]": {
+      "url": "https://fallout.fandom.com/wiki/Floater_freezer_grenade",
+      "title": "Floater freezer grenade",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: plasmaschneider (flammen-klinge)\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
+      "title": "Plasma cutter",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: plasmaschneider (kryo-klinge)\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
+      "title": "Plasma cutter",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: plasmaschneider (schock-klinge)\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
+      "title": "Plasma cutter",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: plasmawerfer (solider kondensator)\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_caster_(Fallout_76)",
+      "title": "Plasma caster (Fallout 76)",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: plasmawerfer (solider verlängerter lauf)\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_caster_(Fallout_76)",
+      "title": "Plasma caster (Fallout 76)",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: solarrüstung - brustteil\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: solarrüstung - linker arm\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: solarrüstung - linkes bein\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: solarrüstung - rechter arm\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: solarrüstung - rechtes bein\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: supermutanten-röhre\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Super_mutant_tube",
+      "title": "Plan: Super mutant tube",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: wissenschafts-kreidetafeln\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Science_chalkboards",
+      "title": "Plan: Science chalkboards",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"location\",\"das brennende bergwerk\"]": {
+      "url": "https://fallout.fandom.com/wiki/The_Burning_Mine",
+      "title": "The Burning Mine",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"enemy\",\"overgrown\"]": {
+      "url": "https://fallout.fandom.com/wiki/Overgrown",
+      "title": "Overgrown",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: floater freezer grenade\"]": {
+      "url": "https://fallout.fandom.com/wiki/Floater_freezer_grenade",
+      "title": "Floater freezer grenade",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: plasma caster true capacitor\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_caster_(Fallout_76)",
+      "title": "Plasma caster (Fallout 76)",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: plasma caster true long barrel\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_caster_(Fallout_76)",
+      "title": "Plasma caster (Fallout 76)",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: plasma cutter cryo blade\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
+      "title": "Plasma cutter",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: plasma cutter flaming blade\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
+      "title": "Plasma cutter",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: plasma cutter shock blade\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
+      "title": "Plasma cutter",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: science chalkboards\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Science_chalkboards",
+      "title": "Plan: Science chalkboards",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: solar armor chest piece\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: solar armor left arm\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: solar armor left leg\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: solar armor right arm\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: solar armor right leg\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: super mutant tube\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Super_mutant_tube",
+      "title": "Plan: Super mutant tube",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"location\",\"the burning mine\"]": {
+      "url": "https://fallout.fandom.com/wiki/The_Burning_Mine",
+      "title": "The Burning Mine",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"shop\",\"alien invader power armor paint\"]": {
+      "url": "https://fallout.fandom.com/wiki/Alien_invader_power_armor_paint",
+      "title": "Alien invader power armor paint",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"shop\",\"deathclaw helmet\"]": {
+      "url": "https://fallout.fandom.com/wiki/Deathclaw_mascot_helmet",
+      "title": "Deathclaw mascot helmet",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"shop\",\"matchstick hat\"]": {
+      "url": "https://fallout.fandom.com/wiki/Matchstick_hat",
+      "title": "Matchstick hat",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"shop\",\"tire toilet outhouse\"]": {
+      "url": "https://fallout.fandom.com/wiki/Tire_toilet_outhouse",
+      "title": "Tire toilet outhouse",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"shop\",\"two-piece pajamas\"]": {
+      "url": "https://fallout.fandom.com/wiki/Two-piece_pajamas",
+      "title": "Two-piece pajamas",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"shop\",\"union outfit\"]": {
+      "url": "https://fallout.fandom.com/wiki/Union_outfit",
+      "title": "Union outfit",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    }
+  }
+}

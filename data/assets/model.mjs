@@ -35,41 +35,27 @@ export function shopOffers(feeds, upcoming, now = Date.now()) {
 }
 export const isDeal = o => Number(o.discount_percent)>0 || o.price_atoms===0 || /\b(free|kostenlos|gratis)\b/i.test(o.price_text ?? '');
 export const normalize = value => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
-// Known, verified articles take precedence over search. Unknown feed entries always
-// get a wiki search, never a guessed article URL which may return a missing page.
-const wikiArticles = new Map([
-  ['Solar armor','Solar_armor'], ['Solarrüstung','Solar_armor'],
-  ['Plasma caster','Plasma_caster_(Fallout_76)'], ['Plasmawerfer','Plasma_caster_(Fallout_76)'],
-  ['Plasma cutter','Plasma_cutter'], ['Plasmaschneider','Plasma_cutter'],
-  ['Floater freezer grenade','Floater_freezer_grenade'], ['Eis-Floater-Granate','Floater_freezer_grenade'],
-  ['Science chalkboards','Plan: Science chalkboards'], ['Wissenschafts-Kreidetafeln','Plan: Science chalkboards'],
-  ['Super mutant tube','Plan: Super mutant tube'], ['Supermutanten-Röhre','Plan: Super mutant tube'],
-  ['Overgrown','Overgrown'], ['Überwucherte','Overgrown'],
-].map(([name,article])=>[normalize(name),article]));
-
-const wikiPlanFamilies = [
-  ['solar armor','Solar_armor'], ['solarrustung','Solar_armor'],
-  ['plasma caster','Plasma_caster_(Fallout_76)'], ['plasmawerfer','Plasma_caster_(Fallout_76)'],
-  ['plasma cutter','Plasma_cutter'], ['plasmaschneider','Plasma_cutter'],
-];
-
-export function wikiTarget(name, locale='en-US', kind='item') {
+// The CI resolver is the only authority for article URLs. No guessed URLs or
+// Special:Search fallbacks are emitted. Atomic Shop names are shared across locales.
+export function wikiKey(name,locale='en-US',kind='item') {
   if(typeof name!=='string'||!name.trim())return null;
-  const text=name.trim();
-  const isPlan=/^(?:plan|bauplan|recipe|rezept):\s*/i.test(text);
-  const title=text.replace(/^(?:plan|bauplan|recipe|rezept):\s*/i,'');
-  const key=normalize(title);
-  const family=isPlan?wikiPlanFamilies.find(([prefix])=>
-    key===prefix||key.startsWith(prefix+' ')):null;
-  const article=wikiArticles.get(key)??family?.[1];
-  const base='https://fallout.fandom.com';
-  if(article) return {url:base+'/wiki/'+encodeURIComponent(article.replaceAll(' ','_')),direct:true};
-
-  // Bethesda's Atomic Shop names are English in both of Overseer's locales.
-  // Localized names elsewhere are looked up in the corresponding language wiki.
-  const language=locale==='de-DE'&&kind!=='shop'?'/de':'';
-  const query=(kind==='shop'?'Fallout 76 ': '')+text;
-  return {url:base+language+'/wiki/Special:Search?query='+encodeURIComponent(query),direct:false};
+  return JSON.stringify([kind==='shop'?'en-US':locale,kind,name.normalize('NFKC').trim().replace(/\s+/g,' ').toLowerCase()]);
+}
+export function validWikiUrl(value) {
+  try {
+    const u=new URL(value);
+    const path=decodeURIComponent(u.pathname);
+    return u.protocol==='https:'&&u.hostname==='fallout.fandom.com'&&!u.username&&!u.password&&!u.port&&!u.search&&!u.hash&&
+      /^\/(?:de\/)?wiki\/[^/]+(?:\/[^/]+)*$/.test(path)&&!/^\/(?:de\/)?wiki\/(?:Special|Spezial|File|Datei|Category|Kategorie|Talk|Diskussion|User|Benutzer):/i.test(path);
+  }catch{return false;}
+}
+export const WIKI_TTL_MS=30*24*60*60*1000;
+export function wikiTarget(name,locale='en-US',kind='item',index=null,now=Date.now()) {
+  const key=wikiKey(name,locale,kind);
+  const target=key&&index?.schema_version===1&&index.links?.[key];
+  const checkedAt=timestamp(target?.checked_at);
+  if(!target||!Number.isFinite(checkedAt)||checkedAt>now||now-checkedAt>=WIKI_TTL_MS||!validWikiUrl(target.url))return null;
+  return {url:target.url,title:target.title};
 }
 const places = [
   [58,15,'Crater'],[63,35,'Fort Atlas'],[59,55,'Whitespring','The Whitespring Resort','Whitespring Resort'],

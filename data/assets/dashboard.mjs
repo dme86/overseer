@@ -16,11 +16,25 @@ const date = (value, withTime=false) => Number.isFinite(timestamp(value)) ? new 
 const range = o => date(o.starts_at,true)+' – '+date(o.ends_at,true);
 const safeUrl = v => {try {const u=new URL(v); return u.protocol==='https:' ? esc(u.href):null;}catch{return null;}};
 const link = (url, text) => safeUrl(url) ? '<a href="'+safeUrl(url)+'" target="_blank" rel="noopener noreferrer">'+esc(text)+'</a>' : esc(text);
-const wikiLink = (name, kind='item') => {
- const target=wikiTarget(name,locale,kind);
- if(!target)return esc(name);
- const hint=locale==='de-DE'?(target.direct?'Fallout-Wiki öffnen':'Im Fallout-Wiki suchen'):(target.direct?'Open Fallout Wiki':'Search Fallout Wiki');
- return '<a class="wiki-link" href="'+esc(target.url)+'" target="_blank" rel="noopener noreferrer" title="'+esc(hint)+'"><span>'+esc(name)+'</span><span class="wiki-arrow" aria-hidden="true">↗</span></a>';
+let wikiIndex=null;
+const wikiLink = (name, kind='item',fallback=null) => {
+ const target=wikiTarget(name,locale,kind,wikiIndex);
+ if(target){
+  const hint=locale==='de-DE'?'Geprüften Fallout-Wiki-Artikel öffnen':'Open verified Fallout Wiki article';
+  return '<a class="wiki-link" href="'+esc(target.url)+'" target="_blank" rel="noopener noreferrer" title="'+esc(hint)+'"><span>'+esc(name)+'</span><span class="wiki-arrow" aria-hidden="true">↗</span></a>';
+ }
+ // Bethesda's published monthly post is already fetched by the core sync.
+ // It is a useful, honest fallback, unlike a guessed wiki URL or dead search.
+ if(kind==='shop'&&fallback){
+  try{
+   const u=new URL(fallback);
+   if(u.protocol==='https:'&&u.hostname==='fallout.bethesda.net'&&!u.username&&!u.password&&!u.port&&/^\/[^/]+\/news\//.test(u.pathname)){
+    const hint=locale==='de-DE'?'Offizielle Atomic-Shop-Ankündigung (kein geprüfter Wiki-Artikel)':'Official Atomic Shop announcement (no verified Wiki article)';
+    return '<a class="wiki-link source-fallback" href="'+esc(u.href)+'" target="_blank" rel="noopener noreferrer" title="'+esc(hint)+'" aria-label="'+esc(name+' — '+hint)+'"><span>'+esc(name)+'</span><span class="source-fallback-label" aria-hidden="true">Bethesda</span></a>';
+   }
+  }catch{/* An invalid source must not become a link. */}
+ }
+ return esc(name);
 };
 const source = o => o?.source ? '<div class="source">'+esc(t('source'))+': '+link(o.source.url,o.source.provider)+'</div>':'';
 const empty = (msg=t('offAir')) => '<p class="empty">'+esc(msg)+'</p>';
@@ -130,13 +144,13 @@ function renderShop(){
  $('shop-current').classList.toggle('active',!shopUpcoming);$('shop-current').setAttribute('aria-pressed',String(!shopUpcoming));
  $('shop-upcoming').classList.toggle('active',shopUpcoming);$('shop-upcoming').setAttribute('aria-pressed',String(shopUpcoming));
  const q=$('shop-search').value.trim().toLocaleLowerCase(locale);
+ const feed=(shopUpcoming?data.upcoming:data.shop);
  const all=shopOffers(data,shopUpcoming), offers=all.filter(o=>(!q||o.item?.toLocaleLowerCase(locale).includes(q))&&(!$('shop-deals').checked||isDeal(o)));
  $('shop-count').textContent=num(offers.length)+' / '+num(all.length)+' '+t('offers');
  set('shop-body',offers.length?offers.map(o=>{
   const free=o.price_atoms===0||/\b(free|kostenlos|gratis)\b/i.test(o.price_text??'');
-  return '<article class="offer"><div class="offer-top">'+chip(o.offer_type??'','neutral')+(o.discount_percent?chip('−'+o.discount_percent+'%','gold-chip'):'')+'</div><h3>'+wikiLink(o.item,'shop')+'</h3><div><span class="price '+(free?'free':'')+'">'+esc(free?t('free'):Number.isFinite(o.price_atoms)?num(o.price_atoms)+' ATOMS':o.price_text||'—')+'</span><div class="tiny">'+esc(shopUpcoming?date(o.starts_at,true):date(o.ends_at,true))+'</div></div></article>';
+  return '<article class="offer"><div class="offer-top">'+chip(o.offer_type??'','neutral')+(o.discount_percent?chip('−'+o.discount_percent+'%','gold-chip'):'')+'</div><h3>'+wikiLink(o.item,'shop',feed?.source?.url)+'</h3><div><span class="price '+(free?'free':'')+'">'+esc(free?t('free'):Number.isFinite(o.price_atoms)?num(o.price_atoms)+' ATOMS':o.price_text||'—')+'</span><div class="tiny">'+esc(shopUpcoming?date(o.starts_at,true):date(o.ends_at,true))+'</div></div></article>';
  }).join(''):empty(!data.shop&&!data.upcoming?t('offAir'):all.length?t('noMatches'):t('noOffers')));
- const feed=(shopUpcoming?data.upcoming:data.shop);
  if(feed?.source){$('shop-body').insertAdjacentHTML('beforeend','<div class="source" style="grid-column:1/-1">'+esc(t('source'))+': '+link(feed.source.url,feed.source.provider)+'</div>');}
 }
 function tick(){
@@ -148,10 +162,13 @@ function render(){
 async function load(){
  const request=++generation, requestedLocale=locale;
  isLoading=true;$('refresh').disabled=true;renderStatus();
+ const wikiRequest=fetch('./wiki-links.json',{cache:'no-cache'}).then(async r=>r.ok?await r.json():null).catch(()=>null);
  const entries=await Promise.all(Object.entries(FEEDS).map(async ([name,path])=>{
   try{const response=await fetch('./'+requestedLocale+'/'+path,{cache:'no-cache'});if(!response.ok)throw Error(response.status);const json=await response.json();if(json.locale!==requestedLocale||json.schema_version!==1)throw Error('Schema or locale mismatch');return [name,json];}catch{return [name,null];}
  }));
+ const loadedWiki=await wikiRequest;
  if(request!==generation)return;
+ wikiIndex=loadedWiki?.schema_version===1?loadedWiki:null;
  data=Object.fromEntries(entries);failures=entries.filter(([,v])=>!v).map(([k])=>k);isLoading=false;$('refresh').disabled=false;render();
 }
 $('locale').addEventListener('change',()=>{locale=$('locale').value;pinnedTips.clear();saveStore('overseer.locale',locale);data={};failures=[];selected='ops';translate();render();load();});

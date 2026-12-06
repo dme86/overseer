@@ -23,3 +23,7 @@
 .tip-links a{font-size:12px;color:var(--lime);text-decoration:underline;text-underline-offset:3px}
 .tip-links a::after{content:" ↗";display:inline-block;margin-left:3px}
 @media (pointer:coarse){.tip-trigger{width:44px;height:44px}.challenge-tip{margin-left:0}.tip-links a{padding:7px 0}}
+
+/* Explicitly distinguish official shop listings from verified wiki articles. */
+.source-fallback-label{display:inline-block;margin-left:4px;padding:1px 5px;border:1px solid var(--line);border-radius:4px;color:var(--muted);font:10px/1.45 var(--mono);letter-spacing:.02em;white-space:nowrap;vertical-align:middle}
+.source-fallback:hover .source-fallback-label{color:var(--lime);border-color:var(--lime)}

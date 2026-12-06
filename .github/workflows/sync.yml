@@ -19,7 +19,8 @@ on:
       - "src/**"
       - "data/index.html"
       - "data/assets/**"
-      - "tests/dashboard.test.mjs"
+      - "tests/*.test.mjs"
+      - "scripts/**"
       - ".github/workflows/sync.yml"
 
 concurrency:
@@ -53,13 +54,16 @@ jobs:
 
       - name: Test dashboard
         if: github.event_name == 'push'
-        run: node --test tests/dashboard.test.mjs
+        run: node --test tests/*.test.mjs
 
       - name: Build
         run: cargo build --release
 
       - name: Sync sources
         run: ./target/release/overseer sync --data-dir data
+
+      - name: Resolve and cache Wiki links
+        run: node scripts/sync-wiki.mjs data
 
       - name: Commit changed data
         shell: bash
