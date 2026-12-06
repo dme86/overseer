@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync,readdirSync} from 'node:fs';
-import {FEEDS,position,phase,saleFor,shopOffers,isDeal,countdown,mapSignals} from '../data/assets/model.mjs';
+import {FEEDS,position,phase,saleFor,shopOffers,isDeal,countdown,mapSignals,wikiTarget} from '../data/assets/model.mjs';
 const date = Date.parse('2026-12-06T22:00:00Z');
 const testFeed = {starts_at:'2026-12-07T17:00:00Z',ends_at:'2026-12-09T17:00:00Z',active:false,location:'Fort Atlas'};
 test('time boundaries change announced visits to active and then ended',()=>{
@@ -49,4 +49,19 @@ test('unmapped signals are explicit and expired ops do not retain a pin',()=>{
  assert.equal(mapSignals(f,false,date)[0].point,null);
  assert.equal(mapSignals(f,false,date)[1].name,'Fort Atlas');
  assert.equal(mapSignals(f,false,Date.parse(ops.reset_at)).some(s=>s.id==='ops'),false);
+});
+
+test('wiki links resolve known articles and automatically search unknown entries',()=>{
+ const solar=wikiTarget('Plan: Solar armor left arm');
+ assert.equal(solar.direct,true);
+ assert.equal(solar.url,'https://fallout.fandom.com/wiki/Solar_armor');
+ assert.deepEqual(wikiTarget('Bauplan: Solarrüstung - Brustteil','de-DE'),solar);
+ assert.equal(wikiTarget('Plan: Plasma caster true long barrel').direct,true);
+ const future=wikiTarget('Plan: An unseen & new item');
+ assert.equal(future.direct,false);
+ assert.equal(new URL(future.url).searchParams.get('query'),'Plan: An unseen & new item');
+ assert.equal(new URL(wikiTarget('Bauplan: Neu & unbekannt','de-DE').url).pathname,'/de/wiki/Special:Search');
+ assert.equal(new URL(wikiTarget('Deathclaw Helmet','de-DE','shop').url).searchParams.get('query'),'Fallout 76 Deathclaw Helmet');
+ assert.equal(new URL(wikiTarget('https://evil.example/?x=<script>','en-US').url).hostname,'fallout.fandom.com');
+ assert.equal(wikiTarget(''),null);
 });
