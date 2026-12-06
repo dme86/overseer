@@ -3,7 +3,13 @@
     {
       "name": "Scrap junk to produce Glass",
       "score_reward": 250,
-      "target": 10
+      "target": 10,
+      "tips": [
+        {
+          "title": "Tip for all Scrap Junk Challenges",
+          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
+        }
+      ]
     },
     {
       "name": "Gold Star: Complete a Daily Challenge",
@@ -28,7 +34,13 @@
     {
       "name": "Eat a box of Dandy Boy Apples",
       "score_reward": 250,
-      "target": null
+      "target": null,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
     },
     {
       "name": "Kill a Mirelurk",
@@ -41,7 +53,7 @@
       "target": null
     }
   ],
-  "generated_at": "2026-12-06T20:27:19.161024511Z",
+  "generated_at": "2026-12-06T23:17:47.061828399Z",
   "locale": "en-US",
   "period_start": "2026-12-06T17:00:00Z",
   "period_start_local": "2026-12-06T12:00:00-05:00",

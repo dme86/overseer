@@ -23,7 +23,13 @@
     {
       "name": "Sammle Vorkriegsnahrung.",
       "score_reward": 1000,
-      "target": 20
+      "target": 20,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
     },
     {
       "name": "Sammle irgendeine Nuka-Cola-Sorte.",
@@ -38,7 +44,13 @@
     {
       "name": "Stelle eine große Menge Holz her.",
       "score_reward": 1000,
-      "target": 3
+      "target": 3,
+      "tips": [
+        {
+          "title": "Tipp für alle Verwerte Schrott Challenges",
+          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
+        }
+      ]
     },
     {
       "name": "Trinke eine Nuka-Cola.",
@@ -48,7 +60,21 @@
     {
       "name": "Töte Insekten.",
       "score_reward": 1000,
-      "target": 30
+      "target": 30,
+      "tips": [
+        {
+          "title": "Stechflügler Orte inkl Karte in Burning Springs & Appalachia",
+          "url": "https://nukaknights.com/blog/stechfluegler-orte-inkl-karte-in-burning-springs-and-appalachia.html"
+        },
+        {
+          "title": "Insekten: Alle 100% Chance Spawn Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/insekten-alle-100-chance-spawn-orte-inkl-karte.html"
+        },
+        {
+          "title": "Honigbestien: An diesen Orten und Events findet ihr sie",
+          "url": "https://nukaknights.com/blog/honigbestien-an-diesen-orten-und-events-findet-ihr-sie.html"
+        }
+      ]
     },
     {
       "name": "Töte einen Verbrannten.",
@@ -58,10 +84,16 @@
     {
       "name": "Verwerte Schrott, um Säure herzustellen.",
       "score_reward": 1000,
-      "target": 15
+      "target": 15,
+      "tips": [
+        {
+          "title": "Tipp für alle Verwerte Schrott Challenges",
+          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-02T02:16:55.965010077Z",
+  "generated_at": "2026-12-06T23:17:47.061828399Z",
   "locale": "de-DE",
   "period_start": "2026-12-01T17:00:00Z",
   "period_start_local": "2026-12-01T18:00:00+01:00",

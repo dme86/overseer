@@ -23,7 +23,13 @@
     {
       "name": "Collect Pre-war Food",
       "score_reward": 1000,
-      "target": 20
+      "target": 20,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
     },
     {
       "name": "Collect any flavor of Nuka-Cola",
@@ -38,7 +44,13 @@
     {
       "name": "Craft Bulk Wood",
       "score_reward": 1000,
-      "target": 3
+      "target": 3,
+      "tips": [
+        {
+          "title": "Tip for all Scrap Junk Challenges",
+          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
+        }
+      ]
     },
     {
       "name": "Drink Nuka-Cola",
@@ -48,7 +60,21 @@
     {
       "name": "Kill Insects",
       "score_reward": 1000,
-      "target": 30
+      "target": 30,
+      "tips": [
+        {
+          "title": "Stingwing Locations incl Map in Burning Springs & Appalachia",
+          "url": "https://nukaknights.com/articles/stingwing-locations-incl-map-in-burning-springs-and-appalachia.html"
+        },
+        {
+          "title": "Insects: All 100% Chance Spawn Locations incl Map",
+          "url": "https://nukaknights.com/articles/insects-all-100-chance-spawn-locations-incl-map.html"
+        },
+        {
+          "title": "Honey beasts: Find them on these locations and events",
+          "url": "https://nukaknights.com/articles/honey-beasts-find-them-on-these-locations-and-events.html"
+        }
+      ]
     },
     {
       "name": "Kill a Scorched",
@@ -58,10 +84,16 @@
     {
       "name": "Scrap junk to produce Acid",
       "score_reward": 1000,
-      "target": 15
+      "target": 15,
+      "tips": [
+        {
+          "title": "Tip for all Scrap Junk Challenges",
+          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-02T02:16:55.965010077Z",
+  "generated_at": "2026-12-06T23:17:47.061828399Z",
   "locale": "en-US",
   "period_start": "2026-12-01T17:00:00Z",
   "period_start_local": "2026-12-01T12:00:00-05:00",

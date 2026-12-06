@@ -3,7 +3,13 @@
     {
       "name": "Verwerte Schrott, um Glas herzustellen.",
       "score_reward": 250,
-      "target": 10
+      "target": 10,
+      "tips": [
+        {
+          "title": "Tipp für alle Verwerte Schrott Challenges",
+          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
+        }
+      ]
     },
     {
       "name": "Goldstern: Schließe eine tägliche Challenge ab.",
@@ -28,7 +34,13 @@
     {
       "name": "Iss eine Kiste Dandy-Boy-Äpfel.",
       "score_reward": 250,
-      "target": null
+      "target": null,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
     },
     {
       "name": "Töte einen Mirelurk.",
@@ -41,7 +53,7 @@
       "target": null
     }
   ],
-  "generated_at": "2026-12-06T20:27:19.161024511Z",
+  "generated_at": "2026-12-06T23:17:47.061828399Z",
   "locale": "de-DE",
   "period_start": "2026-12-06T17:00:00Z",
   "period_start_local": "2026-12-06T18:00:00+01:00",
