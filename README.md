@@ -10,6 +10,10 @@ No authentication, API key or backend is required.
 https://dme86.github.io/overseer/
 ```
 
+The root URL also hosts the interactive **Overseer Field Intelligence** dashboard. It reads the same public JSON feeds, with a schematic location map, Daily Ops, Minerva inventory and schedule, Nuke Codes, a browser-local challenge checklist, events and Atomic Shop filters. The map uses approximate location aliases, not an extracted game map; new unrecognized locations are shown by name rather than assigned invented coordinates.
+
+Dashboard assets live in `data/assets/`; no frontend build or backend is required. Preview with `python3 -m http.server 8000 -d data` and run the frontend model tests with `node --test tests/dashboard.test.mjs` (Node.js 22+). GitHub Pages publishes the dashboard together with the existing JSON endpoints.
+
 Currently supported locales:
 
 - `de-DE`

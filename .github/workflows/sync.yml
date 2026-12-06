@@ -17,6 +17,9 @@ on:
       - "Cargo.toml"
       - "Cargo.lock"
       - "src/**"
+      - "data/index.html"
+      - "data/assets/**"
+      - "tests/dashboard.test.mjs"
       - ".github/workflows/sync.yml"
 
 concurrency:
@@ -47,6 +50,10 @@ jobs:
       - name: Test
         if: github.event_name == 'push'
         run: cargo test
+
+      - name: Test dashboard
+        if: github.event_name == 'push'
+        run: node --test tests/dashboard.test.mjs
 
       - name: Build
         run: cargo build --release

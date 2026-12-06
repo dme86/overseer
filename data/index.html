@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131a17">
+  <meta name="description" content="Overseer — the independent Fallout 76 field intelligence dashboard. Daily Ops, challenges, Minerva, events and Atomic Shop.">
+  <title>Overseer | Appalachia Field Intelligence</title>
+  <link rel="icon" href="assets/overseer.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/dashboard.css">
+  <script type="module" src="assets/dashboard.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="topbar wrap">
+      <a class="brand" href="./" aria-label="Overseer home"><img src="assets/overseer.svg" width="38" height="38" alt=""><span>OVERSEER<span class="brand-small">FIELD INTELLIGENCE / 76</span></span></a>
+      <nav aria-label="Sections">
+        <a href="#overview" data-i="overview">Overview</a><a href="#challenges" data-i="challenges">Challenges</a><a href="#minerva" data-i="minerva">Minerva</a><a href="#events" data-i="events">Events</a><a href="#shop" data-i="shop">Atomic Shop</a>
+      </nav>
+      <div class="top-actions">
+        <a class="icon-link" href="https://github.com/dme86/overseer" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.82c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.8-1.33-3.8-1.33-.5-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.7 2.64 1.21 3.28.93.1-.73.39-1.21.71-1.49-2.5-.28-5.13-1.25-5.13-5.59 0-1.23.44-2.23 1.15-3.02-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.53.23 2.67.11 2.95.72.79 1.15 1.79 1.15 3.02 0 4.35-2.64 5.31-5.15 5.59.4.35.76 1.04.76 2.1v3.08c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></svg></a>
+        <label class="sr-only" for="locale">Language</label><select id="locale"><option value="en-US">EN</option><option value="de-DE">DE</option></select>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section id="overview" class="hero">
+      <div class="hero-copy"><div class="eyebrow"><span class="pulse-dot"></span><span data-i="transmission">APPALACHIA / FIELD REPORT</span></div><h1 data-i="hero">The wasteland<br>at a glance<span class="accent">.</span></h1><p data-i="intro">Your daily intel, mission briefings and market signals. Everything you need before heading out.</p></div>
+      <div class="hero-meta"><div class="statusline" id="status" role="status"><span class="pulse-dot"></span><span data-i="loading">Receiving transmission…</span></div><div class="tiny" id="updated">—</div><button id="refresh" class="ghost" type="button"><span aria-hidden="true">↻</span> <span data-i="refresh">Refresh data</span></button></div>
+    </section>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <section class="metrics" id="metrics" aria-label="Summary"><div class="metric skeleton"></div><div class="metric skeleton"></div><div class="metric skeleton"></div><div class="metric skeleton"></div></section>
+    <div class="field-grid">
+      <section class="panel map-panel" id="map-panel" aria-labelledby="map-title">
+        <header class="panel-head"><div><div class="eyebrow" data-i="mapKicker">01 / GEOGRAPHIC INTEL</div><h2 id="map-title" data-i="map">Appalachia signal map</h2></div><span class="chip neutral" data-i="schematic">SCHEMATIC</span></header>
+        <div class="map-area"><img src="assets/terrain.svg" alt="" class="terrain"><div class="map-compass" aria-hidden="true"><b>N</b><span>↑</span></div><div id="markers" class="markers"></div><div class="map-caption"><span data-i="mapNote">Approximate locations · not an in-game navigation map</span></div></div>
+        <div class="map-bottom"><div class="legend"><span><i class="legend-dot ops"></i><span data-i="dailyOps">Daily Ops</span></span><span><i class="legend-dot gold"></i><span data-i="minerva">Minerva</span></span><span><i class="legend-dot silo"></i><span data-i="silos">Silos</span></span></div><label class="switch"><input type="checkbox" id="show-silos" checked> <span data-i="showSilos">Show silos</span></label></div>
+        <div id="map-detail" class="map-detail" aria-live="polite"></div>
+      </section>
+      <div class="field-side">
+        <section class="panel ops-panel" id="ops"><header class="panel-head"><div><div class="eyebrow" data-i="mission">02 / MISSION BRIEF</div><h2 data-i="dailyOps">Daily Ops</h2></div><span class="section-icon" aria-hidden="true">⌖</span></header><div id="ops-body" class="panel-body"></div></section>
+        <section class="panel codes-panel" id="codes"><header class="panel-head"><div><div class="eyebrow" data-i="launch">03 / LAUNCH CONTROL</div><h2 data-i="codes">Nuke codes</h2></div><span class="section-icon" aria-hidden="true">◈</span></header><div id="codes-body" class="panel-body"></div></section>
+      </div>
+    </div>
+    <section class="section" id="challenges"><div class="section-heading"><div><div class="eyebrow" data-i="objectives">04 / OBJECTIVES</div><h2 data-i="challenges">Challenges</h2></div><span class="hint" data-i="localProgress">Your checklist is saved on this browser.</span></div><div class="two-col"><section class="panel" id="daily"><header class="panel-head"><h3 data-i="daily">Daily challenges</h3><span class="chip" id="daily-count">—</span></header><div id="daily-body" class="panel-body"></div></section><section class="panel" id="weekly"><header class="panel-head"><h3 data-i="weekly">Weekly challenges</h3><span class="chip" id="weekly-count">—</span></header><div id="weekly-body" class="panel-body"></div></section></div></section>
+    <section class="section" id="minerva"><div class="section-heading"><div><div class="eyebrow" data-i="exchange">05 / GOLD EXCHANGE</div><h2 data-i="minerva">Minerva</h2></div><span class="hint" data-i="goldBullion">Prices in gold bullion</span></div><div class="two-col minerva-grid"><section class="panel"><header class="panel-head"><div><h3 id="minerva-title" data-i="sale">Sale inventory</h3><p class="tiny" id="minerva-date"></p></div><span id="minerva-state" class="chip gold-chip">—</span></header><div id="minerva-body" class="panel-body"></div></section><section class="panel"><header class="panel-head"><h3 data-i="schedule">Travel schedule</h3></header><div id="schedule-body" class="panel-body"></div></section></div></section>
+    <section class="section" id="events"><div class="section-heading"><div><div class="eyebrow" data-i="calendar">06 / TRANSMISSIONS</div><h2 data-i="events">Events</h2></div><span class="hint" data-i="timeZone">All times in your local timezone.</span></div><div id="events-body" class="event-grid"></div></section>
+    <section class="section" id="shop"><div class="section-heading"><div><div class="eyebrow" data-i="market">07 / MARKET INTEL</div><h2 data-i="shop">Atomic Shop</h2></div><span id="shop-count" class="hint">—</span></div><div class="panel"><div class="panel-head controls"><div class="tabs" aria-label="Offer period"><button class="tab active" id="shop-current" aria-pressed="true" data-i="current">Current</button><button class="tab" id="shop-upcoming" aria-pressed="false" data-i="upcoming">Upcoming</button></div><label class="sr-only" for="shop-search">Search items</label><input id="shop-search" type="search" placeholder="Search items…"><label class="switch"><input id="shop-deals" type="checkbox"> <span data-i="deals">Deals / free only</span></label></div><div id="shop-body" class="shop-grid"></div></div></section>
+    <footer><div><a class="brand foot-brand" href="./"><img src="assets/overseer.svg" width="29" height="29" alt="">OVERSEER</a><p data-i="unofficial">Independent fan project. Not affiliated with Bethesda or ZeniMax.</p></div><div class="footer-links"><a href="./index.json" data-i="api">JSON API</a><a href="https://github.com/dme86/overseer">GitHub</a><a href="https://nukaknights.com/">Nuka Knights</a><a href="https://fallout.bethesda.net/">Bethesda</a></div></footer>
+  </main>
+  <noscript><p class="wrap">JavaScript is required for this dashboard. <a href="index.json">Open the JSON API instead.</a></p></noscript>
+</body>
+</html>
