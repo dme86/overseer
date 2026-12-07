@@ -9,6 +9,10 @@ on:
     - cron: "17 12 * * *"
       timezone: "America/New_York"
 
+    # Weekly nuke code reset, shortly after Thursday 20:00 Eastern
+    - cron: "17 20 * * 4"
+      timezone: "America/New_York"
+
   workflow_dispatch:
 
   push:
