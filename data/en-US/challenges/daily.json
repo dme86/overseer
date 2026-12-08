@@ -1,13 +1,24 @@
 {
   "challenges": [
     {
-      "name": "Scrap Pre-War Money",
+      "name": "Harvest a Firecap",
       "score_reward": 250,
       "target": 5,
       "tips": [
         {
-          "title": "Pleasant Valley Claim Tickets: Best Pre-War Money Method",
-          "url": "https://nukaknights.com/articles/pleasant-valley-claim-tickets-best-pre-war-money-method-datamining.html"
+          "title": "Mini Season: Love Hurts (February 2026)",
+          "url": "https://nukaknights.com/articles/mini-season-love-hurts-february-2026.html"
+        }
+      ]
+    },
+    {
+      "name": "Scrap junk to produce Adhesive",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Tip for all Scrap Junk Challenges",
+          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
         }
       ]
     },
@@ -17,7 +28,7 @@
       "target": 6
     },
     {
-      "name": "Collect a can of Cajun Rice & Beans",
+      "name": "Collect a block of Vegetarian Ham",
       "score_reward": 250,
       "target": 2,
       "tips": [
@@ -28,12 +39,12 @@
       ]
     },
     {
-      "name": "Drink Tea",
+      "name": "Eat a Vegetable",
       "score_reward": 250,
-      "target": null
+      "target": 10
     },
     {
-      "name": "Eat a can of Cajun Rice & Beans",
+      "name": "Eat a block of Vegetarian Ham",
       "score_reward": 250,
       "target": null,
       "tips": [
@@ -44,33 +55,33 @@
       ]
     },
     {
-      "name": "Kill a Canine",
+      "name": "Kill a Brahmin",
       "score_reward": 250,
-      "target": 5
+      "target": 2
     },
     {
-      "name": "Kill a Cultist",
+      "name": "Kill a Mole Miner",
       "score_reward": 250,
       "target": 10,
       "tips": [
         {
-          "title": "Cultist Spawns: All Locations incl Map",
-          "url": "https://nukaknights.com/articles/cultist-spawns-all-locations-incl-map.html"
+          "title": "Mole Miner Spawns: All Locations incl Map",
+          "url": "https://nukaknights.com/articles/mole-miner-spawns-all-locations-incl-map.html"
         }
       ]
     },
     {
-      "name": "Use Photomode in a Teammate's C.A.M.P.",
+      "name": "Plant a Crop in a Workshop or C.A.M.P.",
       "score_reward": 250,
-      "target": null
+      "target": 5
     }
   ],
-  "generated_at": "2026-12-08T01:56:46.278762749Z",
+  "generated_at": "2026-12-08T18:16:20.475315062Z",
   "locale": "en-US",
-  "period_start": "2026-12-07T17:00:00Z",
-  "period_start_local": "2026-12-07T12:00:00-05:00",
-  "reset_at": "2026-12-08T17:00:00Z",
-  "reset_at_local": "2026-12-08T12:00:00-05:00",
+  "period_start": "2026-12-08T17:00:00Z",
+  "period_start_local": "2026-12-08T12:00:00-05:00",
+  "reset_at": "2026-12-09T17:00:00Z",
+  "reset_at_local": "2026-12-09T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

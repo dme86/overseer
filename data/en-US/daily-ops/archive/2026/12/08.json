@@ -1,0 +1,21 @@
+{
+  "enemies": "Super Mutants",
+  "generated_at": "2026-12-08T18:16:20.475315062Z",
+  "locale": "en-US",
+  "location": "Watoga Raider Arena",
+  "mode": "Decryption",
+  "mutations": [
+    "Savage Strike",
+    "Volatile"
+  ],
+  "period_start": "2026-12-08T17:00:00Z",
+  "period_start_local": "2026-12-08T12:00:00-05:00",
+  "reset_at": "2026-12-09T17:00:00Z",
+  "reset_at_local": "2026-12-09T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

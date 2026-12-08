@@ -1,0 +1,91 @@
+{
+  "challenges": [
+    {
+      "name": "Ernte einen Feuerhut.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Mini Saison: Liebe tut weh (Februar 2026)",
+          "url": "https://nukaknights.com/blog/mini-saison-liebe-tut-weh-februar-2026.html"
+        }
+      ]
+    },
+    {
+      "name": "Verwerte Schrott, um Kleber herzustellen.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Tipp für alle Verwerte Schrott Challenges",
+          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
+        }
+      ]
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Sammle einen Block vegetarischen Schinken auf.",
+      "score_reward": 250,
+      "target": 2,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Iss ein Gemüse.",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Iss einen Block vegetarischen Schinken.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte ein Brahmin.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Töten einen Grubenhauer.",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Grubenhauer Spawns: Alle Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/grubenhauer-spawns-alle-orte-inkl-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Pflanze etwas in einer Werkstatt oder einem C.A.M.P. an.",
+      "score_reward": 250,
+      "target": 5
+    }
+  ],
+  "generated_at": "2026-12-08T18:16:20.475315062Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-08T17:00:00Z",
+  "period_start_local": "2026-12-08T18:00:00+01:00",
+  "reset_at": "2026-12-09T17:00:00Z",
+  "reset_at_local": "2026-12-09T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

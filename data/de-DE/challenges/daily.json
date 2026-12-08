@@ -1,13 +1,24 @@
 {
   "challenges": [
     {
-      "name": "Verwerte Vorkriegsgeld.",
+      "name": "Ernte einen Feuerhut.",
       "score_reward": 250,
       "target": 5,
       "tips": [
         {
-          "title": "Pleasant Valley Abholscheine: Beste Vorkriegsgeld Methode",
-          "url": "https://nukaknights.com/blog/pleasant-valley-abholscheine-beste-vorkriegsgeld-methode-datamining.html"
+          "title": "Mini Saison: Liebe tut weh (Februar 2026)",
+          "url": "https://nukaknights.com/blog/mini-saison-liebe-tut-weh-februar-2026.html"
+        }
+      ]
+    },
+    {
+      "name": "Verwerte Schrott, um Kleber herzustellen.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Tipp für alle Verwerte Schrott Challenges",
+          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
         }
       ]
     },
@@ -17,7 +28,7 @@
       "target": 6
     },
     {
-      "name": "Sammle eine Dose Reis & Bohnen à la Cajun auf.",
+      "name": "Sammle einen Block vegetarischen Schinken auf.",
       "score_reward": 250,
       "target": 2,
       "tips": [
@@ -28,12 +39,12 @@
       ]
     },
     {
-      "name": "Trinke Tee.",
+      "name": "Iss ein Gemüse.",
       "score_reward": 250,
-      "target": null
+      "target": 10
     },
     {
-      "name": "Iss eine Dose Reis & Bohnen à la Cajun.",
+      "name": "Iss einen Block vegetarischen Schinken.",
       "score_reward": 250,
       "target": null,
       "tips": [
@@ -44,33 +55,33 @@
       ]
     },
     {
-      "name": "Töte einen Hund.",
+      "name": "Töte ein Brahmin.",
       "score_reward": 250,
-      "target": 5
+      "target": 2
     },
     {
-      "name": "Töte einen Kultisten.",
+      "name": "Töten einen Grubenhauer.",
       "score_reward": 250,
       "target": 10,
       "tips": [
         {
-          "title": "Kultisten Spawns: Alle Orte inkl Karte",
-          "url": "https://nukaknights.com/blog/kultisten-spawns-alle-orte-inkl-karte.html"
+          "title": "Grubenhauer Spawns: Alle Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/grubenhauer-spawns-alle-orte-inkl-karte.html"
         }
       ]
     },
     {
-      "name": "Benutze den Fotomodus im C.A.M.P. eines Teammitglieds.",
+      "name": "Pflanze etwas in einer Werkstatt oder einem C.A.M.P. an.",
       "score_reward": 250,
-      "target": null
+      "target": 5
     }
   ],
-  "generated_at": "2026-12-08T01:56:46.278762749Z",
+  "generated_at": "2026-12-08T18:16:20.475315062Z",
   "locale": "de-DE",
-  "period_start": "2026-12-07T17:00:00Z",
-  "period_start_local": "2026-12-07T18:00:00+01:00",
-  "reset_at": "2026-12-08T17:00:00Z",
-  "reset_at_local": "2026-12-08T18:00:00+01:00",
+  "period_start": "2026-12-08T17:00:00Z",
+  "period_start_local": "2026-12-08T18:00:00+01:00",
+  "reset_at": "2026-12-09T17:00:00Z",
+  "reset_at_local": "2026-12-09T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

@@ -16,73 +16,54 @@
       "target": 3
     },
     {
-      "name": "Baue etwas in Werkstätten oder C.A.M.P.s.",
+      "name": "Sammle ballistische Munition.",
       "score_reward": 1000,
-      "target": 25
+      "target": 60
     },
     {
-      "name": "Sammle Vorkriegsnahrung.",
-      "score_reward": 1000,
-      "target": 20,
-      "tips": [
-        {
-          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
-          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
-        }
-      ]
-    },
-    {
-      "name": "Sammle irgendeine Nuka-Cola-Sorte.",
-      "score_reward": 1000,
-      "target": 20
-    },
-    {
-      "name": "Schließe ein Event oder eine Aktivität ab.",
-      "score_reward": 1000,
-      "target": 3
-    },
-    {
-      "name": "Stelle eine große Menge Holz her.",
-      "score_reward": 1000,
-      "target": 3,
-      "tips": [
-        {
-          "title": "Tipp für alle Verwerte Schrott Challenges",
-          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
-        }
-      ]
-    },
-    {
-      "name": "Trinke eine Nuka-Cola.",
-      "score_reward": 1000,
-      "target": 25
-    },
-    {
-      "name": "Töte Insekten.",
-      "score_reward": 1000,
-      "target": 30,
-      "tips": [
-        {
-          "title": "Stechflügler Orte inkl Karte in Burning Springs & Appalachia",
-          "url": "https://nukaknights.com/blog/stechfluegler-orte-inkl-karte-in-burning-springs-and-appalachia.html"
-        },
-        {
-          "title": "Insekten: Alle 100% Chance Spawn Orte inkl Karte",
-          "url": "https://nukaknights.com/blog/insekten-alle-100-chance-spawn-orte-inkl-karte.html"
-        },
-        {
-          "title": "Honigbestien: An diesen Orten und Events findet ihr sie",
-          "url": "https://nukaknights.com/blog/honigbestien-an-diesen-orten-und-events-findet-ihr-sie.html"
-        }
-      ]
-    },
-    {
-      "name": "Töte einen Verbrannten.",
+      "name": "Sammle eine Bierflasche.",
       "score_reward": 1000,
       "target": 30
     },
     {
-      "name": "Verwerte Schrott, um Säure herzustellen.",
+      "name": "Schließe tägliche Operationen ab!",
+      "score_reward": 1000,
+      "target": 3,
+      "tips": [
+        {
+          "title": "Tägliche Operationen / Daily Ops: Neue & saisonale Belohnungen 2026",
+          "url": "https://nukaknights.com/blog/alles-ueber-die-taeglichen-operationen.html"
+        }
+      ]
+    },
+    {
+      "name": "Stelle beliebige Chems her.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Zerstöre einen Roboter.",
+      "score_reward": 1000,
+      "target": 30
+    },
+    {
+      "name": "Töten einen Grubenhauer.",
+      "score_reward": 1000,
+      "target": 30,
+      "tips": [
+        {
+          "title": "Grubenhauer Spawns: Alle Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/grubenhauer-spawns-alle-orte-inkl-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Verwerte ein Impro-Gewehr.",
+      "score_reward": 1000,
+      "target": 20
+    },
+    {
+      "name": "Verwerte Schrott, um Aluminium herzustellen.",
       "score_reward": 1000,
       "target": 15,
       "tips": [
@@ -91,14 +72,25 @@
           "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
         }
       ]
+    },
+    {
+      "name": "Verwerte Schrott, um Stahl herzustellen.",
+      "score_reward": 1000,
+      "target": 30,
+      "tips": [
+        {
+          "title": "Tipp für alle Verwerte Schrott Challenges",
+          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-06T23:17:47.061828399Z",
+  "generated_at": "2026-12-08T18:16:20.475315062Z",
   "locale": "de-DE",
-  "period_start": "2026-12-01T17:00:00Z",
-  "period_start_local": "2026-12-01T18:00:00+01:00",
-  "reset_at": "2026-12-08T17:00:00Z",
-  "reset_at_local": "2026-12-08T18:00:00+01:00",
+  "period_start": "2026-12-08T17:00:00Z",
+  "period_start_local": "2026-12-08T18:00:00+01:00",
+  "reset_at": "2026-12-15T17:00:00Z",
+  "reset_at_local": "2026-12-15T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

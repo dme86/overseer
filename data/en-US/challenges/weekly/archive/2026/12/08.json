@@ -1,0 +1,100 @@
+{
+  "challenges": [
+    {
+      "name": "Complete a Gold Star Daily Challenge!",
+      "score_reward": 1500,
+      "target": 3
+    },
+    {
+      "name": "Repeatable Under Rank 100: Gain XP",
+      "score_reward": 100,
+      "target": 10000
+    },
+    {
+      "name": "Repeatable at Rank 100 or above: Complete a Public Event",
+      "score_reward": 300,
+      "target": 3
+    },
+    {
+      "name": "Collect Ballistic Ammo",
+      "score_reward": 1000,
+      "target": 60
+    },
+    {
+      "name": "Collect a Beer Bottle",
+      "score_reward": 1000,
+      "target": 30
+    },
+    {
+      "name": "Complete Daily Operations!",
+      "score_reward": 1000,
+      "target": 3,
+      "tips": [
+        {
+          "title": "Daily Ops: New & seasonal Rewards 2026",
+          "url": "https://nukaknights.com/articles/all-about-the-daily-ops.html"
+        }
+      ]
+    },
+    {
+      "name": "Craft any Chems",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Destroy a Robot",
+      "score_reward": 1000,
+      "target": 30
+    },
+    {
+      "name": "Kill a Mole Miner",
+      "score_reward": 1000,
+      "target": 30,
+      "tips": [
+        {
+          "title": "Mole Miner Spawns: All Locations incl Map",
+          "url": "https://nukaknights.com/articles/mole-miner-spawns-all-locations-incl-map.html"
+        }
+      ]
+    },
+    {
+      "name": "Scrap a Pipe Gun",
+      "score_reward": 1000,
+      "target": 20
+    },
+    {
+      "name": "Scrap junk to produce Aluminum",
+      "score_reward": 1000,
+      "target": 15,
+      "tips": [
+        {
+          "title": "Tip for all Scrap Junk Challenges",
+          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
+        }
+      ]
+    },
+    {
+      "name": "Scrap junk to produce Steel",
+      "score_reward": 1000,
+      "target": 30,
+      "tips": [
+        {
+          "title": "Tip for all Scrap Junk Challenges",
+          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-08T18:16:20.475315062Z",
+  "locale": "en-US",
+  "period_start": "2026-12-08T17:00:00Z",
+  "period_start_local": "2026-12-08T12:00:00-05:00",
+  "reset_at": "2026-12-15T17:00:00Z",
+  "reset_at_local": "2026-12-15T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

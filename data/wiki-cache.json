@@ -13,8 +13,24 @@
       "checked_at": "2026-12-08T01:56:49.885Z",
       "page": null
     },
+    "[\"de\",\"Supermutanten\"]": {
+      "checked_at": "2026-12-08T18:16:24.644Z",
+      "page": {
+        "title": "Supermutant",
+        "url": "https://fallout.fandom.com/de/wiki/Supermutant",
+        "evidence": false
+      }
+    },
     "[\"de\",\"Vault 94\"]": {
       "checked_at": "2026-12-08T01:56:49.885Z",
+      "page": null
+    },
+    "[\"de\",\"Watoga raider arena\"]": {
+      "checked_at": "2026-12-08T18:16:24.644Z",
+      "page": null
+    },
+    "[\"de\",\"Watoga Raider Arena\"]": {
+      "checked_at": "2026-12-08T18:16:24.644Z",
       "page": null
     },
     "[\"en\",\"8 ball backpack flair (Fallout 76)\"]": {
@@ -1201,6 +1217,30 @@
       "checked_at": "2026-12-06T23:27:21.213Z",
       "page": null
     },
+    "[\"en\",\"Super mutants (Fallout 76)\"]": {
+      "checked_at": "2026-12-08T18:16:24.644Z",
+      "page": null
+    },
+    "[\"en\",\"Super Mutants (Fallout 76)\"]": {
+      "checked_at": "2026-12-08T18:16:24.644Z",
+      "page": null
+    },
+    "[\"en\",\"Super mutants\"]": {
+      "checked_at": "2026-12-08T18:16:24.644Z",
+      "page": {
+        "title": "Super mutant",
+        "url": "https://fallout.fandom.com/wiki/Super_mutant",
+        "evidence": false
+      }
+    },
+    "[\"en\",\"Super Mutants\"]": {
+      "checked_at": "2026-12-08T18:16:24.644Z",
+      "page": {
+        "title": "Super mutant",
+        "url": "https://fallout.fandom.com/wiki/Super_mutant",
+        "evidence": false
+      }
+    },
     "[\"en\",\"The burning mine (Fallout 76)\"]": {
       "checked_at": "2026-12-06T23:27:21.213Z",
       "page": null
@@ -1379,6 +1419,22 @@
     },
     "[\"en\",\"Wasteland Holiday Bundle\"]": {
       "checked_at": "2026-12-06T23:27:21.213Z",
+      "page": null
+    },
+    "[\"en\",\"Watoga raider arena (Fallout 76)\"]": {
+      "checked_at": "2026-12-08T18:16:24.644Z",
+      "page": null
+    },
+    "[\"en\",\"Watoga Raider Arena (Fallout 76)\"]": {
+      "checked_at": "2026-12-08T18:16:24.644Z",
+      "page": null
+    },
+    "[\"en\",\"Watoga raider arena\"]": {
+      "checked_at": "2026-12-08T18:16:24.644Z",
+      "page": null
+    },
+    "[\"en\",\"Watoga Raider Arena\"]": {
+      "checked_at": "2026-12-08T18:16:24.644Z",
       "page": null
     },
     "[\"en\",\"Winter man fasnacht mask backpack flair (Fallout 76)\"]": {

@@ -16,73 +16,54 @@
       "target": 3
     },
     {
-      "name": "Build Anything in a Workshop or C.A.M.P.",
+      "name": "Collect Ballistic Ammo",
       "score_reward": 1000,
-      "target": 25
+      "target": 60
     },
     {
-      "name": "Collect Pre-war Food",
-      "score_reward": 1000,
-      "target": 20,
-      "tips": [
-        {
-          "title": "Pre-war food: Map with all Locations",
-          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
-        }
-      ]
-    },
-    {
-      "name": "Collect any flavor of Nuka-Cola",
-      "score_reward": 1000,
-      "target": 20
-    },
-    {
-      "name": "Complete an Event or Activity",
-      "score_reward": 1000,
-      "target": 3
-    },
-    {
-      "name": "Craft Bulk Wood",
-      "score_reward": 1000,
-      "target": 3,
-      "tips": [
-        {
-          "title": "Tip for all Scrap Junk Challenges",
-          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
-        }
-      ]
-    },
-    {
-      "name": "Drink Nuka-Cola",
-      "score_reward": 1000,
-      "target": 25
-    },
-    {
-      "name": "Kill Insects",
-      "score_reward": 1000,
-      "target": 30,
-      "tips": [
-        {
-          "title": "Stingwing Locations incl Map in Burning Springs & Appalachia",
-          "url": "https://nukaknights.com/articles/stingwing-locations-incl-map-in-burning-springs-and-appalachia.html"
-        },
-        {
-          "title": "Insects: All 100% Chance Spawn Locations incl Map",
-          "url": "https://nukaknights.com/articles/insects-all-100-chance-spawn-locations-incl-map.html"
-        },
-        {
-          "title": "Honey beasts: Find them on these locations and events",
-          "url": "https://nukaknights.com/articles/honey-beasts-find-them-on-these-locations-and-events.html"
-        }
-      ]
-    },
-    {
-      "name": "Kill a Scorched",
+      "name": "Collect a Beer Bottle",
       "score_reward": 1000,
       "target": 30
     },
     {
-      "name": "Scrap junk to produce Acid",
+      "name": "Complete Daily Operations!",
+      "score_reward": 1000,
+      "target": 3,
+      "tips": [
+        {
+          "title": "Daily Ops: New & seasonal Rewards 2026",
+          "url": "https://nukaknights.com/articles/all-about-the-daily-ops.html"
+        }
+      ]
+    },
+    {
+      "name": "Craft any Chems",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Destroy a Robot",
+      "score_reward": 1000,
+      "target": 30
+    },
+    {
+      "name": "Kill a Mole Miner",
+      "score_reward": 1000,
+      "target": 30,
+      "tips": [
+        {
+          "title": "Mole Miner Spawns: All Locations incl Map",
+          "url": "https://nukaknights.com/articles/mole-miner-spawns-all-locations-incl-map.html"
+        }
+      ]
+    },
+    {
+      "name": "Scrap a Pipe Gun",
+      "score_reward": 1000,
+      "target": 20
+    },
+    {
+      "name": "Scrap junk to produce Aluminum",
       "score_reward": 1000,
       "target": 15,
       "tips": [
@@ -91,14 +72,25 @@
           "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
         }
       ]
+    },
+    {
+      "name": "Scrap junk to produce Steel",
+      "score_reward": 1000,
+      "target": 30,
+      "tips": [
+        {
+          "title": "Tip for all Scrap Junk Challenges",
+          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-06T23:17:47.061828399Z",
+  "generated_at": "2026-12-08T18:16:20.475315062Z",
   "locale": "en-US",
-  "period_start": "2026-12-01T17:00:00Z",
-  "period_start_local": "2026-12-01T12:00:00-05:00",
-  "reset_at": "2026-12-08T17:00:00Z",
-  "reset_at_local": "2026-12-08T12:00:00-05:00",
+  "period_start": "2026-12-08T17:00:00Z",
+  "period_start_local": "2026-12-08T12:00:00-05:00",
+  "reset_at": "2026-12-15T17:00:00Z",
+  "reset_at_local": "2026-12-15T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
