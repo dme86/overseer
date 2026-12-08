@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:27:19.161024511Z",
+  "generated_at": "2026-12-08T01:56:46.278762749Z",
   "locale": "en-US",
   "offers": [
     {
@@ -117,15 +117,15 @@
     {
       "active": true,
       "discount_percent": 50,
-      "ends_at": "2026-12-07T17:00:00Z",
-      "ends_at_local": "2026-12-07T12:00:00-05:00",
-      "item": "Deathclaw Helmet",
+      "ends_at": "2026-12-08T17:00:00Z",
+      "ends_at_local": "2026-12-08T12:00:00-05:00",
+      "item": "Camouflage Power Armor Paint Set",
       "offer_type": "daily",
-      "price_atoms": 250,
-      "price_text": "250 (50% off!)",
+      "price_atoms": 600,
+      "price_text": "600 (50% off!)",
       "section": "",
-      "starts_at": "2026-12-06T17:00:00Z",
-      "starts_at_local": "2026-12-06T12:00:00-05:00",
+      "starts_at": "2026-12-07T17:00:00Z",
+      "starts_at_local": "2026-12-07T12:00:00-05:00",
       "subsection": "Week of December 1"
     }
   ],

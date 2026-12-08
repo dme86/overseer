@@ -1,0 +1,80 @@
+{
+  "challenges": [
+    {
+      "name": "Scrap Pre-War Money",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Pleasant Valley Claim Tickets: Best Pre-War Money Method",
+          "url": "https://nukaknights.com/articles/pleasant-valley-claim-tickets-best-pre-war-money-method-datamining.html"
+        }
+      ]
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Collect a can of Cajun Rice & Beans",
+      "score_reward": 250,
+      "target": 2,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Drink Tea",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Eat a can of Cajun Rice & Beans",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Kill a Canine",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Kill a Cultist",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Cultist Spawns: All Locations incl Map",
+          "url": "https://nukaknights.com/articles/cultist-spawns-all-locations-incl-map.html"
+        }
+      ]
+    },
+    {
+      "name": "Use Photomode in a Teammate's C.A.M.P.",
+      "score_reward": 250,
+      "target": null
+    }
+  ],
+  "generated_at": "2026-12-08T01:56:46.278762749Z",
+  "locale": "en-US",
+  "period_start": "2026-12-07T17:00:00Z",
+  "period_start_local": "2026-12-07T12:00:00-05:00",
+  "reset_at": "2026-12-08T17:00:00Z",
+  "reset_at_local": "2026-12-08T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

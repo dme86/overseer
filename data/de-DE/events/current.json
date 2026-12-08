@@ -2,30 +2,6 @@
   "active": [
     {
       "active": true,
-      "ends_at": "2026-12-07T17:00:00Z",
-      "ends_at_local": "2026-12-07T18:00:00+01:00",
-      "starts_at": "2026-12-03T17:00:00Z",
-      "starts_at_local": "2026-12-03T18:00:00+01:00",
-      "tags": [
-        "double_mutations",
-        "seasonal_event",
-        "treasure_hunter"
-      ],
-      "title": "Schatzsucher und Doppelmutationen",
-      "url": "https://nukaknights.com/event/6260987344018990/schatzsucher-und-doppelmutationen/"
-    }
-  ],
-  "generated_at": "2026-12-03T18:50:56.150572344Z",
-  "locale": "de-DE",
-  "schema_version": 1,
-  "source": {
-    "provider": "Nuka Knights",
-    "url": "https://nukaknights.com/events-kalender.html"
-  },
-  "timezone": "Europe/Berlin",
-  "upcoming": [
-    {
-      "active": false,
       "ends_at": "2026-12-09T17:00:00Z",
       "ends_at_local": "2026-12-09T18:00:00+01:00",
       "starts_at": "2026-12-07T17:00:00Z",
@@ -35,7 +11,17 @@
       ],
       "title": "Minerva (Liste 11)",
       "url": "https://nukaknights.com/event/6260987344018973/minerva-liste-11/"
-    },
+    }
+  ],
+  "generated_at": "2026-12-08T01:56:46.278762749Z",
+  "locale": "de-DE",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/events-kalender.html"
+  },
+  "timezone": "Europe/Berlin",
+  "upcoming": [
     {
       "active": false,
       "ends_at": "2026-12-14T17:00:00Z",

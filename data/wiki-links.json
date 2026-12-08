@@ -1,11 +1,6 @@
 {
   "schema_version": 1,
   "links": {
-    "[\"de-DE\",\"enemy\",\"überwucherte\"]": {
-      "url": "https://fallout.fandom.com/wiki/Overgrown",
-      "title": "Overgrown",
-      "checked_at": "2026-12-06T23:27:21.213Z"
-    },
     "[\"de-DE\",\"item\",\"bauplan: eis-floater-granate\"]": {
       "url": "https://fallout.fandom.com/wiki/Floater_freezer_grenade",
       "title": "Floater freezer grenade",
@@ -69,16 +64,6 @@
     "[\"de-DE\",\"item\",\"bauplan: wissenschafts-kreidetafeln\"]": {
       "url": "https://fallout.fandom.com/wiki/Plan:_Science_chalkboards",
       "title": "Plan: Science chalkboards",
-      "checked_at": "2026-12-06T23:27:21.213Z"
-    },
-    "[\"de-DE\",\"location\",\"das brennende bergwerk\"]": {
-      "url": "https://fallout.fandom.com/wiki/The_Burning_Mine",
-      "title": "The Burning Mine",
-      "checked_at": "2026-12-06T23:27:21.213Z"
-    },
-    "[\"en-US\",\"enemy\",\"overgrown\"]": {
-      "url": "https://fallout.fandom.com/wiki/Overgrown",
-      "title": "Overgrown",
       "checked_at": "2026-12-06T23:27:21.213Z"
     },
     "[\"en-US\",\"item\",\"plan: floater freezer grenade\"]": {
@@ -146,19 +131,14 @@
       "title": "Plan: Super mutant tube",
       "checked_at": "2026-12-06T23:27:21.213Z"
     },
-    "[\"en-US\",\"location\",\"the burning mine\"]": {
-      "url": "https://fallout.fandom.com/wiki/The_Burning_Mine",
-      "title": "The Burning Mine",
-      "checked_at": "2026-12-06T23:27:21.213Z"
+    "[\"en-US\",\"location\",\"vault 94\"]": {
+      "url": "https://fallout.fandom.com/wiki/Vault_94",
+      "title": "Vault 94",
+      "checked_at": "2026-12-08T01:56:49.885Z"
     },
     "[\"en-US\",\"shop\",\"alien invader power armor paint\"]": {
       "url": "https://fallout.fandom.com/wiki/Alien_invader_power_armor_paint",
       "title": "Alien invader power armor paint",
-      "checked_at": "2026-12-06T23:27:21.213Z"
-    },
-    "[\"en-US\",\"shop\",\"deathclaw helmet\"]": {
-      "url": "https://fallout.fandom.com/wiki/Deathclaw_mascot_helmet",
-      "title": "Deathclaw mascot helmet",
       "checked_at": "2026-12-06T23:27:21.213Z"
     },
     "[\"en-US\",\"shop\",\"matchstick hat\"]": {

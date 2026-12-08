@@ -1,0 +1,80 @@
+{
+  "challenges": [
+    {
+      "name": "Verwerte Vorkriegsgeld.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Pleasant Valley Abholscheine: Beste Vorkriegsgeld Methode",
+          "url": "https://nukaknights.com/blog/pleasant-valley-abholscheine-beste-vorkriegsgeld-methode-datamining.html"
+        }
+      ]
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Sammle eine Dose Reis & Bohnen à la Cajun auf.",
+      "score_reward": 250,
+      "target": 2,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Trinke Tee.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Iss eine Dose Reis & Bohnen à la Cajun.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte einen Hund.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Töte einen Kultisten.",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Kultisten Spawns: Alle Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/kultisten-spawns-alle-orte-inkl-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Benutze den Fotomodus im C.A.M.P. eines Teammitglieds.",
+      "score_reward": 250,
+      "target": null
+    }
+  ],
+  "generated_at": "2026-12-08T01:56:46.278762749Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-07T17:00:00Z",
+  "period_start_local": "2026-12-07T18:00:00+01:00",
+  "reset_at": "2026-12-08T17:00:00Z",
+  "reset_at_local": "2026-12-08T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

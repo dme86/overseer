@@ -9,6 +9,14 @@
       "checked_at": "2026-12-06T23:28:47.593Z",
       "page": null
     },
+    "[\"de\",\"Fanatiker\"]": {
+      "checked_at": "2026-12-08T01:56:49.885Z",
+      "page": null
+    },
+    "[\"de\",\"Vault 94\"]": {
+      "checked_at": "2026-12-08T01:56:49.885Z",
+      "page": null
+    },
     "[\"en\",\"8 ball backpack flair (Fallout 76)\"]": {
       "checked_at": "2026-12-06T23:27:21.213Z",
       "page": null
@@ -328,6 +336,18 @@
     "[\"en\",\"Enclave Light Machine Gun Paint\"]": {
       "checked_at": "2026-12-06T23:27:21.213Z",
       "page": null
+    },
+    "[\"en\",\"Fanatics (Fallout 76)\"]": {
+      "checked_at": "2026-12-08T01:56:49.885Z",
+      "page": null
+    },
+    "[\"en\",\"Fanatics\"]": {
+      "checked_at": "2026-12-08T01:56:49.885Z",
+      "page": {
+        "title": "Fanatics",
+        "url": "https://fallout.fandom.com/wiki/Fanatics",
+        "evidence": false
+      }
     },
     "[\"en\",\"Fill 'er up bundle (Fallout 76)\"]": {
       "checked_at": "2026-12-06T23:27:21.213Z",
@@ -1316,6 +1336,18 @@
     "[\"en\",\"US Army Planning Table\"]": {
       "checked_at": "2026-12-06T23:27:21.213Z",
       "page": null
+    },
+    "[\"en\",\"Vault 94 (Fallout 76)\"]": {
+      "checked_at": "2026-12-08T01:56:49.885Z",
+      "page": null
+    },
+    "[\"en\",\"Vault 94\"]": {
+      "checked_at": "2026-12-08T01:56:49.885Z",
+      "page": {
+        "title": "Vault 94",
+        "url": "https://fallout.fandom.com/wiki/Vault_94",
+        "evidence": true
+      }
     },
     "[\"en\",\"Warhead power armor paint (Fallout 76)\"]": {
       "checked_at": "2026-12-06T23:27:21.213Z",
