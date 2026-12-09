@@ -1,0 +1,73 @@
+{
+  "challenges": [
+    {
+      "name": "Collect Brain Fungus",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Collect Soap",
+      "score_reward": 250,
+      "target": 2,
+      "tips": [
+        {
+          "title": "Soap: All Locations incl Map (Burning Springs & Appalachia)",
+          "url": "https://nukaknights.com/articles/soap-all-locations-incl-map.html"
+        }
+      ]
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Cook Brain Fungus Soup",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Destroy a Robot",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Eat a Plant-based Meal",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Hack a Terminal",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Terminals Level 0, Level 1, Level 2, Level 3: List and Map of Locations",
+          "url": "https://nukaknights.com/articles/terminals-level-0-level-1-level-2-level-3-list-and-map-of-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Harvest a Wild Plant or Fungi",
+      "score_reward": 250,
+      "target": 12
+    },
+    {
+      "name": "Kill a Human Enemy",
+      "score_reward": 250,
+      "target": 10
+    }
+  ],
+  "generated_at": "2026-12-09T20:50:47.160943879Z",
+  "locale": "en-US",
+  "period_start": "2026-12-09T17:00:00Z",
+  "period_start_local": "2026-12-09T12:00:00-05:00",
+  "reset_at": "2026-12-10T17:00:00Z",
+  "reset_at_local": "2026-12-10T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

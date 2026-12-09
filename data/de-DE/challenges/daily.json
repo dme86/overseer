@@ -1,24 +1,18 @@
 {
   "challenges": [
     {
-      "name": "Ernte einen Feuerhut.",
+      "name": "Sammle Hirnpilz.",
       "score_reward": 250,
-      "target": 5,
-      "tips": [
-        {
-          "title": "Mini Saison: Liebe tut weh (Februar 2026)",
-          "url": "https://nukaknights.com/blog/mini-saison-liebe-tut-weh-februar-2026.html"
-        }
-      ]
+      "target": 5
     },
     {
-      "name": "Verwerte Schrott, um Kleber herzustellen.",
+      "name": "Sammle Seife.",
       "score_reward": 250,
-      "target": 5,
+      "target": 2,
       "tips": [
         {
-          "title": "Tipp für alle Verwerte Schrott Challenges",
-          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
+          "title": "Seife: Alle Orte inkl Karte (Burning Springs & Appalachia)",
+          "url": "https://nukaknights.com/blog/seife-alle-orte-inkl-karte.html"
         }
       ]
     },
@@ -28,60 +22,48 @@
       "target": 6
     },
     {
-      "name": "Sammle einen Block vegetarischen Schinken auf.",
+      "name": "Bereite eine Hirnpilzsuppe zu.",
       "score_reward": 250,
-      "target": 2,
-      "tips": [
-        {
-          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
-          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
-        }
-      ]
+      "target": null
     },
     {
-      "name": "Iss ein Gemüse.",
+      "name": "Zerstöre einen Roboter.",
       "score_reward": 250,
       "target": 10
     },
     {
-      "name": "Iss einen Block vegetarischen Schinken.",
+      "name": "Iss ein vegetarisches Gericht.",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Hacke ein Terminal.",
       "score_reward": 250,
       "target": null,
       "tips": [
         {
-          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
-          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+          "title": "Terminals Stufe 0, Stufe 1, Stufe 2 , Stufe 3: Liste und Karte mit Orten",
+          "url": "https://nukaknights.com/blog/terminals-stufe-0-stufe-1-stufe-2-stufe-3-liste-und-karte-mit-orten.html"
         }
       ]
     },
     {
-      "name": "Töte ein Brahmin.",
+      "name": "Ernte eine Wildpflanze oder einen Pilz.",
       "score_reward": 250,
-      "target": 2
+      "target": 12
     },
     {
-      "name": "Töten einen Grubenhauer.",
+      "name": "Töte einen menschlichen Gegner.",
       "score_reward": 250,
-      "target": 10,
-      "tips": [
-        {
-          "title": "Grubenhauer Spawns: Alle Orte inkl Karte",
-          "url": "https://nukaknights.com/blog/grubenhauer-spawns-alle-orte-inkl-karte.html"
-        }
-      ]
-    },
-    {
-      "name": "Pflanze etwas in einer Werkstatt oder einem C.A.M.P. an.",
-      "score_reward": 250,
-      "target": 5
+      "target": 10
     }
   ],
-  "generated_at": "2026-12-08T18:16:20.475315062Z",
+  "generated_at": "2026-12-09T20:50:47.160943879Z",
   "locale": "de-DE",
-  "period_start": "2026-12-08T17:00:00Z",
-  "period_start_local": "2026-12-08T18:00:00+01:00",
-  "reset_at": "2026-12-09T17:00:00Z",
-  "reset_at_local": "2026-12-09T18:00:00+01:00",
+  "period_start": "2026-12-09T17:00:00Z",
+  "period_start_local": "2026-12-09T18:00:00+01:00",
+  "reset_at": "2026-12-10T17:00:00Z",
+  "reset_at_local": "2026-12-10T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

@@ -1,17 +1,17 @@
 {
-  "enemies": "Supermutanten",
-  "generated_at": "2026-12-08T18:16:20.475315062Z",
+  "enemies": "Roboter",
+  "generated_at": "2026-12-09T20:50:47.160943879Z",
   "locale": "de-DE",
-  "location": "Watoga Raider Arena",
-  "mode": "Entschlüsselung",
+  "location": "Unheimliche Höhlen",
+  "mode": "Verbindungsgerät",
   "mutations": [
-    "Wilder Schlag",
-    "Explosiv"
+    "Tödlicher Blick",
+    "Aktive Tarnung"
   ],
-  "period_start": "2026-12-08T17:00:00Z",
-  "period_start_local": "2026-12-08T18:00:00+01:00",
-  "reset_at": "2026-12-09T17:00:00Z",
-  "reset_at_local": "2026-12-09T18:00:00+01:00",
+  "period_start": "2026-12-09T17:00:00Z",
+  "period_start_local": "2026-12-09T18:00:00+01:00",
+  "reset_at": "2026-12-10T17:00:00Z",
+  "reset_at_local": "2026-12-10T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

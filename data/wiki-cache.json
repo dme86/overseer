@@ -13,6 +13,14 @@
       "checked_at": "2026-12-08T01:56:49.885Z",
       "page": null
     },
+    "[\"de\",\"Roboter\"]": {
+      "checked_at": "2026-12-09T20:50:52.985Z",
+      "page": {
+        "title": "Roboter",
+        "url": "https://fallout.fandom.com/de/wiki/Roboter",
+        "evidence": false
+      }
+    },
     "[\"de\",\"Supermutanten\"]": {
       "checked_at": "2026-12-08T18:16:24.644Z",
       "page": {
@@ -20,6 +28,14 @@
         "url": "https://fallout.fandom.com/de/wiki/Supermutant",
         "evidence": false
       }
+    },
+    "[\"de\",\"Unheimliche höhlen\"]": {
+      "checked_at": "2026-12-09T20:50:52.985Z",
+      "page": null
+    },
+    "[\"de\",\"Unheimliche Höhlen\"]": {
+      "checked_at": "2026-12-09T20:50:52.985Z",
+      "page": null
     },
     "[\"de\",\"Vault 94\"]": {
       "checked_at": "2026-12-08T01:56:49.885Z",
@@ -1065,6 +1081,18 @@
       "checked_at": "2026-12-06T23:27:21.213Z",
       "page": null
     },
+    "[\"en\",\"Robots (Fallout 76)\"]": {
+      "checked_at": "2026-12-09T20:50:52.985Z",
+      "page": null
+    },
+    "[\"en\",\"Robots\"]": {
+      "checked_at": "2026-12-09T20:50:52.985Z",
+      "page": {
+        "title": "Robot",
+        "url": "https://fallout.fandom.com/wiki/Robot",
+        "evidence": false
+      }
+    },
     "[\"en\",\"Safety first frame (Fallout 76)\"]": {
       "checked_at": "2026-12-06T23:27:21.213Z",
       "page": null
@@ -1340,6 +1368,30 @@
     "[\"en\",\"Two-Piece Pajamas\"]": {
       "checked_at": "2026-12-06T23:27:21.213Z",
       "page": null
+    },
+    "[\"en\",\"Uncanny caverns (Fallout 76)\"]": {
+      "checked_at": "2026-12-09T20:50:52.985Z",
+      "page": null
+    },
+    "[\"en\",\"Uncanny Caverns (Fallout 76)\"]": {
+      "checked_at": "2026-12-09T20:50:52.985Z",
+      "page": null
+    },
+    "[\"en\",\"Uncanny caverns\"]": {
+      "checked_at": "2026-12-09T20:50:52.985Z",
+      "page": {
+        "title": "Uncanny Caverns",
+        "url": "https://fallout.fandom.com/wiki/Uncanny_Caverns",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Uncanny Caverns\"]": {
+      "checked_at": "2026-12-09T20:50:52.985Z",
+      "page": {
+        "title": "Uncanny Caverns",
+        "url": "https://fallout.fandom.com/wiki/Uncanny_Caverns",
+        "evidence": true
+      }
     },
     "[\"en\",\"Union outfit (Fallout 76)\"]": {
       "checked_at": "2026-12-06T23:27:21.213Z",

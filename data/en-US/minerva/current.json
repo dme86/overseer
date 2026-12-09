@@ -1,75 +1,7 @@
 {
-  "generated_at": "2026-12-08T01:56:46.278762749Z",
+  "generated_at": "2026-12-09T20:50:47.160943879Z",
   "locale": "en-US",
-  "sale": {
-    "active": true,
-    "big_sale": false,
-    "ends_at": "2026-12-09T17:00:00Z",
-    "ends_at_local": "2026-12-09T12:00:00-05:00",
-    "inventory_complete": true,
-    "items": [
-      {
-        "name": "Plan: Solar armor left arm",
-        "price_gold": 563
-      },
-      {
-        "name": "Plan: Solar armor right arm",
-        "price_gold": 563
-      },
-      {
-        "name": "Plan: Solar armor left leg",
-        "price_gold": 563
-      },
-      {
-        "name": "Plan: Solar armor right leg",
-        "price_gold": 563
-      },
-      {
-        "name": "Plan: Solar armor chest piece",
-        "price_gold": 750
-      },
-      {
-        "name": "Plan: Plasma caster true long barrel",
-        "price_gold": 113
-      },
-      {
-        "name": "Plan: Plasma caster true capacitor",
-        "price_gold": 150
-      },
-      {
-        "name": "Plan: Floater freezer grenade",
-        "price_gold": 113
-      },
-      {
-        "name": "Plan: Super mutant tube",
-        "price_gold": 1500
-      },
-      {
-        "name": "Plan: Science chalkboards",
-        "price_gold": 750
-      },
-      {
-        "name": "Plan: Plasma cutter cryo blade",
-        "price_gold": 150
-      },
-      {
-        "name": "Plan: Plasma cutter flaming blade",
-        "price_gold": 150
-      },
-      {
-        "name": "Plan: Plasma cutter shock blade",
-        "price_gold": 150
-      },
-      {
-        "name": "Plan: Floater Tubes",
-        "price_gold": 1500
-      }
-    ],
-    "list": 11,
-    "location": "Fort Atlas",
-    "starts_at": "2026-12-07T17:00:00Z",
-    "starts_at_local": "2026-12-07T12:00:00-05:00"
-  },
+  "sale": null,
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

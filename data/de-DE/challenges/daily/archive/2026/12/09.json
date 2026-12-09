@@ -1,0 +1,73 @@
+{
+  "challenges": [
+    {
+      "name": "Sammle Hirnpilz.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Sammle Seife.",
+      "score_reward": 250,
+      "target": 2,
+      "tips": [
+        {
+          "title": "Seife: Alle Orte inkl Karte (Burning Springs & Appalachia)",
+          "url": "https://nukaknights.com/blog/seife-alle-orte-inkl-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Bereite eine Hirnpilzsuppe zu.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Zerstöre einen Roboter.",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Iss ein vegetarisches Gericht.",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Hacke ein Terminal.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Terminals Stufe 0, Stufe 1, Stufe 2 , Stufe 3: Liste und Karte mit Orten",
+          "url": "https://nukaknights.com/blog/terminals-stufe-0-stufe-1-stufe-2-stufe-3-liste-und-karte-mit-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Ernte eine Wildpflanze oder einen Pilz.",
+      "score_reward": 250,
+      "target": 12
+    },
+    {
+      "name": "Töte einen menschlichen Gegner.",
+      "score_reward": 250,
+      "target": 10
+    }
+  ],
+  "generated_at": "2026-12-09T20:50:47.160943879Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-09T17:00:00Z",
+  "period_start_local": "2026-12-09T18:00:00+01:00",
+  "reset_at": "2026-12-10T17:00:00Z",
+  "reset_at_local": "2026-12-10T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}
