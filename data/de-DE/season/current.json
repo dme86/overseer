@@ -1,10 +1,10 @@
 {
-  "end_estimated": false,
-  "ends_at": null,
-  "ends_at_local": null,
-  "generated_at": "2026-12-02T02:16:55.965010077Z",
+  "end_estimated": true,
+  "ends_at": "2027-03-02T15:00:00Z",
+  "ends_at_local": "2027-03-02T16:00:00+01:00",
+  "generated_at": "2026-12-10T14:25:34.667695204Z",
   "locale": "de-DE",
-  "remaining_days": null,
+  "remaining_days": 82,
   "schema_version": 1,
   "season_name": "Du bist S.P.E.C.I.A.L.",
   "season_number": 27,
@@ -12,8 +12,8 @@
     "provider": "Nuka Knights",
     "url": "https://nukaknights.com/"
   },
-  "starts_at": null,
-  "starts_at_local": null,
+  "starts_at": "2026-12-01T15:00:00Z",
+  "starts_at_local": "2026-12-01T16:00:00+01:00",
   "timezone": "Europe/Berlin",
-  "total_days": null
+  "total_days": 91
 }

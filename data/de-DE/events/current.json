@@ -1,6 +1,6 @@
 {
   "active": [],
-  "generated_at": "2026-12-09T20:50:47.160943879Z",
+  "generated_at": "2026-12-10T14:25:34.667695204Z",
   "locale": "de-DE",
   "schema_version": 1,
   "source": {
@@ -72,6 +72,16 @@
     },
     {
       "active": false,
+      "ends_at": "2026-12-22T18:00:00Z",
+      "ends_at_local": "2026-12-22T19:00:00+01:00",
+      "starts_at": "2026-12-22T17:00:00Z",
+      "starts_at_local": "2026-12-22T18:00:00+01:00",
+      "tags": [],
+      "title": "Ankunft des saisonalen Winterfisch",
+      "url": "https://nukaknights.com/event/6260987344019001/ankunft-des-saisonalen-winterfisch/"
+    },
+    {
+      "active": false,
       "ends_at": "2026-12-28T17:00:00Z",
       "ends_at_local": "2026-12-28T18:00:00+01:00",
       "starts_at": "2026-12-24T17:00:00Z",
@@ -84,6 +94,44 @@
     },
     {
       "active": false,
+      "ends_at": "2027-01-04T17:00:00Z",
+      "ends_at_local": "2027-01-04T18:00:00+01:00",
+      "starts_at": "2026-12-31T17:00:00Z",
+      "starts_at_local": "2026-12-31T18:00:00+01:00",
+      "tags": [
+        "double_mutations",
+        "gold_rush"
+      ],
+      "title": "Goldrausch und Doppelmutationen",
+      "url": "https://nukaknights.com/event/6260987344019002/goldrausch-und-doppelmutationen/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-01-12T17:00:00Z",
+      "ends_at_local": "2027-01-12T18:00:00+01:00",
+      "starts_at": "2027-01-05T17:00:00Z",
+      "starts_at_local": "2027-01-05T18:00:00+01:00",
+      "tags": [
+        "mutated_events"
+      ],
+      "title": "Mutierte Öffentliche Events",
+      "url": "https://nukaknights.com/event/6260987344019003/mutierte-oeffentliche-events/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-01-18T17:00:00Z",
+      "ends_at_local": "2027-01-18T18:00:00+01:00",
+      "starts_at": "2027-01-14T17:00:00Z",
+      "starts_at_local": "2027-01-14T18:00:00+01:00",
+      "tags": [
+        "seasonal_event",
+        "treasure_hunter"
+      ],
+      "title": "Schatzsucher",
+      "url": "https://nukaknights.com/event/6260987344019004/schatzsucher/"
+    },
+    {
+      "active": false,
       "ends_at": "2027-01-25T17:00:00Z",
       "ends_at_local": "2027-01-25T18:00:00+01:00",
       "starts_at": "2027-01-21T17:00:00Z",
@@ -93,6 +141,187 @@
       ],
       "title": "Minervas Sonderangebote (Liste 16)",
       "url": "https://nukaknights.com/event/6260987344018978/minervas-sonderangebote-liste-16/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-01-25T17:00:00Z",
+      "ends_at_local": "2027-01-25T18:00:00+01:00",
+      "starts_at": "2027-01-21T17:00:00Z",
+      "starts_at_local": "2027-01-21T18:00:00+01:00",
+      "tags": [
+        "double_mutations"
+      ],
+      "title": "Murmrghs Geheime Auswahl und Doppelmutationen",
+      "url": "https://nukaknights.com/event/6260987344019006/murmrghs-geheime-auswahl-und-doppelmutationen/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-02-09T17:00:00Z",
+      "ends_at_local": "2027-02-09T18:00:00+01:00",
+      "starts_at": "2027-01-26T17:00:00Z",
+      "starts_at_local": "2027-01-26T18:00:00+01:00",
+      "tags": [
+        "mothman_equinox",
+        "seasonal_event"
+      ],
+      "title": "Mottenmann Äquinoktium",
+      "url": "https://nukaknights.com/event/6260987344019005/mottenmann-aequinoktium/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-02-01T17:00:00Z",
+      "ends_at_local": "2027-02-01T18:00:00+01:00",
+      "starts_at": "2027-01-28T17:00:00Z",
+      "starts_at_local": "2027-01-28T18:00:00+01:00",
+      "tags": [
+        "seasonal_event",
+        "seasonal_fish"
+      ],
+      "title": "Saisonale Fischwanderung",
+      "url": "https://nukaknights.com/event/6260987344019007/saisonale-fischwanderung/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-02-08T17:00:00Z",
+      "ends_at_local": "2027-02-08T18:00:00+01:00",
+      "starts_at": "2027-02-04T17:00:00Z",
+      "starts_at_local": "2027-02-04T18:00:00+01:00",
+      "tags": [
+        "caps_a_plenty",
+        "double_mutations",
+        "double_score"
+      ],
+      "title": "Doppelter SCORE, Reichlich Kronkorken und Doppelmutationen",
+      "url": "https://nukaknights.com/event/6260987344019008/doppelter-score-reichlich-kronkorken-und-doppelmutationen/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-02-15T17:00:00Z",
+      "ends_at_local": "2027-02-15T18:00:00+01:00",
+      "starts_at": "2027-02-11T17:00:00Z",
+      "starts_at_local": "2027-02-11T18:00:00+01:00",
+      "tags": [
+        "double_xp"
+      ],
+      "title": "Doppel EP Wochenende",
+      "url": "https://nukaknights.com/event/6260987344019009/doppel-ep-wochenende/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-03-02T17:00:00Z",
+      "ends_at_local": "2027-03-02T18:00:00+01:00",
+      "starts_at": "2027-02-16T17:00:00Z",
+      "starts_at_local": "2027-02-16T18:00:00+01:00",
+      "tags": [],
+      "title": "Fastnacht",
+      "url": "https://nukaknights.com/event/6260987344019010/fastnacht/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-02-22T17:00:00Z",
+      "ends_at_local": "2027-02-22T18:00:00+01:00",
+      "starts_at": "2027-02-18T17:00:00Z",
+      "starts_at_local": "2027-02-18T18:00:00+01:00",
+      "tags": [
+        "double_mutations",
+        "legendary_sale"
+      ],
+      "title": "Legendäre Angebote und Doppelmutationen",
+      "url": "https://nukaknights.com/event/6260987344019011/legendaere-angebote-und-doppelmutationen/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-03-01T17:00:00Z",
+      "ends_at_local": "2027-03-01T18:00:00+01:00",
+      "starts_at": "2027-02-25T17:00:00Z",
+      "starts_at_local": "2027-02-25T18:00:00+01:00",
+      "tags": [
+        "gold_rush"
+      ],
+      "title": "Goldrausch",
+      "url": "https://nukaknights.com/event/6260987344019012/goldrausch/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-03-01T17:00:00Z",
+      "ends_at_local": "2027-03-01T18:00:00+01:00",
+      "starts_at": "2027-02-25T17:00:00Z",
+      "starts_at_local": "2027-02-25T18:00:00+01:00",
+      "tags": [
+        "minerva"
+      ],
+      "title": "Minervas Sonderangebote (Liste 20)",
+      "url": "https://nukaknights.com/event/6260987344019022/minervas-sonderangebote-liste-20/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-03-08T17:00:00Z",
+      "ends_at_local": "2027-03-08T18:00:00+01:00",
+      "starts_at": "2027-03-04T17:00:00Z",
+      "starts_at_local": "2027-03-04T18:00:00+01:00",
+      "tags": [
+        "double_mutations"
+      ],
+      "title": "Scheine-Segen und Doppelmutationen",
+      "url": "https://nukaknights.com/event/6260987344019013/scheine-segen-und-doppelmutationen/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-03-23T17:00:00Z",
+      "ends_at_local": "2027-03-23T18:00:00+01:00",
+      "starts_at": "2027-03-09T17:00:00Z",
+      "starts_at_local": "2027-03-09T18:00:00+01:00",
+      "tags": [],
+      "title": "Das große Blühen",
+      "url": "https://nukaknights.com/event/6260987344019014/das-grosse-bluehen/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-03-15T17:00:00Z",
+      "ends_at_local": "2027-03-15T18:00:00+01:00",
+      "starts_at": "2027-03-11T17:00:00Z",
+      "starts_at_local": "2027-03-11T18:00:00+01:00",
+      "tags": [],
+      "title": "Murmrghs Geheime Auswahl",
+      "url": "https://nukaknights.com/event/6260987344019015/murmrghs-geheime-auswahl/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-03-22T17:00:00Z",
+      "ends_at_local": "2027-03-22T18:00:00+01:00",
+      "starts_at": "2027-03-18T17:00:00Z",
+      "starts_at_local": "2027-03-18T18:00:00+01:00",
+      "tags": [
+        "caps_a_plenty",
+        "double_mutations",
+        "double_score"
+      ],
+      "title": "Doppelter SCORE, Reichlich Kronkorken und Doppelmutationen",
+      "url": "https://nukaknights.com/event/6260987344019016/doppelter-score-reichlich-kronkorken-und-doppelmutationen/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-03-23T18:00:00Z",
+      "ends_at_local": "2027-03-23T19:00:00+01:00",
+      "starts_at": "2027-03-23T17:00:00Z",
+      "starts_at_local": "2027-03-23T18:00:00+01:00",
+      "tags": [],
+      "title": "Ankunft des saisonalen Frühlingsfisch",
+      "url": "https://nukaknights.com/event/6260987344019017/ankunft-des-saisonalen-fruehlingsfisch/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-03-29T16:00:00Z",
+      "ends_at_local": "2027-03-29T18:00:00+02:00",
+      "starts_at": "2027-03-25T17:00:00Z",
+      "starts_at_local": "2027-03-25T18:00:00+01:00",
+      "tags": [
+        "gold_rush",
+        "seasonal_event",
+        "seasonal_fish"
+      ],
+      "title": "Goldrausch und saisonale Fischwanderung",
+      "url": "https://nukaknights.com/event/6260987344019018/goldrausch-und-saisonale-fischwanderung/"
     }
   ]
 }
