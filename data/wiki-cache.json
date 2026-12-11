@@ -1,12 +1,212 @@
 {
   "schema_version": 1,
   "titles": {
+    "[\"de\",\"Bauplan: anstaltslicht\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Anstaltslicht\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: bruderschafts-aufklärungsrüstung - körperteile (mit taschen)\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Bruderschafts-Aufklärungsrüstung - Körperteile (mit Taschen)\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: bruderschafts-aufklärungsrüstung - torso (mit taschen)\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Bruderschafts-Aufklärungsrüstung - Torso (mit Taschen)\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: cowboy-staubmantel\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Cowboy-Staubmantel\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: cowboy-überhosen\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Cowboy-Überhosen\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: cowboyhut\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Cowboyhut\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: dynamitpaket\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Dynamitpaket\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: fleischsack-lagerkiste\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Fleischsack-Lagerkiste\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
     "[\"de\",\"Bauplan: floater-röhre\"]": {
-      "checked_at": "2026-12-06T23:28:47.593Z",
+      "checked_at": "2026-12-11T08:33:10.726Z",
       "page": null
     },
     "[\"de\",\"Bauplan: Floater-Röhre\"]": {
-      "checked_at": "2026-12-06T23:28:47.593Z",
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: gauss-minigun (dreifachlauf)\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Gauss-Minigun (Dreifachlauf)\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: gauss-schrotflinte (brutaler verschluss)\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Gauss-Schrotflinte (brutaler Verschluss)\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: gauss-schrotflinte (präzisierter verschluss)\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Gauss-Schrotflinte (präzisierter Verschluss)\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: ghul-stuhl\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Ghul-Stuhl\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: gorillastuhl\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Gorillastuhl\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: handschuh\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Handschuh\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: hellstorm-raketenwerfer\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Hellstorm-Raketenwerfer\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: kreuzritterpistole\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Kreuzritterpistole\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: leuchtfackel\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Leuchtfackel\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: linker t-65-arm\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Linker T-65-Arm\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: linkes t-65-bein\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Linkes T-65-Bein\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: rechter t65-arm\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Rechter T65-Arm\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: rechtes t-65-bein\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Rechtes T-65-Bein\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: t-65-helm\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: T-65-Helm\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: t65-torso\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: T65-Torso\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: turbo-dünger\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Turbo-Dünger\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: unaufhaltsames monster\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Unaufhaltsames Monster\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
       "page": null
     },
     "[\"de\",\"Fanatiker\"]": {
@@ -39,6 +239,18 @@
     },
     "[\"de\",\"Vault 94\"]": {
       "checked_at": "2026-12-08T01:56:49.885Z",
+      "page": null
+    },
+    "[\"de\",\"Verbrannte\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Verglaste höhle\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"de\",\"Verglaste Höhle\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
       "page": null
     },
     "[\"de\",\"Watoga raider arena\"]": {
@@ -99,6 +311,22 @@
     },
     "[\"en\",\"Army Barricades\"]": {
       "checked_at": "2026-12-10T06:54:36.047Z",
+      "page": null
+    },
+    "[\"en\",\"Bauplan: cowboy chaps\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Bauplan: Cowboy Chaps\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Bauplan: cowboy hat\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Bauplan: Cowboy Hat\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
       "page": null
     },
     "[\"en\",\"Beer bottle string lights (Fallout 76)\"]": {
@@ -402,6 +630,30 @@
       "page": {
         "title": "Floater freezer grenade",
         "url": "https://fallout.fandom.com/wiki/Floater_freezer_grenade",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Glassed cavern (Fallout 76)\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Glassed Cavern (Fallout 76)\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Glassed cavern\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Glassed cavern",
+        "url": "https://fallout.fandom.com/wiki/Glassed_cavern",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Glassed Cavern\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Glassed cavern",
+        "url": "https://fallout.fandom.com/wiki/Glassed_cavern",
         "evidence": true
       }
     },
@@ -757,6 +1009,86 @@
       "checked_at": "2026-12-06T23:27:21.213Z",
       "page": null
     },
+    "[\"en\",\"Plan: asylum light\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Asylum light\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Asylum light",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Asylum_light",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: brotherhood recon pocketed armor limb\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Brotherhood recon pocketed armor limb\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Brotherhood recon pocketed armor limb",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Brotherhood_recon_pocketed_armor_limb",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: brotherhood recon pocketed armor torso\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Brotherhood recon pocketed armor torso\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Brotherhood recon pocketed armor torso",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Brotherhood_recon_pocketed_armor_torso",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: cowboy duster\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Cowboy Duster\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: crusader pistol\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Crusader pistol\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Crusader pistol",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Crusader_pistol",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: dynamite bundle\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Dynamite bundle\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Dynamite bundle",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Dynamite_bundle",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: flare\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Flare\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Flare",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Flare",
+        "evidence": true
+      }
+    },
     "[\"en\",\"Plan: floater freezer grenade\"]": {
       "checked_at": "2026-12-06T23:27:21.213Z",
       "page": null
@@ -770,12 +1102,120 @@
       }
     },
     "[\"en\",\"Plan: floater tubes\"]": {
-      "checked_at": "2026-12-06T23:27:21.213Z",
+      "checked_at": "2026-12-11T08:33:10.726Z",
       "page": null
     },
     "[\"en\",\"Plan: Floater Tubes\"]": {
-      "checked_at": "2026-12-06T23:27:21.213Z",
+      "checked_at": "2026-12-11T08:33:10.726Z",
       "page": null
+    },
+    "[\"en\",\"Plan: gauntlet\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Gauntlet\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Gauntlet",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Gauntlet",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: gauss minigun triple barrel\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Gauss minigun triple barrel\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Gauss minigun triple barrel",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_minigun_triple_barrel",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: gauss shotgun precise stock\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Gauss shotgun precise stock\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Gauss shotgun precise stock",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_shotgun_precise_stock",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: gauss shotgun refined receiver\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Gauss shotgun refined receiver\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Gauss shotgun refined receiver",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_shotgun_refined_receiver",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: gauss shotgun vicious receiver\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Gauss shotgun vicious receiver\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Gauss shotgun vicious receiver",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_shotgun_vicious_receiver",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: ghoul chair\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Ghoul chair\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Ghoul chair",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Ghoul_chair",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: gorilla chair\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Gorilla chair\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Gorilla chair",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Gorilla_chair",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: hellstorm missile launcher\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Hellstorm missile launcher\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Hellstorm missile launcher",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Hellstorm_missile_launcher",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: meat bag stash box\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Meat bag stash box\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Meat bag stash box",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Meat_bag_stash_box",
+        "evidence": true
+      }
     },
     "[\"en\",\"Plan: plasma caster true capacitor\"]": {
       "checked_at": "2026-12-06T23:27:21.213Z",
@@ -918,6 +1358,102 @@
       "page": {
         "title": "Plan: Super mutant tube",
         "url": "https://fallout.fandom.com/wiki/Plan:_Super_mutant_tube",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: t-65 helm\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: T-65 helm\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: T-65 helm",
+        "url": "https://fallout.fandom.com/wiki/Plan:_T-65_helm",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: t-65 left arm\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: T-65 left arm\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: T-65 left arm",
+        "url": "https://fallout.fandom.com/wiki/Plan:_T-65_left_arm",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: t-65 left leg\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: T-65 left leg\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: T-65 left leg",
+        "url": "https://fallout.fandom.com/wiki/Plan:_T-65_left_leg",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: t-65 right arm\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: T-65 right arm\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: T-65 right arm",
+        "url": "https://fallout.fandom.com/wiki/Plan:_T-65_right_arm",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: t-65 right leg\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: T-65 right leg\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: T-65 right leg",
+        "url": "https://fallout.fandom.com/wiki/Plan:_T-65_right_leg",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: t-65 torso\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: T-65 torso\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: T-65 torso",
+        "url": "https://fallout.fandom.com/wiki/Plan:_T-65_torso",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: turbo-fert fertilizer\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Turbo-Fert fertilizer\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Turbo-Fert fertilizer",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Turbo-Fert_fertilizer",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: unstoppable monster\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Unstoppable Monster\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Plan: Unstoppable Monster",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Unstoppable_Monster",
         "evidence": true
       }
     },
@@ -1124,6 +1660,18 @@
     "[\"en\",\"Santa's Slay Power Armor Paint Set\"]": {
       "checked_at": "2026-12-10T06:54:36.047Z",
       "page": null
+    },
+    "[\"en\",\"Scorched (Fallout 76)\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": null
+    },
+    "[\"en\",\"Scorched\"]": {
+      "checked_at": "2026-12-11T08:33:10.726Z",
+      "page": {
+        "title": "Scorched",
+        "url": "https://fallout.fandom.com/wiki/Scorched",
+        "evidence": true
+      }
     },
     "[\"en\",\"Screaming eagle paint (hmar) (Fallout 76)\"]": {
       "checked_at": "2026-12-10T06:54:36.047Z",

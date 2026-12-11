@@ -1,0 +1,17 @@
+{
+  "alpha": "48428717",
+  "bravo": "84728291",
+  "charlie": "39150256",
+  "generated_at": "2026-12-11T08:33:06.177569427Z",
+  "locale": "de-DE",
+  "resets_at": "2026-12-18T01:00:00Z",
+  "resets_at_local": "2026-12-18T02:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin",
+  "valid_from": "2026-12-11T01:00:00Z",
+  "valid_from_local": "2026-12-11T02:00:00+01:00"
+}

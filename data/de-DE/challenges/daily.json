@@ -1,20 +1,14 @@
 {
   "challenges": [
     {
-      "name": "Sammle Hirnpilz.",
+      "name": "Sammle aufbereitetes Wasser.",
       "score_reward": 250,
       "target": 5
     },
     {
-      "name": "Sammle Seife.",
+      "name": "Finde ein Spielzeug.",
       "score_reward": 250,
-      "target": 2,
-      "tips": [
-        {
-          "title": "Seife: Alle Orte inkl Karte (Burning Springs & Appalachia)",
-          "url": "https://nukaknights.com/blog/seife-alle-orte-inkl-karte.html"
-        }
-      ]
+      "target": 5
     },
     {
       "name": "Goldstern: Schließe eine tägliche Challenge ab.",
@@ -22,48 +16,64 @@
       "target": 6
     },
     {
-      "name": "Bereite eine Hirnpilzsuppe zu.",
+      "name": "Schließe ein Event oder eine Aktivität ab.",
       "score_reward": 250,
       "target": null
     },
     {
-      "name": "Zerstöre einen Roboter.",
+      "name": "Koche poschierten Anglerfisch.",
       "score_reward": 250,
-      "target": 10
+      "target": null
     },
     {
-      "name": "Iss ein vegetarisches Gericht.",
-      "score_reward": 250,
-      "target": 10
-    },
-    {
-      "name": "Hacke ein Terminal.",
+      "name": "Iss eine Dose Cram.",
       "score_reward": 250,
       "target": null,
       "tips": [
         {
-          "title": "Terminals Stufe 0, Stufe 1, Stufe 2 , Stufe 3: Liste und Karte mit Orten",
-          "url": "https://nukaknights.com/blog/terminals-stufe-0-stufe-1-stufe-2-stufe-3-liste-und-karte-mit-orten.html"
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
         }
       ]
     },
     {
-      "name": "Ernte eine Wildpflanze oder einen Pilz.",
-      "score_reward": 250,
-      "target": 12
-    },
-    {
-      "name": "Töte einen menschlichen Gegner.",
+      "name": "Töte einen Wilden Ghul.",
       "score_reward": 250,
       "target": 10
+    },
+    {
+      "name": "Töte einen Angler.",
+      "score_reward": 250,
+      "target": 3,
+      "tips": [
+        {
+          "title": "Alle Kryptiden in Fallout 76",
+          "url": "https://nukaknights.com/blog/alle-kryptiden-in-fallout-76.html"
+        },
+        {
+          "title": "Angler Spawn Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/angler-spawn-orte-inkl-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Knacke ein Schloss.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Schloss knacken: Hier findet ihr Schlösser für Challenges",
+          "url": "https://nukaknights.com/blog/schloss-knacken-hier-findet-ihr-schloesser-fuer-challenges.html"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-09T20:50:47.160943879Z",
+  "generated_at": "2026-12-11T08:33:06.177569427Z",
   "locale": "de-DE",
-  "period_start": "2026-12-09T17:00:00Z",
-  "period_start_local": "2026-12-09T18:00:00+01:00",
-  "reset_at": "2026-12-10T17:00:00Z",
-  "reset_at_local": "2026-12-10T18:00:00+01:00",
+  "period_start": "2026-12-10T17:00:00Z",
+  "period_start_local": "2026-12-10T18:00:00+01:00",
+  "reset_at": "2026-12-11T17:00:00Z",
+  "reset_at_local": "2026-12-11T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

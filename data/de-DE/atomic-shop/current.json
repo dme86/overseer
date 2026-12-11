@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-09T20:50:47.160943879Z",
+  "generated_at": "2026-12-11T08:33:06.177569427Z",
   "locale": "de-DE",
   "offers": [
-    {
-      "active": true,
-      "discount_percent": null,
-      "ends_at": "2026-12-15T17:00:00Z",
-      "ends_at_local": "2026-12-15T18:00:00+01:00",
-      "item": "Beer Bottle String Lights",
-      "offer_type": "weekly",
-      "price_atoms": 350,
-      "price_text": "350",
-      "section": "",
-      "starts_at": "2026-12-08T17:00:00Z",
-      "starts_at_local": "2026-12-08T18:00:00+01:00",
-      "subsection": "Week of December 8"
-    },
     {
       "active": true,
       "discount_percent": null,
@@ -117,15 +103,15 @@
     {
       "active": true,
       "discount_percent": 50,
-      "ends_at": "2026-12-10T17:00:00Z",
-      "ends_at_local": "2026-12-10T18:00:00+01:00",
-      "item": "Responders Rescue Backpack",
+      "ends_at": "2026-12-11T17:00:00Z",
+      "ends_at_local": "2026-12-11T18:00:00+01:00",
+      "item": "Independence Sword",
       "offer_type": "daily",
       "price_atoms": 250,
       "price_text": "250 (50% off!)",
       "section": "",
-      "starts_at": "2026-12-09T17:00:00Z",
-      "starts_at_local": "2026-12-09T18:00:00+01:00",
+      "starts_at": "2026-12-10T17:00:00Z",
+      "starts_at_local": "2026-12-10T18:00:00+01:00",
       "subsection": "Week of December 8"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:25:34.667695204Z",
+  "generated_at": "2026-12-11T08:33:06.177569427Z",
   "locale": "en-US",
   "schedule": [
     {
@@ -7,8 +7,181 @@
       "big_sale": true,
       "ends_at": "2026-12-21T17:00:00Z",
       "ends_at_local": "2026-12-21T12:00:00-05:00",
-      "inventory_complete": false,
-      "items": [],
+      "inventory_complete": true,
+      "items": [
+        {
+          "name": "Plan: Asylum light",
+          "price_gold": 750
+        },
+        {
+          "name": "Plan: Crusader pistol",
+          "price_gold": 2000
+        },
+        {
+          "name": "Plan: Dynamite bundle",
+          "price_gold": 150
+        },
+        {
+          "name": "Plan: Meat bag stash box",
+          "price_gold": 750
+        },
+        {
+          "name": "Plan: Plasma caster aligned sniper barrel",
+          "price_gold": 113
+        },
+        {
+          "name": "Plan: Plasma caster calibrated capacitor",
+          "price_gold": 150
+        },
+        {
+          "name": "Plan: Plasma caster pulse capacitor",
+          "price_gold": 150
+        },
+        {
+          "name": "Plan: T-65 helm",
+          "price_gold": 1238
+        },
+        {
+          "name": "Plan: T-65 left arm",
+          "price_gold": 750
+        },
+        {
+          "name": "Plan: T-65 left leg",
+          "price_gold": 750
+        },
+        {
+          "name": "Plan: T-65 right arm",
+          "price_gold": 750
+        },
+        {
+          "name": "Plan: T-65 right leg",
+          "price_gold": 750
+        },
+        {
+          "name": "Plan: T-65 torso",
+          "price_gold": 938
+        },
+        {
+          "name": "Plan: Ghoul chair",
+          "price_gold": 375
+        },
+        {
+          "name": "Plan: Gorilla chair",
+          "price_gold": 375
+        },
+        {
+          "name": "Plan: Gauntlet",
+          "price_gold": 188
+        },
+        {
+          "name": "Plan: Gauss shotgun precise stock",
+          "price_gold": 75
+        },
+        {
+          "name": "Plan: Gauss shotgun vicious receiver",
+          "price_gold": 150
+        },
+        {
+          "name": "Plan: Gauss shotgun refined receiver",
+          "price_gold": 150
+        },
+        {
+          "name": "Plan: Gauss minigun triple barrel",
+          "price_gold": 113
+        },
+        {
+          "name": "Plan: Flare",
+          "price_gold": 38
+        },
+        {
+          "name": "Plan: Brotherhood recon pocketed armor limb",
+          "price_gold": 188
+        },
+        {
+          "name": "Plan: Brotherhood recon pocketed armor torso",
+          "price_gold": 188
+        },
+        {
+          "name": "Plan: Turbo-Fert fertilizer",
+          "price_gold": 563
+        },
+        {
+          "name": "Plan: Hellstorm missile launcher",
+          "price_gold": 2000
+        },
+        {
+          "name": "Plan: Unstoppable Monster",
+          "price_gold": 1000
+        },
+        {
+          "name": "Bauplan: Cowboy Chaps",
+          "price_gold": 113
+        },
+        {
+          "name": "Plan: Cowboy Duster",
+          "price_gold": 113
+        },
+        {
+          "name": "Bauplan: Cowboy Hat",
+          "price_gold": 75
+        },
+        {
+          "name": "Plan: Solar armor left arm",
+          "price_gold": 563
+        },
+        {
+          "name": "Plan: Solar armor right arm",
+          "price_gold": 563
+        },
+        {
+          "name": "Plan: Solar armor left leg",
+          "price_gold": 563
+        },
+        {
+          "name": "Plan: Solar armor right leg",
+          "price_gold": 563
+        },
+        {
+          "name": "Plan: Solar armor chest piece",
+          "price_gold": 750
+        },
+        {
+          "name": "Plan: Plasma caster true long barrel",
+          "price_gold": 113
+        },
+        {
+          "name": "Plan: Plasma caster true capacitor",
+          "price_gold": 150
+        },
+        {
+          "name": "Plan: Floater freezer grenade",
+          "price_gold": 113
+        },
+        {
+          "name": "Plan: Super mutant tube",
+          "price_gold": 1500
+        },
+        {
+          "name": "Plan: Science chalkboards",
+          "price_gold": 750
+        },
+        {
+          "name": "Plan: Plasma cutter cryo blade",
+          "price_gold": 150
+        },
+        {
+          "name": "Plan: Plasma cutter flaming blade",
+          "price_gold": 150
+        },
+        {
+          "name": "Plan: Plasma cutter shock blade",
+          "price_gold": 150
+        },
+        {
+          "name": "Plan: Floater Tubes",
+          "price_gold": 1500
+        }
+      ],
       "list": 12,
       "location": "Whitespring",
       "starts_at": "2026-12-17T17:00:00Z",

@@ -2,7 +2,7 @@
   "article_month": 12,
   "article_title": "Atomic Shop Monthly Update: December 2026",
   "article_year": 2026,
-  "generated_at": "2026-12-02T02:16:55.965010077Z",
+  "generated_at": "2026-12-11T08:33:06.177569427Z",
   "locale": "en-US",
   "offers": [
     {
@@ -251,19 +251,6 @@
       "starts_at": "2026-12-07T17:00:00Z",
       "starts_at_local": "2026-12-07T12:00:00-05:00",
       "subsection": "Week of December 1"
-    },
-    {
-      "discount_percent": null,
-      "ends_at": "2026-12-15T17:00:00Z",
-      "ends_at_local": "2026-12-15T12:00:00-05:00",
-      "item": "Beer Bottle String Lights",
-      "offer_type": "weekly",
-      "price_atoms": 350,
-      "price_text": "350",
-      "section": "",
-      "starts_at": "2026-12-08T17:00:00Z",
-      "starts_at_local": "2026-12-08T12:00:00-05:00",
-      "subsection": "Week of December 8"
     },
     {
       "discount_percent": null,

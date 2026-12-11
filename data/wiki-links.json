@@ -1,10 +1,290 @@
 {
   "schema_version": 1,
   "links": {
-    "[\"en-US\",\"location\",\"uncanny caverns\"]": {
-      "url": "https://fallout.fandom.com/wiki/Uncanny_Caverns",
-      "title": "Uncanny Caverns",
-      "checked_at": "2026-12-09T20:50:52.985Z"
+    "[\"de-DE\",\"item\",\"bauplan: eis-floater-granate\"]": {
+      "url": "https://fallout.fandom.com/wiki/Floater_freezer_grenade",
+      "title": "Floater freezer grenade",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: plasmaschneider (flammen-klinge)\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
+      "title": "Plasma cutter",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: plasmaschneider (kryo-klinge)\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
+      "title": "Plasma cutter",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: plasmaschneider (schock-klinge)\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
+      "title": "Plasma cutter",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: plasmawerfer (impuls-kondensator)\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_caster_(Fallout_76)",
+      "title": "Plasma caster (Fallout 76)",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: plasmawerfer (justierter scharfschützenlauf)\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_caster_(Fallout_76)",
+      "title": "Plasma caster (Fallout 76)",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: plasmawerfer (kalibrierter kondensator)\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_caster_(Fallout_76)",
+      "title": "Plasma caster (Fallout 76)",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: plasmawerfer (solider kondensator)\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_caster_(Fallout_76)",
+      "title": "Plasma caster (Fallout 76)",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: plasmawerfer (solider verlängerter lauf)\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_caster_(Fallout_76)",
+      "title": "Plasma caster (Fallout 76)",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: solarrüstung - brustteil\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: solarrüstung - linker arm\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: solarrüstung - linkes bein\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: solarrüstung - rechter arm\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: solarrüstung - rechtes bein\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: supermutanten-röhre\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Super_mutant_tube",
+      "title": "Plan: Super mutant tube",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"de-DE\",\"item\",\"bauplan: wissenschafts-kreidetafeln\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Science_chalkboards",
+      "title": "Plan: Science chalkboards",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"enemy\",\"scorched\"]": {
+      "url": "https://fallout.fandom.com/wiki/Scorched",
+      "title": "Scorched",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: asylum light\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Asylum_light",
+      "title": "Plan: Asylum light",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: brotherhood recon pocketed armor limb\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Brotherhood_recon_pocketed_armor_limb",
+      "title": "Plan: Brotherhood recon pocketed armor limb",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: brotherhood recon pocketed armor torso\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Brotherhood_recon_pocketed_armor_torso",
+      "title": "Plan: Brotherhood recon pocketed armor torso",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: crusader pistol\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Crusader_pistol",
+      "title": "Plan: Crusader pistol",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: dynamite bundle\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Dynamite_bundle",
+      "title": "Plan: Dynamite bundle",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: flare\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Flare",
+      "title": "Plan: Flare",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: floater freezer grenade\"]": {
+      "url": "https://fallout.fandom.com/wiki/Floater_freezer_grenade",
+      "title": "Floater freezer grenade",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: gauntlet\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Gauntlet",
+      "title": "Plan: Gauntlet",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: gauss minigun triple barrel\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_minigun_triple_barrel",
+      "title": "Plan: Gauss minigun triple barrel",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: gauss shotgun precise stock\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_shotgun_precise_stock",
+      "title": "Plan: Gauss shotgun precise stock",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: gauss shotgun refined receiver\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_shotgun_refined_receiver",
+      "title": "Plan: Gauss shotgun refined receiver",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: gauss shotgun vicious receiver\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_shotgun_vicious_receiver",
+      "title": "Plan: Gauss shotgun vicious receiver",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: ghoul chair\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Ghoul_chair",
+      "title": "Plan: Ghoul chair",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: gorilla chair\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Gorilla_chair",
+      "title": "Plan: Gorilla chair",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: hellstorm missile launcher\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Hellstorm_missile_launcher",
+      "title": "Plan: Hellstorm missile launcher",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: meat bag stash box\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Meat_bag_stash_box",
+      "title": "Plan: Meat bag stash box",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: plasma caster aligned sniper barrel\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_caster_(Fallout_76)",
+      "title": "Plasma caster (Fallout 76)",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: plasma caster calibrated capacitor\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_caster_(Fallout_76)",
+      "title": "Plasma caster (Fallout 76)",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: plasma caster pulse capacitor\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_caster_(Fallout_76)",
+      "title": "Plasma caster (Fallout 76)",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: plasma caster true capacitor\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_caster_(Fallout_76)",
+      "title": "Plasma caster (Fallout 76)",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: plasma caster true long barrel\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_caster_(Fallout_76)",
+      "title": "Plasma caster (Fallout 76)",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: plasma cutter cryo blade\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
+      "title": "Plasma cutter",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: plasma cutter flaming blade\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
+      "title": "Plasma cutter",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: plasma cutter shock blade\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
+      "title": "Plasma cutter",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: science chalkboards\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Science_chalkboards",
+      "title": "Plan: Science chalkboards",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: solar armor chest piece\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: solar armor left arm\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: solar armor left leg\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: solar armor right arm\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: solar armor right leg\"]": {
+      "url": "https://fallout.fandom.com/wiki/Solar_armor",
+      "title": "Solar armor",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: super mutant tube\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Super_mutant_tube",
+      "title": "Plan: Super mutant tube",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"item\",\"plan: t-65 helm\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_T-65_helm",
+      "title": "Plan: T-65 helm",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: t-65 left arm\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_T-65_left_arm",
+      "title": "Plan: T-65 left arm",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: t-65 left leg\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_T-65_left_leg",
+      "title": "Plan: T-65 left leg",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: t-65 right arm\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_T-65_right_arm",
+      "title": "Plan: T-65 right arm",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: t-65 right leg\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_T-65_right_leg",
+      "title": "Plan: T-65 right leg",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: t-65 torso\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_T-65_torso",
+      "title": "Plan: T-65 torso",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: turbo-fert fertilizer\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Turbo-Fert_fertilizer",
+      "title": "Plan: Turbo-Fert fertilizer",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"item\",\"plan: unstoppable monster\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Unstoppable_Monster",
+      "title": "Plan: Unstoppable Monster",
+      "checked_at": "2026-12-11T08:33:10.726Z"
+    },
+    "[\"en-US\",\"location\",\"glassed cavern\"]": {
+      "url": "https://fallout.fandom.com/wiki/Glassed_cavern",
+      "title": "Glassed cavern",
+      "checked_at": "2026-12-11T08:33:10.726Z"
     },
     "[\"en-US\",\"shop\",\"alien invader power armor paint\"]": {
       "url": "https://fallout.fandom.com/wiki/Alien_invader_power_armor_paint",

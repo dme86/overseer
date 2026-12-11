@@ -1,20 +1,14 @@
 {
   "challenges": [
     {
-      "name": "Collect Brain Fungus",
+      "name": "Collect Purified Water",
       "score_reward": 250,
       "target": 5
     },
     {
-      "name": "Collect Soap",
+      "name": "Collect a Toy",
       "score_reward": 250,
-      "target": 2,
-      "tips": [
-        {
-          "title": "Soap: All Locations incl Map (Burning Springs & Appalachia)",
-          "url": "https://nukaknights.com/articles/soap-all-locations-incl-map.html"
-        }
-      ]
+      "target": 5
     },
     {
       "name": "Gold Star: Complete a Daily Challenge",
@@ -22,48 +16,64 @@
       "target": 6
     },
     {
-      "name": "Cook Brain Fungus Soup",
+      "name": "Complete an Event or Activity",
       "score_reward": 250,
       "target": null
     },
     {
-      "name": "Destroy a Robot",
+      "name": "Cook Poached Angler",
       "score_reward": 250,
-      "target": 10
+      "target": null
     },
     {
-      "name": "Eat a Plant-based Meal",
-      "score_reward": 250,
-      "target": 10
-    },
-    {
-      "name": "Hack a Terminal",
+      "name": "Eat a tin of Cram",
       "score_reward": 250,
       "target": null,
       "tips": [
         {
-          "title": "Terminals Level 0, Level 1, Level 2, Level 3: List and Map of Locations",
-          "url": "https://nukaknights.com/articles/terminals-level-0-level-1-level-2-level-3-list-and-map-of-locations.html"
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
         }
       ]
     },
     {
-      "name": "Harvest a Wild Plant or Fungi",
-      "score_reward": 250,
-      "target": 12
-    },
-    {
-      "name": "Kill a Human Enemy",
+      "name": "Kill a Feral Ghoul",
       "score_reward": 250,
       "target": 10
+    },
+    {
+      "name": "Kill an Angler",
+      "score_reward": 250,
+      "target": 3,
+      "tips": [
+        {
+          "title": "All Cryptids in Fallout 76",
+          "url": "https://nukaknights.com/articles/all-cryptids-in-fallout-76.html"
+        },
+        {
+          "title": "Angler Spawn Locations incl Map",
+          "url": "https://nukaknights.com/articles/angler-spawn-locations-incl-map.html"
+        }
+      ]
+    },
+    {
+      "name": "Pick a Lock",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Pick a lock: Here you can find locks for challenges",
+          "url": "https://nukaknights.com/articles/pick-a-lock-here-you-can-find-locks-for-challenges.html"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-09T20:50:47.160943879Z",
+  "generated_at": "2026-12-11T08:33:06.177569427Z",
   "locale": "en-US",
-  "period_start": "2026-12-09T17:00:00Z",
-  "period_start_local": "2026-12-09T12:00:00-05:00",
-  "reset_at": "2026-12-10T17:00:00Z",
-  "reset_at_local": "2026-12-10T12:00:00-05:00",
+  "period_start": "2026-12-10T17:00:00Z",
+  "period_start_local": "2026-12-10T12:00:00-05:00",
+  "reset_at": "2026-12-11T17:00:00Z",
+  "reset_at_local": "2026-12-11T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

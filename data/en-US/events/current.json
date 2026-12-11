@@ -1,6 +1,17 @@
 {
-  "active": [],
-  "generated_at": "2026-12-10T14:25:34.667695204Z",
+  "active": [
+    {
+      "active": true,
+      "ends_at": "2026-12-14T17:00:00Z",
+      "ends_at_local": "2026-12-14T12:00:00-05:00",
+      "starts_at": "2026-12-10T17:00:00Z",
+      "starts_at_local": "2026-12-10T12:00:00-05:00",
+      "tags": [],
+      "title": "Murmrgh`s Special Pick",
+      "url": "https://nukaknights.com/events/6260987344018991/murmrgh-s-special-pick/"
+    }
+  ],
+  "generated_at": "2026-12-11T08:33:06.177569427Z",
   "locale": "en-US",
   "schema_version": 1,
   "source": {
@@ -9,28 +20,6 @@
   },
   "timezone": "America/New_York",
   "upcoming": [
-    {
-      "active": false,
-      "ends_at": null,
-      "ends_at_local": null,
-      "starts_at": "2026-12-10T15:00:00Z",
-      "starts_at_local": "2026-12-10T10:00:00-05:00",
-      "tags": [
-        "maintenance"
-      ],
-      "title": "Update / Maintenance for Hotfix on Patch 72",
-      "url": "https://nukaknights.com/events/6260987344019000/update--maintenance-for-hotfix-on-patch-72/"
-    },
-    {
-      "active": false,
-      "ends_at": "2026-12-14T17:00:00Z",
-      "ends_at_local": "2026-12-14T12:00:00-05:00",
-      "starts_at": "2026-12-10T17:00:00Z",
-      "starts_at_local": "2026-12-10T12:00:00-05:00",
-      "tags": [],
-      "title": "Murmrgh`s Special Pick",
-      "url": "https://nukaknights.com/events/6260987344018991/murmrgh-s-special-pick/"
-    },
     {
       "active": false,
       "ends_at": "2026-12-29T17:00:00Z",

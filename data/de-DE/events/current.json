@@ -1,6 +1,17 @@
 {
-  "active": [],
-  "generated_at": "2026-12-10T14:25:34.667695204Z",
+  "active": [
+    {
+      "active": true,
+      "ends_at": "2026-12-14T17:00:00Z",
+      "ends_at_local": "2026-12-14T18:00:00+01:00",
+      "starts_at": "2026-12-10T17:00:00Z",
+      "starts_at_local": "2026-12-10T18:00:00+01:00",
+      "tags": [],
+      "title": "Murmrghs Geheime Auswahl",
+      "url": "https://nukaknights.com/event/6260987344018991/murmrghs-geheime-auswahl/"
+    }
+  ],
+  "generated_at": "2026-12-11T08:33:06.177569427Z",
   "locale": "de-DE",
   "schema_version": 1,
   "source": {
@@ -9,28 +20,6 @@
   },
   "timezone": "Europe/Berlin",
   "upcoming": [
-    {
-      "active": false,
-      "ends_at": null,
-      "ends_at_local": null,
-      "starts_at": "2026-12-10T15:00:00Z",
-      "starts_at_local": "2026-12-10T16:00:00+01:00",
-      "tags": [
-        "maintenance"
-      ],
-      "title": "Update / Wartung für Hotfix on Patch 72",
-      "url": "https://nukaknights.com/event/6260987344019000/update--wartung-fuer-hotfix-on-patch-72/"
-    },
-    {
-      "active": false,
-      "ends_at": "2026-12-14T17:00:00Z",
-      "ends_at_local": "2026-12-14T18:00:00+01:00",
-      "starts_at": "2026-12-10T17:00:00Z",
-      "starts_at_local": "2026-12-10T18:00:00+01:00",
-      "tags": [],
-      "title": "Murmrghs Geheime Auswahl",
-      "url": "https://nukaknights.com/event/6260987344018991/murmrghs-geheime-auswahl/"
-    },
     {
       "active": false,
       "ends_at": "2026-12-29T17:00:00Z",

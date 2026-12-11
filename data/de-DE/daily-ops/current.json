@@ -1,17 +1,17 @@
 {
-  "enemies": "Roboter",
-  "generated_at": "2026-12-09T20:50:47.160943879Z",
+  "enemies": "Verbrannte",
+  "generated_at": "2026-12-11T08:33:06.177569427Z",
   "locale": "de-DE",
-  "location": "Unheimliche Höhlen",
-  "mode": "Verbindungsgerät",
+  "location": "Verglaste Höhle",
+  "mode": "Entschlüsselung",
   "mutations": [
-    "Tödlicher Blick",
-    "Aktive Tarnung"
+    "Wilder Schlag",
+    "Reflektierende Haut"
   ],
-  "period_start": "2026-12-09T17:00:00Z",
-  "period_start_local": "2026-12-09T18:00:00+01:00",
-  "reset_at": "2026-12-10T17:00:00Z",
-  "reset_at_local": "2026-12-10T18:00:00+01:00",
+  "period_start": "2026-12-10T17:00:00Z",
+  "period_start_local": "2026-12-10T18:00:00+01:00",
+  "reset_at": "2026-12-11T17:00:00Z",
+  "reset_at_local": "2026-12-11T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
