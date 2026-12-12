@@ -1,0 +1,103 @@
+{
+  "challenges": [
+    {
+      "name": "Collect a Plunger",
+      "score_reward": 250,
+      "target": 3,
+      "tips": [
+        {
+          "title": "Plungers - All Locations & Map",
+          "url": "https://nukaknights.com/articles/plungers-all-locations-and-map.html"
+        }
+      ]
+    },
+    {
+      "name": "Drink Purified Water",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Collect a box of Sugar Bombs",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Sugar Bombs - All Locations incl. Map",
+          "url": "https://nukaknights.com/articles/sugar-bombs-all-locations-incl-map.html"
+        },
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Complete an Event or Activity while in a Team",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Eat a box of Sugar Bombs",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Sugar Bombs - All Locations incl. Map",
+          "url": "https://nukaknights.com/articles/sugar-bombs-all-locations-incl-map.html"
+        },
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Kill a Creature while in a Team",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Kill a Floater",
+      "score_reward": 250,
+      "target": 3,
+      "tips": [
+        {
+          "title": "Floater: Find Floaters on these locations (with map)",
+          "url": "https://nukaknights.com/articles/floater-find-floaters-on-these-locations-with-map.html"
+        }
+      ]
+    },
+    {
+      "name": "Take a Camera Picture of a Stingwing",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Camera: This is the quickest way to get the ProSnap Deluxe camera",
+          "url": "https://nukaknights.com/articles/camera-this-is-the-quickest-way-to-get-the-prosnap-deluxe-camera.html"
+        },
+        {
+          "title": "Stingwing Locations incl Map in Burning Springs & Appalachia",
+          "url": "https://nukaknights.com/articles/stingwing-locations-incl-map-in-burning-springs-and-appalachia.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-12T05:51:28.506850571Z",
+  "locale": "en-US",
+  "period_start": "2026-12-11T17:00:00Z",
+  "period_start_local": "2026-12-11T12:00:00-05:00",
+  "reset_at": "2026-12-12T17:00:00Z",
+  "reset_at_local": "2026-12-12T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

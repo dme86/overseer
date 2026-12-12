@@ -1,17 +1,17 @@
 {
-  "enemies": "Scorched",
-  "generated_at": "2026-12-11T08:33:06.177569427Z",
+  "enemies": "Overgrown",
+  "generated_at": "2026-12-12T05:51:28.506850571Z",
   "locale": "en-US",
-  "location": "Glassed Cavern",
-  "mode": "Decryption",
+  "location": "Charleston Capitol Building",
+  "mode": "Uplink",
   "mutations": [
-    "Savage Strike",
-    "Reflective Skin"
+    "Piercing Gaze",
+    "Volatile"
   ],
-  "period_start": "2026-12-10T17:00:00Z",
-  "period_start_local": "2026-12-10T12:00:00-05:00",
-  "reset_at": "2026-12-11T17:00:00Z",
-  "reset_at_local": "2026-12-11T12:00:00-05:00",
+  "period_start": "2026-12-11T17:00:00Z",
+  "period_start_local": "2026-12-11T12:00:00-05:00",
+  "reset_at": "2026-12-12T17:00:00Z",
+  "reset_at_local": "2026-12-12T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

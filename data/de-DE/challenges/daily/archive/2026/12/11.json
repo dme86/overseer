@@ -1,0 +1,103 @@
+{
+  "challenges": [
+    {
+      "name": "Sammle einen Pümpel auf.",
+      "score_reward": 250,
+      "target": 3,
+      "tips": [
+        {
+          "title": "Pümpel finden: Alle Orte mit Karte",
+          "url": "https://nukaknights.com/blog/puempel-finden-alle-orte-mit-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Trinke aufbereitetes Wasser.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Sammle eine Packung Zuckerbomben.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Zuckerbomben - Alle Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/zuckerbomben-alle-orte-inkl-karte.html"
+        },
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Schließe ein Event oder eine Aktivität ab, während du in einem Team bist.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Iss eine Packung Zuckerbomben.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Zuckerbomben - Alle Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/zuckerbomben-alle-orte-inkl-karte.html"
+        },
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte eine Kreatur, während du in einem Team bist.",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Töte einen Floater.",
+      "score_reward": 250,
+      "target": 3,
+      "tips": [
+        {
+          "title": "Floater: An diesen Orten findet ihr sie (inkl Karte)",
+          "url": "https://nukaknights.com/blog/floater-an-diesen-orten-findet-ihr-sie-inkl-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Schieße mit deiner Kamera ein Foto eines Stechflüglers.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Kamera: So bekommt ihr die ProSnap Deluxe Kamera am schnellsten",
+          "url": "https://nukaknights.com/blog/kamera-so-bekommt-ihr-die-prosnap-deluxe-kamera-am-schnellsten.html"
+        },
+        {
+          "title": "Stechflügler Orte inkl Karte in Burning Springs & Appalachia",
+          "url": "https://nukaknights.com/blog/stechfluegler-orte-inkl-karte-in-burning-springs-and-appalachia.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-12T05:51:28.506850571Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-11T17:00:00Z",
+  "period_start_local": "2026-12-11T18:00:00+01:00",
+  "reset_at": "2026-12-12T17:00:00Z",
+  "reset_at_local": "2026-12-12T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}
