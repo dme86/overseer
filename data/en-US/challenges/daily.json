@@ -1,20 +1,26 @@
 {
   "challenges": [
     {
-      "name": "Collect a Plunger",
+      "name": "Collect a box of Blamco Brand Mac and Cheese",
       "score_reward": 250,
-      "target": 3,
+      "target": null,
       "tips": [
         {
-          "title": "Plungers - All Locations & Map",
-          "url": "https://nukaknights.com/articles/plungers-all-locations-and-map.html"
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
         }
       ]
     },
     {
-      "name": "Drink Purified Water",
+      "name": "Eat a box of Blamco Brand Mac and Cheese",
       "score_reward": 250,
-      "target": 2
+      "target": null,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
     },
     {
       "name": "Gold Star: Complete a Daily Challenge",
@@ -22,78 +28,60 @@
       "target": 6
     },
     {
-      "name": "Collect a box of Sugar Bombs",
+      "name": "Collect a Teapot",
       "score_reward": 250,
-      "target": null,
+      "target": 2,
       "tips": [
         {
-          "title": "Sugar Bombs - All Locations incl. Map",
-          "url": "https://nukaknights.com/articles/sugar-bombs-all-locations-incl-map.html"
-        },
-        {
-          "title": "Pre-war food: Map with all Locations",
-          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+          "title": "Teapot Locations: how to find teapots for challenges",
+          "url": "https://nukaknights.com/articles/teapot-this-is-how-to-find-teapots-for-the-challenges.html"
         }
       ]
     },
     {
-      "name": "Complete an Event or Activity while in a Team",
+      "name": "Consume an Alcoholic Beverage while on a Team",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Craft Ammo at a Workbench",
+      "score_reward": 250,
+      "target": 50
+    },
+    {
+      "name": "Deal a Critical Hit to a Radtoad in VATS",
       "score_reward": 250,
       "target": null
     },
     {
-      "name": "Eat a box of Sugar Bombs",
+      "name": "Gain XP",
       "score_reward": 250,
-      "target": null,
+      "target": 2500,
       "tips": [
         {
-          "title": "Sugar Bombs - All Locations incl. Map",
-          "url": "https://nukaknights.com/articles/sugar-bombs-all-locations-incl-map.html"
-        },
-        {
-          "title": "Pre-war food: Map with all Locations",
-          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+          "title": "Faster level up, Max XP Buffs,Tips for Double XP Weekend or Scoreboard",
+          "url": "https://nukaknights.com/articles/faster-and-better-leveling-solo-and-team-all-tips-for-a-successful-double-xp-weekend.html"
         }
       ]
     },
     {
-      "name": "Kill a Creature while in a Team",
+      "name": "Kill an Enemy with any Pistol",
       "score_reward": 250,
-      "target": 10
-    },
-    {
-      "name": "Kill a Floater",
-      "score_reward": 250,
-      "target": 3,
+      "target": 8,
       "tips": [
         {
-          "title": "Floater: Find Floaters on these locations (with map)",
-          "url": "https://nukaknights.com/articles/floater-find-floaters-on-these-locations-with-map.html"
-        }
-      ]
-    },
-    {
-      "name": "Take a Camera Picture of a Stingwing",
-      "score_reward": 250,
-      "target": null,
-      "tips": [
-        {
-          "title": "Camera: This is the quickest way to get the ProSnap Deluxe camera",
-          "url": "https://nukaknights.com/articles/camera-this-is-the-quickest-way-to-get-the-prosnap-deluxe-camera.html"
-        },
-        {
-          "title": "Stingwing Locations incl Map in Burning Springs & Appalachia",
-          "url": "https://nukaknights.com/articles/stingwing-locations-incl-map-in-burning-springs-and-appalachia.html"
+          "title": "Dom Pedro: How to get the Ghoul Revolver (All Mods)",
+          "url": "https://nukaknights.com/articles/dom-pedro-the-ghoul-revolver-all-mods.html"
         }
       ]
     }
   ],
-  "generated_at": "2026-12-12T05:51:28.506850571Z",
+  "generated_at": "2026-12-12T22:04:15.490000434Z",
   "locale": "en-US",
-  "period_start": "2026-12-11T17:00:00Z",
-  "period_start_local": "2026-12-11T12:00:00-05:00",
-  "reset_at": "2026-12-12T17:00:00Z",
-  "reset_at_local": "2026-12-12T12:00:00-05:00",
+  "period_start": "2026-12-12T17:00:00Z",
+  "period_start_local": "2026-12-12T12:00:00-05:00",
+  "reset_at": "2026-12-13T17:00:00Z",
+  "reset_at_local": "2026-12-13T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

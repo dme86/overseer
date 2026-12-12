@@ -1,0 +1,91 @@
+{
+  "challenges": [
+    {
+      "name": "Collect a box of Blamco Brand Mac and Cheese",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Eat a box of Blamco Brand Mac and Cheese",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Collect a Teapot",
+      "score_reward": 250,
+      "target": 2,
+      "tips": [
+        {
+          "title": "Teapot Locations: how to find teapots for challenges",
+          "url": "https://nukaknights.com/articles/teapot-this-is-how-to-find-teapots-for-the-challenges.html"
+        }
+      ]
+    },
+    {
+      "name": "Consume an Alcoholic Beverage while on a Team",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Craft Ammo at a Workbench",
+      "score_reward": 250,
+      "target": 50
+    },
+    {
+      "name": "Deal a Critical Hit to a Radtoad in VATS",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Gain XP",
+      "score_reward": 250,
+      "target": 2500,
+      "tips": [
+        {
+          "title": "Faster level up, Max XP Buffs,Tips for Double XP Weekend or Scoreboard",
+          "url": "https://nukaknights.com/articles/faster-and-better-leveling-solo-and-team-all-tips-for-a-successful-double-xp-weekend.html"
+        }
+      ]
+    },
+    {
+      "name": "Kill an Enemy with any Pistol",
+      "score_reward": 250,
+      "target": 8,
+      "tips": [
+        {
+          "title": "Dom Pedro: How to get the Ghoul Revolver (All Mods)",
+          "url": "https://nukaknights.com/articles/dom-pedro-the-ghoul-revolver-all-mods.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-12T22:04:15.490000434Z",
+  "locale": "en-US",
+  "period_start": "2026-12-12T17:00:00Z",
+  "period_start_local": "2026-12-12T12:00:00-05:00",
+  "reset_at": "2026-12-13T17:00:00Z",
+  "reset_at_local": "2026-12-13T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

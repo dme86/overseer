@@ -1,11 +1,6 @@
 {
   "schema_version": 1,
   "links": {
-    "[\"de-DE\",\"enemy\",\"überwucherte\"]": {
-      "url": "https://fallout.fandom.com/wiki/Overgrown",
-      "title": "Overgrown",
-      "checked_at": "2026-12-06T23:27:21.213Z"
-    },
     "[\"de-DE\",\"item\",\"bauplan: eis-floater-granate\"]": {
       "url": "https://fallout.fandom.com/wiki/Floater_freezer_grenade",
       "title": "Floater freezer grenade",
@@ -86,10 +81,10 @@
       "title": "Plan: Science chalkboards",
       "checked_at": "2026-12-06T23:27:21.213Z"
     },
-    "[\"en-US\",\"enemy\",\"overgrown\"]": {
-      "url": "https://fallout.fandom.com/wiki/Overgrown",
-      "title": "Overgrown",
-      "checked_at": "2026-12-06T23:27:21.213Z"
+    "[\"en-US\",\"enemy\",\"blood eagles\"]": {
+      "url": "https://fallout.fandom.com/wiki/Blood_Eagles",
+      "title": "Blood Eagles",
+      "checked_at": "2026-12-12T22:04:20.173Z"
     },
     "[\"en-US\",\"item\",\"plan: asylum light\"]": {
       "url": "https://fallout.fandom.com/wiki/Plan:_Asylum_light",
@@ -285,11 +280,6 @@
       "url": "https://fallout.fandom.com/wiki/Plan:_Unstoppable_Monster",
       "title": "Plan: Unstoppable Monster",
       "checked_at": "2026-12-11T08:33:10.726Z"
-    },
-    "[\"en-US\",\"location\",\"charleston capitol building\"]": {
-      "url": "https://fallout.fandom.com/wiki/Charleston_Capitol_Building",
-      "title": "Charleston Capitol Building",
-      "checked_at": "2026-12-12T05:51:35.664Z"
     },
     "[\"en-US\",\"shop\",\"alien invader power armor paint\"]": {
       "url": "https://fallout.fandom.com/wiki/Alien_invader_power_armor_paint",
