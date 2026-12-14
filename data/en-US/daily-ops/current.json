@@ -1,17 +1,17 @@
 {
-  "enemies": "Blood Eagles",
-  "generated_at": "2026-12-12T22:04:15.490000434Z",
+  "enemies": "Mothman Cultists",
+  "generated_at": "2026-12-14T07:03:19.291115838Z",
   "locale": "en-US",
-  "location": "Garrahan Mining Headquarter",
-  "mode": "Decryption",
+  "location": "Morgantown High School",
+  "mode": "Uplink",
   "mutations": [
-    "Savage Strike",
-    "Freezing Touch"
+    "Piercing Gaze",
+    "Active Camouflage"
   ],
-  "period_start": "2026-12-12T17:00:00Z",
-  "period_start_local": "2026-12-12T12:00:00-05:00",
-  "reset_at": "2026-12-13T17:00:00Z",
-  "reset_at_local": "2026-12-13T12:00:00-05:00",
+  "period_start": "2026-12-13T17:00:00Z",
+  "period_start_local": "2026-12-13T12:00:00-05:00",
+  "reset_at": "2026-12-14T17:00:00Z",
+  "reset_at_local": "2026-12-14T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

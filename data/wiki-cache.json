@@ -233,6 +233,22 @@
       "checked_at": "2026-12-12T22:04:20.173Z",
       "page": null
     },
+    "[\"de\",\"Morgantown high school\"]": {
+      "checked_at": "2026-12-14T07:03:24.066Z",
+      "page": null
+    },
+    "[\"de\",\"Morgantown High School\"]": {
+      "checked_at": "2026-12-14T07:03:24.066Z",
+      "page": null
+    },
+    "[\"de\",\"Mottenmann kultisten\"]": {
+      "checked_at": "2026-12-14T07:03:24.066Z",
+      "page": null
+    },
+    "[\"de\",\"Mottenmann Kultisten\"]": {
+      "checked_at": "2026-12-14T07:03:24.066Z",
+      "page": null
+    },
     "[\"de\",\"Roboter\"]": {
       "checked_at": "2026-12-09T20:50:52.985Z",
       "page": {
@@ -879,6 +895,42 @@
     },
     "[\"en\",\"Military Intel Officer Uniform w/ Beret and Dress Cover\"]": {
       "checked_at": "2026-12-13T13:22:55.094Z",
+      "page": null
+    },
+    "[\"en\",\"Morgantown high school (Fallout 76)\"]": {
+      "checked_at": "2026-12-14T07:03:24.066Z",
+      "page": null
+    },
+    "[\"en\",\"Morgantown High School (Fallout 76)\"]": {
+      "checked_at": "2026-12-14T07:03:24.066Z",
+      "page": null
+    },
+    "[\"en\",\"Morgantown high school\"]": {
+      "checked_at": "2026-12-14T07:03:24.066Z",
+      "page": null
+    },
+    "[\"en\",\"Morgantown High School\"]": {
+      "checked_at": "2026-12-14T07:03:24.066Z",
+      "page": {
+        "title": "Morgantown High School",
+        "url": "https://fallout.fandom.com/wiki/Morgantown_High_School",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Mothman cultists (Fallout 76)\"]": {
+      "checked_at": "2026-12-14T07:03:24.066Z",
+      "page": null
+    },
+    "[\"en\",\"Mothman Cultists (Fallout 76)\"]": {
+      "checked_at": "2026-12-14T07:03:24.066Z",
+      "page": null
+    },
+    "[\"en\",\"Mothman cultists\"]": {
+      "checked_at": "2026-12-14T07:03:24.066Z",
+      "page": null
+    },
+    "[\"en\",\"Mothman Cultists\"]": {
+      "checked_at": "2026-12-14T07:03:24.066Z",
       "page": null
     },
     "[\"en\",\"Mountain army base bundle (Fallout 76)\"]": {

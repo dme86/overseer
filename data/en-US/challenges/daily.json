@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Collect a box of Blamco Brand Mac and Cheese",
+      "name": "Eat Dog Food",
       "score_reward": 250,
-      "target": null,
+      "target": 5,
       "tips": [
         {
           "title": "Pre-war food: Map with all Locations",
@@ -12,13 +12,33 @@
       ]
     },
     {
-      "name": "Eat a box of Blamco Brand Mac and Cheese",
+      "name": "Eat a Meat-based Meal",
       "score_reward": 250,
-      "target": null,
+      "target": 10,
       "tips": [
         {
-          "title": "Pre-war food: Map with all Locations",
-          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+          "title": "Burning Springs Spawn Map Radhogs / RAD Scorpions / Deathclaws / Ogua & Rust Raiders",
+          "url": "https://nukaknights.com/articles/burning-springs-spawn-map-radhogs-rad-scorpions-deathclaws-ogua-and-rust-raiders.html"
+        },
+        {
+          "title": "Radstag: All spawn locations incl a map",
+          "url": "https://nukaknights.com/articles/radstag-all-spawn-locations-incl-a-map.html"
+        },
+        {
+          "title": "Mole Rats Spawn Locations incl Map",
+          "url": "https://nukaknights.com/articles/mole-rats-spawn-locations-incl-map.html"
+        },
+        {
+          "title": "Squirrel Spawns: All Locations incl Map",
+          "url": "https://nukaknights.com/articles/squirrel-spawns-all-locations-incl-map.html"
+        },
+        {
+          "title": "Yao Guai Spawns: All Locations incl Map",
+          "url": "https://nukaknights.com/articles/yao-guai-spawns-all-locations-incl-map.html"
+        },
+        {
+          "title": "Seasonal Fish, new local Legend, new Recipes & Challenges (incl Winter)",
+          "url": "https://nukaknights.com/articles/seasonal-fish-new-local-legend-new-recipes-and-challenges.html"
         }
       ]
     },
@@ -28,60 +48,54 @@
       "target": 6
     },
     {
-      "name": "Collect a Teapot",
-      "score_reward": 250,
-      "target": 2,
-      "tips": [
-        {
-          "title": "Teapot Locations: how to find teapots for challenges",
-          "url": "https://nukaknights.com/articles/teapot-this-is-how-to-find-teapots-for-the-challenges.html"
-        }
-      ]
-    },
-    {
-      "name": "Consume an Alcoholic Beverage while on a Team",
-      "score_reward": 250,
-      "target": 5
-    },
-    {
-      "name": "Craft Ammo at a Workbench",
-      "score_reward": 250,
-      "target": 50
-    },
-    {
-      "name": "Deal a Critical Hit to a Radtoad in VATS",
+      "name": "Chew some Bubblegum",
       "score_reward": 250,
       "target": null
     },
     {
-      "name": "Gain XP",
+      "name": "Complete a Daily Operation!",
       "score_reward": 250,
-      "target": 2500,
+      "target": null,
       "tips": [
         {
-          "title": "Faster level up, Max XP Buffs,Tips for Double XP Weekend or Scoreboard",
-          "url": "https://nukaknights.com/articles/faster-and-better-leveling-solo-and-team-all-tips-for-a-successful-double-xp-weekend.html"
+          "title": "Daily Ops: New & seasonal Rewards 2026",
+          "url": "https://nukaknights.com/articles/all-about-the-daily-ops.html"
         }
       ]
     },
     {
-      "name": "Kill an Enemy with any Pistol",
+      "name": "Craft any Chems",
       "score_reward": 250,
-      "target": 8,
+      "target": 2
+    },
+    {
+      "name": "Kill a Chicken or Thrasher",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Kill an Enemy in the Mire Region",
+      "score_reward": 250,
+      "target": 5,
       "tips": [
         {
-          "title": "Dom Pedro: How to get the Ghoul Revolver (All Mods)",
-          "url": "https://nukaknights.com/articles/dom-pedro-the-ghoul-revolver-all-mods.html"
+          "title": "Burning Springs: Map with all locations, regions & no-camp zones",
+          "url": "https://nukaknights.com/articles/burning-springs-map-with-all-locations-regions-and-no-camp-zones.html"
         }
       ]
+    },
+    {
+      "name": "Take a Chem",
+      "score_reward": 250,
+      "target": 2
     }
   ],
-  "generated_at": "2026-12-12T22:04:15.490000434Z",
+  "generated_at": "2026-12-14T07:03:19.291115838Z",
   "locale": "en-US",
-  "period_start": "2026-12-12T17:00:00Z",
-  "period_start_local": "2026-12-12T12:00:00-05:00",
-  "reset_at": "2026-12-13T17:00:00Z",
-  "reset_at_local": "2026-12-13T12:00:00-05:00",
+  "period_start": "2026-12-13T17:00:00Z",
+  "period_start_local": "2026-12-13T12:00:00-05:00",
+  "reset_at": "2026-12-14T17:00:00Z",
+  "reset_at_local": "2026-12-14T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

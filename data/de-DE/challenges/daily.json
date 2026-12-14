@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Sammle eine Packung Blamco Mac and Cheese auf.",
+      "name": "Iss Hundefutter.",
       "score_reward": 250,
-      "target": null,
+      "target": 5,
       "tips": [
         {
           "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
@@ -12,13 +12,33 @@
       ]
     },
     {
-      "name": "Iss eine Packung Blamco Mac and Cheese.",
+      "name": "Iss ein Fleischgericht.",
       "score_reward": 250,
-      "target": null,
+      "target": 10,
       "tips": [
         {
-          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
-          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+          "title": "Burning Springs: Spawn Karte RAD-Keiler / RAD Skorpione / Todeskrallen / Ogua & Rost Raide...",
+          "url": "https://nukaknights.com/blog/burning-springs-spawn-karte-rad-keiler-rad-skorpione-todeskrallen-ogua-and-rost-raider.html"
+        },
+        {
+          "title": "RAD Hirsche: Alle RAD Hirsch Spawn Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/rad-hirsche-alle-spawn-orte-inkl-karte.html"
+        },
+        {
+          "title": "Maulwurfsratten - Spawn Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/maulwurfsratten-spawn-orte-inkl-karte.html"
+        },
+        {
+          "title": "Eichhörnchen Spawns: Alle Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/eichhoernchen-spawns-alle-orte-inkl-karte.html"
+        },
+        {
+          "title": "Yao Guai Spawns: Alle Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/yao-guai-spawns-alle-orte-inkl-karte.html"
+        },
+        {
+          "title": "Saisonaler Fisch, neue lokale Legende, neue Rezepte & Challenges (inkl Winter)",
+          "url": "https://nukaknights.com/blog/saisonaler-fisch-neue-lokale-legende-neue-rezepte-and-challenges.html"
         }
       ]
     },
@@ -28,60 +48,54 @@
       "target": 6
     },
     {
-      "name": "Sammle eine Teekanne.",
-      "score_reward": 250,
-      "target": 2,
-      "tips": [
-        {
-          "title": "Teekanne: Teekannen Orte für die Challenges",
-          "url": "https://nukaknights.com/blog/teekanne-so-findet-teekannen-fuer-die-challenges.html"
-        }
-      ]
-    },
-    {
-      "name": "Trinke ein alkoholisches Getränk, während du einem Team angehörst.",
-      "score_reward": 250,
-      "target": 5
-    },
-    {
-      "name": "Stelle Munition an einer Werkbank her.",
-      "score_reward": 250,
-      "target": 50
-    },
-    {
-      "name": "Lande bei einer RAD-Kröte im V.A.T.S. einen kritischen Treffer.",
+      "name": "Kaue Kaugummi.",
       "score_reward": 250,
       "target": null
     },
     {
-      "name": "Erhalte EP.",
+      "name": "Schließe eine tägliche Operation ab!",
       "score_reward": 250,
-      "target": 2500,
+      "target": null,
       "tips": [
         {
-          "title": "Schneller Leveln, Max EP Buffs, Tipps für Doppel EP Wochenende oder der Spielbrett",
-          "url": "https://nukaknights.com/blog/schneller-und-besser-leveln-solo-and-team-alle-tipps-fuer-das-erfolgreiche-doppel-ep-wochenende.html"
+          "title": "Tägliche Operationen / Daily Ops: Neue & saisonale Belohnungen 2026",
+          "url": "https://nukaknights.com/blog/alles-ueber-die-taeglichen-operationen.html"
         }
       ]
     },
     {
-      "name": "Töte einen Gegner mit einer Pistole.",
+      "name": "Stelle beliebige Chems her.",
       "score_reward": 250,
-      "target": 8,
+      "target": 2
+    },
+    {
+      "name": "Töte ein Huhn oder einen Drescher.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Töte einen Gegner in der Moor-Region.",
+      "score_reward": 250,
+      "target": 5,
       "tips": [
         {
-          "title": "Dom Pedro: So bekommt ihr den Ghul Revolver (Alle Mods)",
-          "url": "https://nukaknights.com/blog/dom-pedro-der-ghul-revolver-alle-mods.html"
+          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
+          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
         }
       ]
+    },
+    {
+      "name": "Konsumiere ein Chem.",
+      "score_reward": 250,
+      "target": 2
     }
   ],
-  "generated_at": "2026-12-12T22:04:15.490000434Z",
+  "generated_at": "2026-12-14T07:03:19.291115838Z",
   "locale": "de-DE",
-  "period_start": "2026-12-12T17:00:00Z",
-  "period_start_local": "2026-12-12T18:00:00+01:00",
-  "reset_at": "2026-12-13T17:00:00Z",
-  "reset_at_local": "2026-12-13T18:00:00+01:00",
+  "period_start": "2026-12-13T17:00:00Z",
+  "period_start_local": "2026-12-13T18:00:00+01:00",
+  "reset_at": "2026-12-14T17:00:00Z",
+  "reset_at_local": "2026-12-14T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

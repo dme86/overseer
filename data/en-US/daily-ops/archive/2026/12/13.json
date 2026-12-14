@@ -1,0 +1,21 @@
+{
+  "enemies": "Mothman Cultists",
+  "generated_at": "2026-12-14T07:03:19.291115838Z",
+  "locale": "en-US",
+  "location": "Morgantown High School",
+  "mode": "Uplink",
+  "mutations": [
+    "Piercing Gaze",
+    "Active Camouflage"
+  ],
+  "period_start": "2026-12-13T17:00:00Z",
+  "period_start_local": "2026-12-13T12:00:00-05:00",
+  "reset_at": "2026-12-14T17:00:00Z",
+  "reset_at_local": "2026-12-14T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}
