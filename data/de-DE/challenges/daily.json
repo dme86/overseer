@@ -1,7 +1,7 @@
 {
   "challenges": [
     {
-      "name": "Iss Hundefutter.",
+      "name": "Iss Vorkriegsnahrung.",
       "score_reward": 250,
       "target": 5,
       "tips": [
@@ -12,33 +12,13 @@
       ]
     },
     {
-      "name": "Iss ein Fleischgericht.",
+      "name": "Töte einen Verlorenen.",
       "score_reward": 250,
-      "target": 10,
+      "target": 5,
       "tips": [
         {
-          "title": "Burning Springs: Spawn Karte RAD-Keiler / RAD Skorpione / Todeskrallen / Ogua & Rost Raide...",
-          "url": "https://nukaknights.com/blog/burning-springs-spawn-karte-rad-keiler-rad-skorpione-todeskrallen-ogua-and-rost-raider.html"
-        },
-        {
-          "title": "RAD Hirsche: Alle RAD Hirsch Spawn Orte inkl Karte",
-          "url": "https://nukaknights.com/blog/rad-hirsche-alle-spawn-orte-inkl-karte.html"
-        },
-        {
-          "title": "Maulwurfsratten - Spawn Orte inkl Karte",
-          "url": "https://nukaknights.com/blog/maulwurfsratten-spawn-orte-inkl-karte.html"
-        },
-        {
-          "title": "Eichhörnchen Spawns: Alle Orte inkl Karte",
-          "url": "https://nukaknights.com/blog/eichhoernchen-spawns-alle-orte-inkl-karte.html"
-        },
-        {
-          "title": "Yao Guai Spawns: Alle Orte inkl Karte",
-          "url": "https://nukaknights.com/blog/yao-guai-spawns-alle-orte-inkl-karte.html"
-        },
-        {
-          "title": "Saisonaler Fisch, neue lokale Legende, neue Rezepte & Challenges (inkl Winter)",
-          "url": "https://nukaknights.com/blog/saisonaler-fisch-neue-lokale-legende-neue-rezepte-and-challenges.html"
+          "title": "Verlorene finden: Alle Spawn Orte mit Karte",
+          "url": "https://nukaknights.com/blog/verlorene-finden-alle-spawn-orte-mit-karte.html"
         }
       ]
     },
@@ -48,33 +28,38 @@
       "target": 6
     },
     {
-      "name": "Kaue Kaugummi.",
-      "score_reward": 250,
-      "target": null
-    },
-    {
-      "name": "Schließe eine tägliche Operation ab!",
-      "score_reward": 250,
-      "target": null,
-      "tips": [
-        {
-          "title": "Tägliche Operationen / Daily Ops: Neue & saisonale Belohnungen 2026",
-          "url": "https://nukaknights.com/blog/alles-ueber-die-taeglichen-operationen.html"
-        }
-      ]
-    },
-    {
-      "name": "Stelle beliebige Chems her.",
+      "name": "Sammle eine Nuka-Cherry auf.",
       "score_reward": 250,
       "target": 2
     },
     {
-      "name": "Töte ein Huhn oder einen Drescher.",
+      "name": "Schließe eine Tagesquest ab.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Koche eine Mahlzeit im C.A.M.P. eines Teammitglieds.",
       "score_reward": 250,
       "target": 5
     },
     {
-      "name": "Töte einen Gegner in der Moor-Region.",
+      "name": "Trinke Nuka-Cherry.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Töte einen Yao Guai.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Yao Guai Spawns: Alle Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/yao-guai-spawns-alle-orte-inkl-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte einen Gegner in der Toxic-Valley-Region.",
       "score_reward": 250,
       "target": 5,
       "tips": [
@@ -83,19 +68,14 @@
           "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
         }
       ]
-    },
-    {
-      "name": "Konsumiere ein Chem.",
-      "score_reward": 250,
-      "target": 2
     }
   ],
-  "generated_at": "2026-12-14T07:03:19.291115838Z",
+  "generated_at": "2026-12-15T10:02:24.622697283Z",
   "locale": "de-DE",
-  "period_start": "2026-12-13T17:00:00Z",
-  "period_start_local": "2026-12-13T18:00:00+01:00",
-  "reset_at": "2026-12-14T17:00:00Z",
-  "reset_at_local": "2026-12-14T18:00:00+01:00",
+  "period_start": "2026-12-14T17:00:00Z",
+  "period_start_local": "2026-12-14T18:00:00+01:00",
+  "reset_at": "2026-12-15T17:00:00Z",
+  "reset_at_local": "2026-12-15T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

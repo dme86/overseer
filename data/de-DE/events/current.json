@@ -1,17 +1,6 @@
 {
-  "active": [
-    {
-      "active": true,
-      "ends_at": "2026-12-14T17:00:00Z",
-      "ends_at_local": "2026-12-14T18:00:00+01:00",
-      "starts_at": "2026-12-10T17:00:00Z",
-      "starts_at_local": "2026-12-10T18:00:00+01:00",
-      "tags": [],
-      "title": "Murmrghs Geheime Auswahl",
-      "url": "https://nukaknights.com/event/6260987344018991/murmrghs-geheime-auswahl/"
-    }
-  ],
-  "generated_at": "2026-12-11T08:33:06.177569427Z",
+  "active": [],
+  "generated_at": "2026-12-15T10:02:24.622697283Z",
   "locale": "de-DE",
   "schema_version": 1,
   "source": {

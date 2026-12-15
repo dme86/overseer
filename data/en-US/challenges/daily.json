@@ -1,7 +1,7 @@
 {
   "challenges": [
     {
-      "name": "Eat Dog Food",
+      "name": "Eat Pre-war Food",
       "score_reward": 250,
       "target": 5,
       "tips": [
@@ -12,33 +12,13 @@
       ]
     },
     {
-      "name": "Eat a Meat-based Meal",
+      "name": "Kill a Lost",
       "score_reward": 250,
-      "target": 10,
+      "target": 5,
       "tips": [
         {
-          "title": "Burning Springs Spawn Map Radhogs / RAD Scorpions / Deathclaws / Ogua & Rust Raiders",
-          "url": "https://nukaknights.com/articles/burning-springs-spawn-map-radhogs-rad-scorpions-deathclaws-ogua-and-rust-raiders.html"
-        },
-        {
-          "title": "Radstag: All spawn locations incl a map",
-          "url": "https://nukaknights.com/articles/radstag-all-spawn-locations-incl-a-map.html"
-        },
-        {
-          "title": "Mole Rats Spawn Locations incl Map",
-          "url": "https://nukaknights.com/articles/mole-rats-spawn-locations-incl-map.html"
-        },
-        {
-          "title": "Squirrel Spawns: All Locations incl Map",
-          "url": "https://nukaknights.com/articles/squirrel-spawns-all-locations-incl-map.html"
-        },
-        {
-          "title": "Yao Guai Spawns: All Locations incl Map",
-          "url": "https://nukaknights.com/articles/yao-guai-spawns-all-locations-incl-map.html"
-        },
-        {
-          "title": "Seasonal Fish, new local Legend, new Recipes & Challenges (incl Winter)",
-          "url": "https://nukaknights.com/articles/seasonal-fish-new-local-legend-new-recipes-and-challenges.html"
+          "title": "Find Lost: All Spawn Locations and Map",
+          "url": "https://nukaknights.com/articles/find-lost-all-spawn-locations-and-map.html"
         }
       ]
     },
@@ -48,33 +28,38 @@
       "target": 6
     },
     {
-      "name": "Chew some Bubblegum",
-      "score_reward": 250,
-      "target": null
-    },
-    {
-      "name": "Complete a Daily Operation!",
-      "score_reward": 250,
-      "target": null,
-      "tips": [
-        {
-          "title": "Daily Ops: New & seasonal Rewards 2026",
-          "url": "https://nukaknights.com/articles/all-about-the-daily-ops.html"
-        }
-      ]
-    },
-    {
-      "name": "Craft any Chems",
+      "name": "Collect a Nuka-Cherry",
       "score_reward": 250,
       "target": 2
     },
     {
-      "name": "Kill a Chicken or Thrasher",
+      "name": "Complete a Daily Quest",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Cook a meal at a Teammate's C.A.M.P.",
       "score_reward": 250,
       "target": 5
     },
     {
-      "name": "Kill an Enemy in the Mire Region",
+      "name": "Drink Nuka-Cherry",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Kill a Yao Guai",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Yao Guai Spawns: All Locations incl Map",
+          "url": "https://nukaknights.com/articles/yao-guai-spawns-all-locations-incl-map.html"
+        }
+      ]
+    },
+    {
+      "name": "Kill an Enemy in the Toxic Valley Region",
       "score_reward": 250,
       "target": 5,
       "tips": [
@@ -83,19 +68,14 @@
           "url": "https://nukaknights.com/articles/burning-springs-map-with-all-locations-regions-and-no-camp-zones.html"
         }
       ]
-    },
-    {
-      "name": "Take a Chem",
-      "score_reward": 250,
-      "target": 2
     }
   ],
-  "generated_at": "2026-12-14T07:03:19.291115838Z",
+  "generated_at": "2026-12-15T10:02:24.622697283Z",
   "locale": "en-US",
-  "period_start": "2026-12-13T17:00:00Z",
-  "period_start_local": "2026-12-13T12:00:00-05:00",
-  "reset_at": "2026-12-14T17:00:00Z",
-  "reset_at_local": "2026-12-14T12:00:00-05:00",
+  "period_start": "2026-12-14T17:00:00Z",
+  "period_start_local": "2026-12-14T12:00:00-05:00",
+  "reset_at": "2026-12-15T17:00:00Z",
+  "reset_at_local": "2026-12-15T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

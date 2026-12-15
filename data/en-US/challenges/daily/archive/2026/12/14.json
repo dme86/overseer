@@ -1,0 +1,85 @@
+{
+  "challenges": [
+    {
+      "name": "Eat Pre-war Food",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Kill a Lost",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Find Lost: All Spawn Locations and Map",
+          "url": "https://nukaknights.com/articles/find-lost-all-spawn-locations-and-map.html"
+        }
+      ]
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Collect a Nuka-Cherry",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Complete a Daily Quest",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Cook a meal at a Teammate's C.A.M.P.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Drink Nuka-Cherry",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Kill a Yao Guai",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Yao Guai Spawns: All Locations incl Map",
+          "url": "https://nukaknights.com/articles/yao-guai-spawns-all-locations-incl-map.html"
+        }
+      ]
+    },
+    {
+      "name": "Kill an Enemy in the Toxic Valley Region",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Burning Springs: Map with all locations, regions & no-camp zones",
+          "url": "https://nukaknights.com/articles/burning-springs-map-with-all-locations-regions-and-no-camp-zones.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-15T10:02:24.622697283Z",
+  "locale": "en-US",
+  "period_start": "2026-12-14T17:00:00Z",
+  "period_start_local": "2026-12-14T12:00:00-05:00",
+  "reset_at": "2026-12-15T17:00:00Z",
+  "reset_at_local": "2026-12-15T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

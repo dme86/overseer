@@ -1,0 +1,85 @@
+{
+  "challenges": [
+    {
+      "name": "Iss Vorkriegsnahrung.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte einen Verlorenen.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Verlorene finden: Alle Spawn Orte mit Karte",
+          "url": "https://nukaknights.com/blog/verlorene-finden-alle-spawn-orte-mit-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Sammle eine Nuka-Cherry auf.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Schließe eine Tagesquest ab.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Koche eine Mahlzeit im C.A.M.P. eines Teammitglieds.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Trinke Nuka-Cherry.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Töte einen Yao Guai.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Yao Guai Spawns: Alle Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/yao-guai-spawns-alle-orte-inkl-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte einen Gegner in der Toxic-Valley-Region.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
+          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-15T10:02:24.622697283Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-14T17:00:00Z",
+  "period_start_local": "2026-12-14T18:00:00+01:00",
+  "reset_at": "2026-12-15T17:00:00Z",
+  "reset_at_local": "2026-12-15T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}
