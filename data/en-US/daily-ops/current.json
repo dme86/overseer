@@ -1,17 +1,17 @@
 {
-  "enemies": "Super Mutants",
-  "generated_at": "2026-12-15T10:02:24.622697283Z",
+  "enemies": "Mole Miners",
+  "generated_at": "2026-12-16T05:55:19.777920734Z",
   "locale": "en-US",
-  "location": "Valley Galeria",
+  "location": "Morgantown High School",
   "mode": "Uplink",
   "mutations": [
     "Piercing Gaze",
-    "Resilient"
+    "Freezing Touch"
   ],
-  "period_start": "2026-12-14T17:00:00Z",
-  "period_start_local": "2026-12-14T12:00:00-05:00",
-  "reset_at": "2026-12-15T17:00:00Z",
-  "reset_at_local": "2026-12-15T12:00:00-05:00",
+  "period_start": "2026-12-15T17:00:00Z",
+  "period_start_local": "2026-12-15T12:00:00-05:00",
+  "reset_at": "2026-12-16T17:00:00Z",
+  "reset_at_local": "2026-12-16T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

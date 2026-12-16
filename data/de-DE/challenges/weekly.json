@@ -16,81 +16,87 @@
       "target": 3
     },
     {
-      "name": "Sammle ballistische Munition.",
+      "name": "Baue eine Dekoration in einer Werkstatt oder einem C.A.M.P.",
       "score_reward": 1000,
-      "target": 60
+      "target": 25
     },
     {
-      "name": "Sammle eine Bierflasche.",
+      "name": "Sammle Seife.",
       "score_reward": 1000,
-      "target": 30
-    },
-    {
-      "name": "Schließe tägliche Operationen ab!",
-      "score_reward": 1000,
-      "target": 3,
+      "target": 14,
       "tips": [
         {
-          "title": "Tägliche Operationen / Daily Ops: Neue & saisonale Belohnungen 2026",
-          "url": "https://nukaknights.com/blog/alles-ueber-die-taeglichen-operationen.html"
+          "title": "Seife: Alle Orte inkl Karte (Burning Springs & Appalachia)",
+          "url": "https://nukaknights.com/blog/seife-alle-orte-inkl-karte.html"
         }
       ]
     },
     {
-      "name": "Stelle beliebige Chems her.",
-      "score_reward": 1000,
-      "target": 6
-    },
-    {
-      "name": "Zerstöre einen Roboter.",
-      "score_reward": 1000,
-      "target": 30
-    },
-    {
-      "name": "Töten einen Grubenhauer.",
-      "score_reward": 1000,
-      "target": 30,
-      "tips": [
-        {
-          "title": "Grubenhauer Spawns: Alle Orte inkl Karte",
-          "url": "https://nukaknights.com/blog/grubenhauer-spawns-alle-orte-inkl-karte.html"
-        }
-      ]
-    },
-    {
-      "name": "Verwerte ein Impro-Gewehr.",
-      "score_reward": 1000,
-      "target": 20
-    },
-    {
-      "name": "Verwerte Schrott, um Aluminium herzustellen.",
+      "name": "Beschaffe ein Feuerzeug, eine Zigarette oder Zigarre.",
       "score_reward": 1000,
       "target": 15,
       "tips": [
         {
-          "title": "Tipp für alle Verwerte Schrott Challenges",
-          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
+          "title": "Asbest: So findet ihr es für die Challenges",
+          "url": "https://nukaknights.com/blog/asbest-so-findet-ihr-es-fuer-die-challenges.html"
         }
       ]
     },
     {
-      "name": "Verwerte Schrott, um Stahl herzustellen.",
+      "name": "Schließe ein Kopfjagd ab.",
+      "score_reward": 1000,
+      "target": 4,
+      "tips": [
+        {
+          "title": "Event: Kopfgeldjagd: Kopfjagd & Kopfgeldjagd: Routinejagd",
+          "url": "https://nukaknights.com/blog/event-kopfgeldjagd-kopfjagd-and-kopfgeldjagd-routinejagd.html"
+        }
+      ]
+    },
+    {
+      "name": "Verkrüppele einen Supermutanten-Arm.",
       "score_reward": 1000,
       "target": 30,
       "tips": [
         {
-          "title": "Tipp für alle Verwerte Schrott Challenges",
-          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
+          "title": "Supermutanten Spawns: Alle Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/supermutanten-spawns-alle-orte-inkl-karte.html"
         }
       ]
+    },
+    {
+      "name": "Lande bei einem Gegner mit automatischen Waffen im V.A.T.S. einen kritischen Treffer.",
+      "score_reward": 1000,
+      "target": 30
+    },
+    {
+      "name": "Iss Vorkriegsnahrung.",
+      "score_reward": 1000,
+      "target": 25,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Erkunde Appalachia 2 Stunden lang.",
+      "score_reward": 1000,
+      "target": 2
+    },
+    {
+      "name": "Gehe zu Fuß (km).",
+      "score_reward": 1000,
+      "target": 25
     }
   ],
-  "generated_at": "2026-12-08T18:16:20.475315062Z",
+  "generated_at": "2026-12-16T05:55:19.777920734Z",
   "locale": "de-DE",
-  "period_start": "2026-12-08T17:00:00Z",
-  "period_start_local": "2026-12-08T18:00:00+01:00",
-  "reset_at": "2026-12-15T17:00:00Z",
-  "reset_at_local": "2026-12-15T18:00:00+01:00",
+  "period_start": "2026-12-15T17:00:00Z",
+  "period_start_local": "2026-12-15T18:00:00+01:00",
+  "reset_at": "2026-12-22T17:00:00Z",
+  "reset_at_local": "2026-12-22T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

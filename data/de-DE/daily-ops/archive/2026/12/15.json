@@ -1,0 +1,21 @@
+{
+  "enemies": "Grubenhauer",
+  "generated_at": "2026-12-16T05:55:19.777920734Z",
+  "locale": "de-DE",
+  "location": "Morgantown High School",
+  "mode": "Verbindungsgerät",
+  "mutations": [
+    "Tödlicher Blick",
+    "Eisige Berührung"
+  ],
+  "period_start": "2026-12-15T17:00:00Z",
+  "period_start_local": "2026-12-15T18:00:00+01:00",
+  "reset_at": "2026-12-16T17:00:00Z",
+  "reset_at_local": "2026-12-16T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

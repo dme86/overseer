@@ -233,6 +233,10 @@
       "checked_at": "2026-12-12T22:04:20.173Z",
       "page": null
     },
+    "[\"de\",\"Grubenhauer\"]": {
+      "checked_at": "2026-12-16T05:55:25.266Z",
+      "page": null
+    },
     "[\"de\",\"Morgantown high school\"]": {
       "checked_at": "2026-12-14T07:03:24.066Z",
       "page": null
@@ -904,6 +908,26 @@
     "[\"en\",\"Military Intel Officer Uniform w/ Beret and Dress Cover\"]": {
       "checked_at": "2026-12-13T13:22:55.094Z",
       "page": null
+    },
+    "[\"en\",\"Mole miners (Fallout 76)\"]": {
+      "checked_at": "2026-12-16T05:55:25.266Z",
+      "page": null
+    },
+    "[\"en\",\"Mole Miners (Fallout 76)\"]": {
+      "checked_at": "2026-12-16T05:55:25.266Z",
+      "page": null
+    },
+    "[\"en\",\"Mole miners\"]": {
+      "checked_at": "2026-12-16T05:55:25.266Z",
+      "page": null
+    },
+    "[\"en\",\"Mole Miners\"]": {
+      "checked_at": "2026-12-16T05:55:25.266Z",
+      "page": {
+        "title": "Mole miner",
+        "url": "https://fallout.fandom.com/wiki/Mole_miner",
+        "evidence": true
+      }
     },
     "[\"en\",\"Morgantown high school (Fallout 76)\"]": {
       "checked_at": "2026-12-14T07:03:24.066Z",

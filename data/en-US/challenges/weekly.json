@@ -16,81 +16,87 @@
       "target": 3
     },
     {
-      "name": "Collect Ballistic Ammo",
+      "name": "Build a Decoration in a Workshop or C.A.M.P.",
       "score_reward": 1000,
-      "target": 60
+      "target": 25
     },
     {
-      "name": "Collect a Beer Bottle",
+      "name": "Collect Soap",
       "score_reward": 1000,
-      "target": 30
-    },
-    {
-      "name": "Complete Daily Operations!",
-      "score_reward": 1000,
-      "target": 3,
+      "target": 14,
       "tips": [
         {
-          "title": "Daily Ops: New & seasonal Rewards 2026",
-          "url": "https://nukaknights.com/articles/all-about-the-daily-ops.html"
+          "title": "Soap: All Locations incl Map (Burning Springs & Appalachia)",
+          "url": "https://nukaknights.com/articles/soap-all-locations-incl-map.html"
         }
       ]
     },
     {
-      "name": "Craft any Chems",
-      "score_reward": 1000,
-      "target": 6
-    },
-    {
-      "name": "Destroy a Robot",
-      "score_reward": 1000,
-      "target": 30
-    },
-    {
-      "name": "Kill a Mole Miner",
-      "score_reward": 1000,
-      "target": 30,
-      "tips": [
-        {
-          "title": "Mole Miner Spawns: All Locations incl Map",
-          "url": "https://nukaknights.com/articles/mole-miner-spawns-all-locations-incl-map.html"
-        }
-      ]
-    },
-    {
-      "name": "Scrap a Pipe Gun",
-      "score_reward": 1000,
-      "target": 20
-    },
-    {
-      "name": "Scrap junk to produce Aluminum",
+      "name": "Collect a Lighter, Cigarette or Cigar",
       "score_reward": 1000,
       "target": 15,
       "tips": [
         {
-          "title": "Tip for all Scrap Junk Challenges",
-          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
+          "title": "Asbestos: Here is how to find it for the Challenges",
+          "url": "https://nukaknights.com/articles/asbestos-here-is-how-to-find-it-for-the-challenges.html"
         }
       ]
     },
     {
-      "name": "Scrap junk to produce Steel",
+      "name": "Complete a Head Hunt",
+      "score_reward": 1000,
+      "target": 4,
+      "tips": [
+        {
+          "title": "Event: Bounty Hunting: Head Hunt & Bounty Hunting: Grunt Hunt",
+          "url": "https://nukaknights.com/articles/event-bounty-hunting-head-hunt-and-bounty-hunting-grunt-hunt.html"
+        }
+      ]
+    },
+    {
+      "name": "Cripple a Super Mutant's Arm",
       "score_reward": 1000,
       "target": 30,
       "tips": [
         {
-          "title": "Tip for all Scrap Junk Challenges",
-          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
+          "title": "Super Mutant Spawns: All Locations incl. Map",
+          "url": "https://nukaknights.com/articles/super-mutant-spawns-all-locations-incl-map.html"
         }
       ]
+    },
+    {
+      "name": "Deal a Critical Hit to an Enemy using Automatic Weapons in VATS",
+      "score_reward": 1000,
+      "target": 30
+    },
+    {
+      "name": "Eat Pre-war Food",
+      "score_reward": 1000,
+      "target": 25,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Explore Appalachia for 2 hours",
+      "score_reward": 1000,
+      "target": 2
+    },
+    {
+      "name": "Travel on foot (KM)",
+      "score_reward": 1000,
+      "target": 25
     }
   ],
-  "generated_at": "2026-12-08T18:16:20.475315062Z",
+  "generated_at": "2026-12-16T05:55:19.777920734Z",
   "locale": "en-US",
-  "period_start": "2026-12-08T17:00:00Z",
-  "period_start_local": "2026-12-08T12:00:00-05:00",
-  "reset_at": "2026-12-15T17:00:00Z",
-  "reset_at_local": "2026-12-15T12:00:00-05:00",
+  "period_start": "2026-12-15T17:00:00Z",
+  "period_start_local": "2026-12-15T12:00:00-05:00",
+  "reset_at": "2026-12-22T17:00:00Z",
+  "reset_at_local": "2026-12-22T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

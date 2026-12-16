@@ -1,16 +1,7 @@
 {
-  "active": [],
-  "generated_at": "2026-12-15T10:02:24.622697283Z",
-  "locale": "en-US",
-  "schema_version": 1,
-  "source": {
-    "provider": "Nuka Knights",
-    "url": "https://nukaknights.com/events-calendar.html"
-  },
-  "timezone": "America/New_York",
-  "upcoming": [
+  "active": [
     {
-      "active": false,
+      "active": true,
       "ends_at": "2026-12-29T17:00:00Z",
       "ends_at_local": "2026-12-29T12:00:00-05:00",
       "starts_at": "2026-12-15T17:00:00Z",
@@ -21,7 +12,17 @@
       ],
       "title": "Holiday Scorched",
       "url": "https://nukaknights.com/events/6260987344018992/holiday-scorched/"
-    },
+    }
+  ],
+  "generated_at": "2026-12-16T05:55:19.777920734Z",
+  "locale": "en-US",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/events-calendar.html"
+  },
+  "timezone": "America/New_York",
+  "upcoming": [
     {
       "active": false,
       "ends_at": "2026-12-21T17:00:00Z",

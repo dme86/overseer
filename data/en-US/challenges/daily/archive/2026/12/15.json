@@ -1,0 +1,86 @@
+{
+  "challenges": [
+    {
+      "name": "Eat a Cobbler, which is not a Pie.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Collect a Lighter, Cigarette or Cigar",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Asbestos: Here is how to find it for the Challenges",
+          "url": "https://nukaknights.com/articles/asbestos-here-is-how-to-find-it-for-the-challenges.html"
+        }
+      ]
+    },
+    {
+      "name": "Collect a can of Pork n' Beans",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Eat a can of Pork n' Beans",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Gain XP",
+      "score_reward": 250,
+      "target": 2500,
+      "tips": [
+        {
+          "title": "Faster level up, Max XP Buffs,Tips for Double XP Weekend or Scoreboard",
+          "url": "https://nukaknights.com/articles/faster-and-better-leveling-solo-and-team-all-tips-for-a-successful-double-xp-weekend.html"
+        }
+      ]
+    },
+    {
+      "name": "Kill a Festive Scorched",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Kill a Human while Wearing a Costume",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Costume: What counts as costume? Here is a complete list",
+          "url": "https://nukaknights.com/articles/costume-what-counts-as-costume-check-out-this-complete-list.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-16T05:55:19.777920734Z",
+  "locale": "en-US",
+  "period_start": "2026-12-15T17:00:00Z",
+  "period_start_local": "2026-12-15T12:00:00-05:00",
+  "reset_at": "2026-12-16T17:00:00Z",
+  "reset_at_local": "2026-12-16T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

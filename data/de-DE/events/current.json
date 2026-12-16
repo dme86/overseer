@@ -1,16 +1,7 @@
 {
-  "active": [],
-  "generated_at": "2026-12-15T10:02:24.622697283Z",
-  "locale": "de-DE",
-  "schema_version": 1,
-  "source": {
-    "provider": "Nuka Knights",
-    "url": "https://nukaknights.com/events-kalender.html"
-  },
-  "timezone": "Europe/Berlin",
-  "upcoming": [
+  "active": [
     {
-      "active": false,
+      "active": true,
       "ends_at": "2026-12-29T17:00:00Z",
       "ends_at_local": "2026-12-29T18:00:00+01:00",
       "starts_at": "2026-12-15T17:00:00Z",
@@ -21,7 +12,17 @@
       ],
       "title": "Feiertags Verbrannte",
       "url": "https://nukaknights.com/event/6260987344018992/feiertags-verbrannte/"
-    },
+    }
+  ],
+  "generated_at": "2026-12-16T05:55:19.777920734Z",
+  "locale": "de-DE",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/events-kalender.html"
+  },
+  "timezone": "Europe/Berlin",
+  "upcoming": [
     {
       "active": false,
       "ends_at": "2026-12-21T17:00:00Z",

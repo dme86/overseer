@@ -1,9 +1,30 @@
 {
   "challenges": [
     {
-      "name": "Iss Vorkriegsnahrung.",
+      "name": "Iss einen Auflauf.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Beschaffe ein Feuerzeug, eine Zigarette oder Zigarre.",
       "score_reward": 250,
       "target": 5,
+      "tips": [
+        {
+          "title": "Asbest: So findet ihr es für die Challenges",
+          "url": "https://nukaknights.com/blog/asbest-so-findet-ihr-es-fuer-die-challenges.html"
+        }
+      ]
+    },
+    {
+      "name": "Sammle eine Dose Fleisch und Bohnen auf.",
+      "score_reward": 250,
+      "target": null,
       "tips": [
         {
           "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
@@ -12,70 +33,50 @@
       ]
     },
     {
-      "name": "Töte einen Verlorenen.",
-      "score_reward": 250,
-      "target": 5,
-      "tips": [
-        {
-          "title": "Verlorene finden: Alle Spawn Orte mit Karte",
-          "url": "https://nukaknights.com/blog/verlorene-finden-alle-spawn-orte-mit-karte.html"
-        }
-      ]
-    },
-    {
-      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
-      "score_reward": 1000,
-      "target": 6
-    },
-    {
-      "name": "Sammle eine Nuka-Cherry auf.",
-      "score_reward": 250,
-      "target": 2
-    },
-    {
-      "name": "Schließe eine Tagesquest ab.",
-      "score_reward": 250,
-      "target": null
-    },
-    {
-      "name": "Koche eine Mahlzeit im C.A.M.P. eines Teammitglieds.",
-      "score_reward": 250,
-      "target": 5
-    },
-    {
-      "name": "Trinke Nuka-Cherry.",
-      "score_reward": 250,
-      "target": 2
-    },
-    {
-      "name": "Töte einen Yao Guai.",
+      "name": "Iss eine Dose Fleisch und Bohnen.",
       "score_reward": 250,
       "target": null,
       "tips": [
         {
-          "title": "Yao Guai Spawns: Alle Orte inkl Karte",
-          "url": "https://nukaknights.com/blog/yao-guai-spawns-alle-orte-inkl-karte.html"
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
         }
       ]
     },
     {
-      "name": "Töte einen Gegner in der Toxic-Valley-Region.",
+      "name": "Erhalte EP.",
       "score_reward": 250,
-      "target": 5,
+      "target": 2500,
       "tips": [
         {
-          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
-          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
+          "title": "Schneller Leveln, Max EP Buffs, Tipps für Doppel EP Wochenende oder der Spielbrett",
+          "url": "https://nukaknights.com/blog/schneller-und-besser-leveln-solo-and-team-alle-tipps-fuer-das-erfolgreiche-doppel-ep-wochenende.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte einen festlichen Verbrannten.",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Töte einen Menschen, während du ein Kostüm trägst.",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Kostüme: Was zählt alles? Eine vollständige Liste",
+          "url": "https://nukaknights.com/blog/kostueme-was-zaehlt-alles-eine-vollstaendige-liste.html"
         }
       ]
     }
   ],
-  "generated_at": "2026-12-15T10:02:24.622697283Z",
+  "generated_at": "2026-12-16T05:55:19.777920734Z",
   "locale": "de-DE",
-  "period_start": "2026-12-14T17:00:00Z",
-  "period_start_local": "2026-12-14T18:00:00+01:00",
-  "reset_at": "2026-12-15T17:00:00Z",
-  "reset_at_local": "2026-12-15T18:00:00+01:00",
+  "period_start": "2026-12-15T17:00:00Z",
+  "period_start_local": "2026-12-15T18:00:00+01:00",
+  "reset_at": "2026-12-16T17:00:00Z",
+  "reset_at_local": "2026-12-16T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
