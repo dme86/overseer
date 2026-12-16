@@ -1,0 +1,86 @@
+{
+  "challenges": [
+    {
+      "name": "Iss einen Kuchen, eine Torte oder Süßigkeit.",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Beschaffe ein verbranntes Buch.",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Respawn von Gegenständen & Gegnern / Loot Listen / Verbrannte Bücher / Buch",
+          "url": "https://nukaknights.com/blog/respawn-von-gegenstaenden-sowie-gegnern-wie-funktioniert-das.html"
+        }
+      ]
+    },
+    {
+      "name": "Sammle eine Nuka-Cola Cranberry auf.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Schließe eine tägliche Operation ab!",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Tägliche Operationen / Daily Ops: Neue & saisonale Belohnungen 2026",
+          "url": "https://nukaknights.com/blog/alles-ueber-die-taeglichen-operationen.html"
+        }
+      ]
+    },
+    {
+      "name": "Trinke Nuka-Cola Cranberry.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Töte einen Gegner während einer täglichen Operation!",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Tägliche Operationen / Daily Ops: Neue & saisonale Belohnungen 2026",
+          "url": "https://nukaknights.com/blog/alles-ueber-die-taeglichen-operationen.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte einen Gegner in der Cranberry-Bog-Region.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
+          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-16T23:26:54.664691604Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-16T17:00:00Z",
+  "period_start_local": "2026-12-16T18:00:00+01:00",
+  "reset_at": "2026-12-17T17:00:00Z",
+  "reset_at_local": "2026-12-17T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

@@ -1,0 +1,86 @@
+{
+  "challenges": [
+    {
+      "name": "Eat a Cake, Pie, or Candy",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Collect a Burnt Book",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Item & enemy respawns / Loot lists explained / Burnt Books",
+          "url": "https://nukaknights.com/articles/item-respawn-and-enemy-respawn-how-does-it-work.html"
+        }
+      ]
+    },
+    {
+      "name": "Collect a Nuka-Cola Cranberry",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Complete a Daily Operation!",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Daily Ops: New & seasonal Rewards 2026",
+          "url": "https://nukaknights.com/articles/all-about-the-daily-ops.html"
+        }
+      ]
+    },
+    {
+      "name": "Drink Nuka-Cola Cranberry",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Kill an Enemy during a Daily Operation!",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Daily Ops: New & seasonal Rewards 2026",
+          "url": "https://nukaknights.com/articles/all-about-the-daily-ops.html"
+        }
+      ]
+    },
+    {
+      "name": "Kill an Enemy in the Cranberry Bog Region",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Burning Springs: Map with all locations, regions & no-camp zones",
+          "url": "https://nukaknights.com/articles/burning-springs-map-with-all-locations-regions-and-no-camp-zones.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-16T23:26:54.664691604Z",
+  "locale": "en-US",
+  "period_start": "2026-12-16T17:00:00Z",
+  "period_start_local": "2026-12-16T12:00:00-05:00",
+  "reset_at": "2026-12-17T17:00:00Z",
+  "reset_at_local": "2026-12-17T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}
