@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T08:33:06.177569427Z",
+  "generated_at": "2026-12-17T21:16:35.557950069Z",
   "locale": "en-US",
   "schedule": [
     {
-      "active": false,
+      "active": true,
       "big_sale": true,
       "ends_at": "2026-12-21T17:00:00Z",
       "ends_at_local": "2026-12-21T12:00:00-05:00",

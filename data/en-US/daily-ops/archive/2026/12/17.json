@@ -1,0 +1,21 @@
+{
+  "enemies": "Robots",
+  "generated_at": "2026-12-17T21:16:35.557950069Z",
+  "locale": "en-US",
+  "location": "Arktos Pharma Biome Labs",
+  "mode": "Uplink",
+  "mutations": [
+    "Piercing Gaze",
+    "Volatile"
+  ],
+  "period_start": "2026-12-17T17:00:00Z",
+  "period_start_local": "2026-12-17T12:00:00-05:00",
+  "reset_at": "2026-12-18T17:00:00Z",
+  "reset_at_local": "2026-12-18T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

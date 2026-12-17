@@ -12,19 +12,9 @@
       ],
       "title": "Holiday Scorched",
       "url": "https://nukaknights.com/events/6260987344018992/holiday-scorched/"
-    }
-  ],
-  "generated_at": "2026-12-16T05:55:19.777920734Z",
-  "locale": "en-US",
-  "schema_version": 1,
-  "source": {
-    "provider": "Nuka Knights",
-    "url": "https://nukaknights.com/events-calendar.html"
-  },
-  "timezone": "America/New_York",
-  "upcoming": [
+    },
     {
-      "active": false,
+      "active": true,
       "ends_at": "2026-12-21T17:00:00Z",
       "ends_at_local": "2026-12-21T12:00:00-05:00",
       "starts_at": "2026-12-17T17:00:00Z",
@@ -36,7 +26,7 @@
       "url": "https://nukaknights.com/events/6260987344018974/minerva-s-big-sale-list-12/"
     },
     {
-      "active": false,
+      "active": true,
       "ends_at": "2026-12-21T17:00:00Z",
       "ends_at_local": "2026-12-21T12:00:00-05:00",
       "starts_at": "2026-12-17T17:00:00Z",
@@ -48,7 +38,17 @@
       ],
       "title": "Double SCORE, Caps-A-Plenty and Double Mutations",
       "url": "https://nukaknights.com/events/6260987344018993/double-score-caps-a-plenty-and-double-mutations/"
-    },
+    }
+  ],
+  "generated_at": "2026-12-17T21:16:35.557950069Z",
+  "locale": "en-US",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/events-calendar.html"
+  },
+  "timezone": "America/New_York",
+  "upcoming": [
     {
       "active": false,
       "ends_at": "2026-12-22T18:00:00Z",

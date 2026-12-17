@@ -1,0 +1,74 @@
+{
+  "challenges": [
+    {
+      "name": "Collect a Fuel Tank or Gas Canister",
+      "score_reward": 500,
+      "target": 2
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 2000,
+      "target": 6
+    },
+    {
+      "name": "Collect Energy Ammo",
+      "score_reward": 500,
+      "target": 10
+    },
+    {
+      "name": "Collect a tin of Imitation Seafood",
+      "score_reward": 500,
+      "target": 2,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Eat a tin of Imitation Seafood",
+      "score_reward": 500,
+      "target": null,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Kill a Festive Scorched while on a Team",
+      "score_reward": 500,
+      "target": 10
+    },
+    {
+      "name": "Kill a Glowing Creature",
+      "score_reward": 500,
+      "target": null,
+      "tips": [
+        {
+          "title": "Wendigo: All spawn locations for wendigos incl map",
+          "url": "https://nukaknights.com/articles/wendigo-all-spawn-locations-for-wendigos-incl-map.html"
+        }
+      ]
+    },
+    {
+      "name": "Travel on foot with any Pet (KM)",
+      "score_reward": 500,
+      "target": 10
+    }
+  ],
+  "generated_at": "2026-12-17T21:16:35.557950069Z",
+  "locale": "en-US",
+  "period_start": "2026-12-17T17:00:00Z",
+  "period_start_local": "2026-12-17T12:00:00-05:00",
+  "reset_at": "2026-12-18T17:00:00Z",
+  "reset_at_local": "2026-12-18T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

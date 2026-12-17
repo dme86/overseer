@@ -1,17 +1,17 @@
 {
-  "enemies": "Fanatiker",
-  "generated_at": "2026-12-16T17:09:57.880879474Z",
+  "enemies": "Roboter",
+  "generated_at": "2026-12-17T21:16:35.557950069Z",
   "locale": "de-DE",
-  "location": "Verglaste Höhle",
-  "mode": "Entschlüsselung",
+  "location": "Arktos Pharma Biome Labs",
+  "mode": "Verbindungsgerät",
   "mutations": [
-    "Wilder Schlag",
-    "Eisige Berührung"
+    "Tödlicher Blick",
+    "Explosiv"
   ],
-  "period_start": "2026-12-16T17:00:00Z",
-  "period_start_local": "2026-12-16T18:00:00+01:00",
-  "reset_at": "2026-12-17T17:00:00Z",
-  "reset_at_local": "2026-12-17T18:00:00+01:00",
+  "period_start": "2026-12-17T17:00:00Z",
+  "period_start_local": "2026-12-17T18:00:00+01:00",
+  "reset_at": "2026-12-18T17:00:00Z",
+  "reset_at_local": "2026-12-18T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

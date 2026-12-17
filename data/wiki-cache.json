@@ -1,6 +1,14 @@
 {
   "schema_version": 1,
   "titles": {
+    "[\"de\",\"Arktos pharma biome labs\"]": {
+      "checked_at": "2026-12-17T21:16:42.240Z",
+      "page": null
+    },
+    "[\"de\",\"Arktos Pharma Biome Labs\"]": {
+      "checked_at": "2026-12-17T21:16:42.240Z",
+      "page": null
+    },
     "[\"de\",\"Bauplan: anstaltslicht\"]": {
       "checked_at": "2026-12-15T10:02:28.999Z",
       "page": null
@@ -343,6 +351,22 @@
     },
     "[\"en\",\"Alien Invader Power Armor Paint\"]": {
       "checked_at": "2026-12-16T17:10:02.950Z",
+      "page": null
+    },
+    "[\"en\",\"Arktos pharma biome labs (Fallout 76)\"]": {
+      "checked_at": "2026-12-17T21:16:42.240Z",
+      "page": null
+    },
+    "[\"en\",\"Arktos Pharma Biome Labs (Fallout 76)\"]": {
+      "checked_at": "2026-12-17T21:16:42.240Z",
+      "page": null
+    },
+    "[\"en\",\"Arktos pharma biome labs\"]": {
+      "checked_at": "2026-12-17T21:16:42.240Z",
+      "page": null
+    },
+    "[\"en\",\"Arktos Pharma Biome Labs\"]": {
+      "checked_at": "2026-12-17T21:16:42.240Z",
       "page": null
     },
     "[\"en\",\"Army barricades (Fallout 76)\"]": {
@@ -1778,7 +1802,7 @@
       "page": null
     },
     "[\"en\",\"Robots (Fallout 76)\"]": {
-      "checked_at": "2026-12-09T20:50:52.985Z",
+      "checked_at": "2026-12-17T21:16:42.240Z",
       "page": null
     },
     "[\"en\",\"Robots\"]": {

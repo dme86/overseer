@@ -1,9 +1,24 @@
 {
   "challenges": [
     {
-      "name": "Iss einen Kuchen, eine Torte oder Süßigkeit.",
-      "score_reward": 250,
-      "target": 10,
+      "name": "Sammle einen Treibstofftank oder Gaskanister.",
+      "score_reward": 500,
+      "target": 2
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 2000,
+      "target": 6
+    },
+    {
+      "name": "Sammle Energiemunition.",
+      "score_reward": 500,
+      "target": 10
+    },
+    {
+      "name": "Sammle eine Dose Meeresfrüchte-Imitation auf.",
+      "score_reward": 500,
+      "target": 2,
       "tips": [
         {
           "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
@@ -12,71 +27,44 @@
       ]
     },
     {
-      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
-      "score_reward": 1000,
-      "target": 6
-    },
-    {
-      "name": "Beschaffe ein verbranntes Buch.",
-      "score_reward": 250,
-      "target": 10,
-      "tips": [
-        {
-          "title": "Respawn von Gegenständen & Gegnern / Loot Listen / Verbrannte Bücher / Buch",
-          "url": "https://nukaknights.com/blog/respawn-von-gegenstaenden-sowie-gegnern-wie-funktioniert-das.html"
-        }
-      ]
-    },
-    {
-      "name": "Sammle eine Nuka-Cola Cranberry auf.",
-      "score_reward": 250,
-      "target": 2
-    },
-    {
-      "name": "Schließe eine tägliche Operation ab!",
-      "score_reward": 250,
+      "name": "Iss eine Dose Meeresfrüchte-Imitation.",
+      "score_reward": 500,
       "target": null,
       "tips": [
         {
-          "title": "Tägliche Operationen / Daily Ops: Neue & saisonale Belohnungen 2026",
-          "url": "https://nukaknights.com/blog/alles-ueber-die-taeglichen-operationen.html"
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
         }
       ]
     },
     {
-      "name": "Trinke Nuka-Cola Cranberry.",
-      "score_reward": 250,
-      "target": 2
+      "name": "Töte einen festlichen Verbrannten, während du einem Team angehörst.",
+      "score_reward": 500,
+      "target": 10
     },
     {
-      "name": "Töte einen Gegner während einer täglichen Operation!",
-      "score_reward": 250,
-      "target": 10,
+      "name": "Töte eine leuchtende Kreatur.",
+      "score_reward": 500,
+      "target": null,
       "tips": [
         {
-          "title": "Tägliche Operationen / Daily Ops: Neue & saisonale Belohnungen 2026",
-          "url": "https://nukaknights.com/blog/alles-ueber-die-taeglichen-operationen.html"
+          "title": "Wendigo: Alle Spawn Orte für Wendigos inkl Karte",
+          "url": "https://nukaknights.com/blog/wendigo-alle-spawn-orte-fuer-wendigos-inkl-karte.html"
         }
       ]
     },
     {
-      "name": "Töte einen Gegner in der Cranberry-Bog-Region.",
-      "score_reward": 250,
-      "target": 5,
-      "tips": [
-        {
-          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
-          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
-        }
-      ]
+      "name": "Gehe mit einem Haustier zu Fuß (km).",
+      "score_reward": 500,
+      "target": 10
     }
   ],
-  "generated_at": "2026-12-16T23:26:54.664691604Z",
+  "generated_at": "2026-12-17T21:16:35.557950069Z",
   "locale": "de-DE",
-  "period_start": "2026-12-16T17:00:00Z",
-  "period_start_local": "2026-12-16T18:00:00+01:00",
-  "reset_at": "2026-12-17T17:00:00Z",
-  "reset_at_local": "2026-12-17T18:00:00+01:00",
+  "period_start": "2026-12-17T17:00:00Z",
+  "period_start_local": "2026-12-17T18:00:00+01:00",
+  "reset_at": "2026-12-18T17:00:00Z",
+  "reset_at_local": "2026-12-18T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
