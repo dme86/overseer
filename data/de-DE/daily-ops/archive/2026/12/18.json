@@ -1,0 +1,21 @@
+{
+  "enemies": "Verbrannte",
+  "generated_at": "2026-12-18T21:09:49.695069748Z",
+  "locale": "de-DE",
+  "location": "Garrahan Mining Hauptquartier",
+  "mode": "Entschlüsselung",
+  "mutations": [
+    "Wilder Schlag",
+    "Gruppen Regeneration + Abgehärtet"
+  ],
+  "period_start": "2026-12-18T17:00:00Z",
+  "period_start_local": "2026-12-18T18:00:00+01:00",
+  "reset_at": "2026-12-19T17:00:00Z",
+  "reset_at_local": "2026-12-19T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

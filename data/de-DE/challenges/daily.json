@@ -1,9 +1,15 @@
 {
   "challenges": [
     {
-      "name": "Sammle einen Treibstofftank oder Gaskanister.",
+      "name": "Sammle einen Knochen auf.",
       "score_reward": 500,
-      "target": 2
+      "target": 3,
+      "tips": [
+        {
+          "title": "Menschliche Schädel, Schädelteil / Knochen finden (Orte & Karte für Challenges)",
+          "url": "https://nukaknights.com/blog/menschliche-schaedel-oder-schaedelteil-finden-orte-and-karte-fuer-challenges.html"
+        }
+      ]
     },
     {
       "name": "Goldstern: Schließe eine tägliche Challenge ab.",
@@ -11,23 +17,38 @@
       "target": 6
     },
     {
-      "name": "Sammle Energiemunition.",
+      "name": "Sammle RadAway oder Rad-X.",
       "score_reward": 500,
-      "target": 10
+      "target": 5
     },
     {
-      "name": "Sammle eine Dose Meeresfrüchte-Imitation auf.",
+      "name": "Sammle eine Dose Cram auf.",
+      "score_reward": 500,
+      "target": null,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Schließe eine Routinejagd ab.",
       "score_reward": 500,
       "target": 2,
       "tips": [
         {
-          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
-          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+          "title": "Dom Pedro Ghul Kopfgeldjäger Build",
+          "url": "https://nukaknights.com/blog/dom-pedro-ghul-kopfgeldjaeger-build.html"
+        },
+        {
+          "title": "Event: Kopfgeldjagd: Kopfjagd & Kopfgeldjagd: Routinejagd",
+          "url": "https://nukaknights.com/blog/event-kopfgeldjagd-kopfjagd-and-kopfgeldjagd-routinejagd.html"
         }
       ]
     },
     {
-      "name": "Iss eine Dose Meeresfrüchte-Imitation.",
+      "name": "Iss eine Dose Cram.",
       "score_reward": 500,
       "target": null,
       "tips": [
@@ -38,33 +59,34 @@
       ]
     },
     {
-      "name": "Töte einen festlichen Verbrannten, während du einem Team angehörst.",
+      "name": "Töte einen brennenden RAD-Skorpion.",
       "score_reward": 500,
-      "target": 10
-    },
-    {
-      "name": "Töte eine leuchtende Kreatur.",
-      "score_reward": 500,
-      "target": null,
+      "target": 3,
       "tips": [
         {
-          "title": "Wendigo: Alle Spawn Orte für Wendigos inkl Karte",
-          "url": "https://nukaknights.com/blog/wendigo-alle-spawn-orte-fuer-wendigos-inkl-karte.html"
+          "title": "Burning Springs: Spawn Karte RAD-Keiler / RAD Skorpione / Todeskrallen / Ogua & Rost Raide...",
+          "url": "https://nukaknights.com/blog/burning-springs-spawn-karte-rad-keiler-rad-skorpione-todeskrallen-ogua-and-rost-raider.html"
         }
       ]
     },
     {
-      "name": "Gehe mit einem Haustier zu Fuß (km).",
+      "name": "Töte einen Schlinger.",
       "score_reward": 500,
-      "target": 10
+      "target": 3,
+      "tips": [
+        {
+          "title": "Schlinger: Hier findet ihr sie",
+          "url": "https://nukaknights.com/blog/schlinger-hier-findet-ihr-sie.html"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-17T21:16:35.557950069Z",
+  "generated_at": "2026-12-18T21:09:49.695069748Z",
   "locale": "de-DE",
-  "period_start": "2026-12-17T17:00:00Z",
-  "period_start_local": "2026-12-17T18:00:00+01:00",
-  "reset_at": "2026-12-18T17:00:00Z",
-  "reset_at_local": "2026-12-18T18:00:00+01:00",
+  "period_start": "2026-12-18T17:00:00Z",
+  "period_start_local": "2026-12-18T18:00:00+01:00",
+  "reset_at": "2026-12-19T17:00:00Z",
+  "reset_at_local": "2026-12-19T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

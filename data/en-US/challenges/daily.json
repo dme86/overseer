@@ -1,9 +1,15 @@
 {
   "challenges": [
     {
-      "name": "Collect a Fuel Tank or Gas Canister",
+      "name": "Collect a piece of Bone",
       "score_reward": 500,
-      "target": 2
+      "target": 3,
+      "tips": [
+        {
+          "title": "Find Human Skulls, Skull Parts / Bones (Locations & Map for Challenges)",
+          "url": "https://nukaknights.com/articles/find-human-skulls-or-skull-parts-locations-and-map-for-challenges.html"
+        }
+      ]
     },
     {
       "name": "Gold Star: Complete a Daily Challenge",
@@ -11,23 +17,38 @@
       "target": 6
     },
     {
-      "name": "Collect Energy Ammo",
+      "name": "Collect RadAway or Rad-X",
       "score_reward": 500,
-      "target": 10
+      "target": 5
     },
     {
-      "name": "Collect a tin of Imitation Seafood",
+      "name": "Collect a tin of Cram",
+      "score_reward": 500,
+      "target": null,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Complete a Grunt Hunt",
       "score_reward": 500,
       "target": 2,
       "tips": [
         {
-          "title": "Pre-war food: Map with all Locations",
-          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+          "title": "Dom Pedro Ghoul Bounty Hunter Build",
+          "url": "https://nukaknights.com/articles/dom-pedro-ghoul-bounty-hunter-build.html"
+        },
+        {
+          "title": "Event: Bounty Hunting: Head Hunt & Bounty Hunting: Grunt Hunt",
+          "url": "https://nukaknights.com/articles/event-bounty-hunting-head-hunt-and-bounty-hunting-grunt-hunt.html"
         }
       ]
     },
     {
-      "name": "Eat a tin of Imitation Seafood",
+      "name": "Eat a tin of Cram",
       "score_reward": 500,
       "target": null,
       "tips": [
@@ -38,33 +59,34 @@
       ]
     },
     {
-      "name": "Kill a Festive Scorched while on a Team",
+      "name": "Kill a Burning Radscorpion",
       "score_reward": 500,
-      "target": 10
-    },
-    {
-      "name": "Kill a Glowing Creature",
-      "score_reward": 500,
-      "target": null,
+      "target": 3,
       "tips": [
         {
-          "title": "Wendigo: All spawn locations for wendigos incl map",
-          "url": "https://nukaknights.com/articles/wendigo-all-spawn-locations-for-wendigos-incl-map.html"
+          "title": "Burning Springs Spawn Map Radhogs / RAD Scorpions / Deathclaws / Ogua & Rust Raiders",
+          "url": "https://nukaknights.com/articles/burning-springs-spawn-map-radhogs-rad-scorpions-deathclaws-ogua-and-rust-raiders.html"
         }
       ]
     },
     {
-      "name": "Travel on foot with any Pet (KM)",
+      "name": "Kill a Gulper",
       "score_reward": 500,
-      "target": 10
+      "target": 3,
+      "tips": [
+        {
+          "title": "Gulpers: Here is where to find them",
+          "url": "https://nukaknights.com/articles/gulpers-this-is-where-to-find-them.html"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-17T21:16:35.557950069Z",
+  "generated_at": "2026-12-18T21:09:49.695069748Z",
   "locale": "en-US",
-  "period_start": "2026-12-17T17:00:00Z",
-  "period_start_local": "2026-12-17T12:00:00-05:00",
-  "reset_at": "2026-12-18T17:00:00Z",
-  "reset_at_local": "2026-12-18T12:00:00-05:00",
+  "period_start": "2026-12-18T17:00:00Z",
+  "period_start_local": "2026-12-18T12:00:00-05:00",
+  "reset_at": "2026-12-19T17:00:00Z",
+  "reset_at_local": "2026-12-19T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

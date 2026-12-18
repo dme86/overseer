@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:16:35.557950069Z",
+  "generated_at": "2026-12-18T21:09:49.695069748Z",
   "locale": "de-DE",
   "offers": [
     {
@@ -131,15 +131,15 @@
     {
       "active": true,
       "discount_percent": 50,
-      "ends_at": "2026-12-18T17:00:00Z",
-      "ends_at_local": "2026-12-18T18:00:00+01:00",
-      "item": "Enclave Light Machine Gun Paint",
+      "ends_at": "2026-12-19T17:00:00Z",
+      "ends_at_local": "2026-12-19T18:00:00+01:00",
+      "item": "Union Outfit",
       "offer_type": "daily",
-      "price_atoms": 250,
-      "price_text": "250 (50% off!)",
+      "price_atoms": 350,
+      "price_text": "350 (50% off!)",
       "section": "",
-      "starts_at": "2026-12-17T17:00:00Z",
-      "starts_at_local": "2026-12-17T18:00:00+01:00",
+      "starts_at": "2026-12-18T17:00:00Z",
+      "starts_at_local": "2026-12-18T18:00:00+01:00",
       "subsection": "Week of December 15"
     }
   ],
