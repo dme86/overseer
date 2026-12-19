@@ -1,15 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Collect a piece of Bone",
+      "name": "Build Defense, Appliance, or Crafting items in a Workshop or C.A.M.P.",
       "score_reward": 500,
-      "target": 3,
-      "tips": [
-        {
-          "title": "Find Human Skulls, Skull Parts / Bones (Locations & Map for Challenges)",
-          "url": "https://nukaknights.com/articles/find-human-skulls-or-skull-parts-locations-and-map-for-challenges.html"
-        }
-      ]
+      "target": 3
     },
     {
       "name": "Gold Star: Complete a Daily Challenge",
@@ -17,76 +11,54 @@
       "target": 6
     },
     {
-      "name": "Collect RadAway or Rad-X",
+      "name": "Build a Decoration in a Shelter",
       "score_reward": 500,
       "target": 5
     },
     {
-      "name": "Collect a tin of Cram",
+      "name": "Collect a Nuka-Cola Quantum",
       "score_reward": 500,
-      "target": null,
+      "target": 2
+    },
+    {
+      "name": "Complete an Event or Activity with any Pet",
+      "score_reward": 500,
+      "target": null
+    },
+    {
+      "name": "Drink Nuka-Cola Quantum",
+      "score_reward": 500,
+      "target": 2
+    },
+    {
+      "name": "Kill a Festive Scorched while on a Team and Wearing a Costume",
+      "score_reward": 500,
+      "target": 10,
       "tips": [
         {
-          "title": "Pre-war food: Map with all Locations",
-          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+          "title": "Costume: What counts as costume? Here is a complete list",
+          "url": "https://nukaknights.com/articles/costume-what-counts-as-costume-check-out-this-complete-list.html"
         }
       ]
     },
     {
-      "name": "Complete a Grunt Hunt",
+      "name": "Kill a Rust Raider",
       "score_reward": 500,
-      "target": 2,
-      "tips": [
-        {
-          "title": "Dom Pedro Ghoul Bounty Hunter Build",
-          "url": "https://nukaknights.com/articles/dom-pedro-ghoul-bounty-hunter-build.html"
-        },
-        {
-          "title": "Event: Bounty Hunting: Head Hunt & Bounty Hunting: Grunt Hunt",
-          "url": "https://nukaknights.com/articles/event-bounty-hunting-head-hunt-and-bounty-hunting-grunt-hunt.html"
-        }
-      ]
-    },
-    {
-      "name": "Eat a tin of Cram",
-      "score_reward": 500,
-      "target": null,
-      "tips": [
-        {
-          "title": "Pre-war food: Map with all Locations",
-          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
-        }
-      ]
-    },
-    {
-      "name": "Kill a Burning Radscorpion",
-      "score_reward": 500,
-      "target": 3,
+      "target": 5,
       "tips": [
         {
           "title": "Burning Springs Spawn Map Radhogs / RAD Scorpions / Deathclaws / Ogua & Rust Raiders",
           "url": "https://nukaknights.com/articles/burning-springs-spawn-map-radhogs-rad-scorpions-deathclaws-ogua-and-rust-raiders.html"
         }
       ]
-    },
-    {
-      "name": "Kill a Gulper",
-      "score_reward": 500,
-      "target": 3,
-      "tips": [
-        {
-          "title": "Gulpers: Here is where to find them",
-          "url": "https://nukaknights.com/articles/gulpers-this-is-where-to-find-them.html"
-        }
-      ]
     }
   ],
-  "generated_at": "2026-12-18T21:09:49.695069748Z",
+  "generated_at": "2026-12-19T20:17:38.761124927Z",
   "locale": "en-US",
-  "period_start": "2026-12-18T17:00:00Z",
-  "period_start_local": "2026-12-18T12:00:00-05:00",
-  "reset_at": "2026-12-19T17:00:00Z",
-  "reset_at_local": "2026-12-19T12:00:00-05:00",
+  "period_start": "2026-12-19T17:00:00Z",
+  "period_start_local": "2026-12-19T12:00:00-05:00",
+  "reset_at": "2026-12-20T17:00:00Z",
+  "reset_at_local": "2026-12-20T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

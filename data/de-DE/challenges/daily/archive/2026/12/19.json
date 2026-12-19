@@ -1,0 +1,68 @@
+{
+  "challenges": [
+    {
+      "name": "Baue Verteidigungs-, Geräte- oder Herstellungs-Gegenstände in einer Werkstatt oder einem C.A.M.P.",
+      "score_reward": 500,
+      "target": 3
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 2000,
+      "target": 6
+    },
+    {
+      "name": "Baue eine Dekoration in einer Unterkunft.",
+      "score_reward": 500,
+      "target": 5
+    },
+    {
+      "name": "Sammle eine Nuka-Cola Quantum auf.",
+      "score_reward": 500,
+      "target": 2
+    },
+    {
+      "name": "Schließe ein Event oder eine Aktivität mit einem Haustier ab.",
+      "score_reward": 500,
+      "target": null
+    },
+    {
+      "name": "Trinke Nuka-Cola Quantum.",
+      "score_reward": 500,
+      "target": 2
+    },
+    {
+      "name": "Töte einen festlichen Verbrannten, während du einem Team angehörst und ein Kostüm trägst.",
+      "score_reward": 500,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Kostüme: Was zählt alles? Eine vollständige Liste",
+          "url": "https://nukaknights.com/blog/kostueme-was-zaehlt-alles-eine-vollstaendige-liste.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte einen Rost-Raider.",
+      "score_reward": 500,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Burning Springs: Spawn Karte RAD-Keiler / RAD Skorpione / Todeskrallen / Ogua & Rost Raide...",
+          "url": "https://nukaknights.com/blog/burning-springs-spawn-karte-rad-keiler-rad-skorpione-todeskrallen-ogua-and-rost-raider.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-19T20:17:38.761124927Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-19T17:00:00Z",
+  "period_start_local": "2026-12-19T18:00:00+01:00",
+  "reset_at": "2026-12-20T17:00:00Z",
+  "reset_at_local": "2026-12-20T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

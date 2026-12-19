@@ -1,17 +1,17 @@
 {
-  "enemies": "Scorched",
-  "generated_at": "2026-12-18T21:09:49.695069748Z",
+  "enemies": "Super Mutants",
+  "generated_at": "2026-12-19T20:17:38.761124927Z",
   "locale": "en-US",
-  "location": "Garrahan Mining Headquarter",
-  "mode": "Decryption",
+  "location": "Vault 96",
+  "mode": "Uplink",
   "mutations": [
-    "Savage Strike",
-    "Group Regeneration + Resilient"
+    "Piercing Gaze",
+    "Group Regeneration + Freezing Touch"
   ],
-  "period_start": "2026-12-18T17:00:00Z",
-  "period_start_local": "2026-12-18T12:00:00-05:00",
-  "reset_at": "2026-12-19T17:00:00Z",
-  "reset_at_local": "2026-12-19T12:00:00-05:00",
+  "period_start": "2026-12-19T17:00:00Z",
+  "period_start_local": "2026-12-19T12:00:00-05:00",
+  "reset_at": "2026-12-20T17:00:00Z",
+  "reset_at_local": "2026-12-20T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

@@ -1,17 +1,17 @@
 {
-  "enemies": "Verbrannte",
-  "generated_at": "2026-12-18T21:09:49.695069748Z",
+  "enemies": "Supermutanten",
+  "generated_at": "2026-12-19T20:17:38.761124927Z",
   "locale": "de-DE",
-  "location": "Garrahan Mining Hauptquartier",
-  "mode": "Entschlüsselung",
+  "location": "Vault 96",
+  "mode": "Verbindungsgerät",
   "mutations": [
-    "Wilder Schlag",
-    "Gruppen Regeneration + Abgehärtet"
+    "Tödlicher Blick",
+    "Gruppen Regeneration + Eisige Berührung"
   ],
-  "period_start": "2026-12-18T17:00:00Z",
-  "period_start_local": "2026-12-18T18:00:00+01:00",
-  "reset_at": "2026-12-19T17:00:00Z",
-  "reset_at_local": "2026-12-19T18:00:00+01:00",
+  "period_start": "2026-12-19T17:00:00Z",
+  "period_start_local": "2026-12-19T18:00:00+01:00",
+  "reset_at": "2026-12-20T17:00:00Z",
+  "reset_at_local": "2026-12-20T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-18T21:09:49.695069748Z",
+  "generated_at": "2026-12-19T20:17:38.761124927Z",
   "locale": "de-DE",
   "offers": [
-    {
-      "active": false,
-      "discount_percent": 50,
-      "ends_at": "2026-12-20T17:00:00Z",
-      "ends_at_local": "2026-12-20T18:00:00+01:00",
-      "item": "Two-Piece Pajamas",
-      "offer_type": "daily",
-      "price_atoms": 300,
-      "price_text": "300 (50% off!)",
-      "section": "",
-      "starts_at": "2026-12-19T17:00:00Z",
-      "starts_at_local": "2026-12-19T18:00:00+01:00",
-      "subsection": "Week of December 15"
-    },
     {
       "active": false,
       "discount_percent": 50,

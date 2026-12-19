@@ -81,11 +81,6 @@
       "title": "Plan: Science chalkboards",
       "checked_at": "2026-12-06T23:27:21.213Z"
     },
-    "[\"en-US\",\"enemy\",\"scorched\"]": {
-      "url": "https://fallout.fandom.com/wiki/Scorched",
-      "title": "Scorched",
-      "checked_at": "2026-12-11T08:33:10.726Z"
-    },
     "[\"en-US\",\"item\",\"plan: asylum light\"]": {
       "url": "https://fallout.fandom.com/wiki/Plan:_Asylum_light",
       "title": "Plan: Asylum light",
@@ -281,6 +276,11 @@
       "title": "Plan: Unstoppable Monster",
       "checked_at": "2026-12-11T08:33:10.726Z"
     },
+    "[\"en-US\",\"location\",\"vault 96\"]": {
+      "url": "https://fallout.fandom.com/wiki/Vault_96",
+      "title": "Vault 96",
+      "checked_at": "2026-12-19T20:17:42.997Z"
+    },
     "[\"en-US\",\"shop\",\"alien invader power armor paint\"]": {
       "url": "https://fallout.fandom.com/wiki/Alien_invader_power_armor_paint",
       "title": "Alien invader power armor paint",
@@ -294,11 +294,6 @@
     "[\"en-US\",\"shop\",\"two-piece pajamas\"]": {
       "url": "https://fallout.fandom.com/wiki/Two-piece_pajamas",
       "title": "Two-piece pajamas",
-      "checked_at": "2026-12-06T23:27:21.213Z"
-    },
-    "[\"en-US\",\"shop\",\"union outfit\"]": {
-      "url": "https://fallout.fandom.com/wiki/Union_outfit",
-      "title": "Union outfit",
       "checked_at": "2026-12-06T23:27:21.213Z"
     }
   }

@@ -1,15 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Sammle einen Knochen auf.",
+      "name": "Baue Verteidigungs-, Geräte- oder Herstellungs-Gegenstände in einer Werkstatt oder einem C.A.M.P.",
       "score_reward": 500,
-      "target": 3,
-      "tips": [
-        {
-          "title": "Menschliche Schädel, Schädelteil / Knochen finden (Orte & Karte für Challenges)",
-          "url": "https://nukaknights.com/blog/menschliche-schaedel-oder-schaedelteil-finden-orte-and-karte-fuer-challenges.html"
-        }
-      ]
+      "target": 3
     },
     {
       "name": "Goldstern: Schließe eine tägliche Challenge ab.",
@@ -17,76 +11,54 @@
       "target": 6
     },
     {
-      "name": "Sammle RadAway oder Rad-X.",
+      "name": "Baue eine Dekoration in einer Unterkunft.",
       "score_reward": 500,
       "target": 5
     },
     {
-      "name": "Sammle eine Dose Cram auf.",
+      "name": "Sammle eine Nuka-Cola Quantum auf.",
       "score_reward": 500,
-      "target": null,
+      "target": 2
+    },
+    {
+      "name": "Schließe ein Event oder eine Aktivität mit einem Haustier ab.",
+      "score_reward": 500,
+      "target": null
+    },
+    {
+      "name": "Trinke Nuka-Cola Quantum.",
+      "score_reward": 500,
+      "target": 2
+    },
+    {
+      "name": "Töte einen festlichen Verbrannten, während du einem Team angehörst und ein Kostüm trägst.",
+      "score_reward": 500,
+      "target": 10,
       "tips": [
         {
-          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
-          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+          "title": "Kostüme: Was zählt alles? Eine vollständige Liste",
+          "url": "https://nukaknights.com/blog/kostueme-was-zaehlt-alles-eine-vollstaendige-liste.html"
         }
       ]
     },
     {
-      "name": "Schließe eine Routinejagd ab.",
+      "name": "Töte einen Rost-Raider.",
       "score_reward": 500,
-      "target": 2,
-      "tips": [
-        {
-          "title": "Dom Pedro Ghul Kopfgeldjäger Build",
-          "url": "https://nukaknights.com/blog/dom-pedro-ghul-kopfgeldjaeger-build.html"
-        },
-        {
-          "title": "Event: Kopfgeldjagd: Kopfjagd & Kopfgeldjagd: Routinejagd",
-          "url": "https://nukaknights.com/blog/event-kopfgeldjagd-kopfjagd-and-kopfgeldjagd-routinejagd.html"
-        }
-      ]
-    },
-    {
-      "name": "Iss eine Dose Cram.",
-      "score_reward": 500,
-      "target": null,
-      "tips": [
-        {
-          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
-          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
-        }
-      ]
-    },
-    {
-      "name": "Töte einen brennenden RAD-Skorpion.",
-      "score_reward": 500,
-      "target": 3,
+      "target": 5,
       "tips": [
         {
           "title": "Burning Springs: Spawn Karte RAD-Keiler / RAD Skorpione / Todeskrallen / Ogua & Rost Raide...",
           "url": "https://nukaknights.com/blog/burning-springs-spawn-karte-rad-keiler-rad-skorpione-todeskrallen-ogua-and-rost-raider.html"
         }
       ]
-    },
-    {
-      "name": "Töte einen Schlinger.",
-      "score_reward": 500,
-      "target": 3,
-      "tips": [
-        {
-          "title": "Schlinger: Hier findet ihr sie",
-          "url": "https://nukaknights.com/blog/schlinger-hier-findet-ihr-sie.html"
-        }
-      ]
     }
   ],
-  "generated_at": "2026-12-18T21:09:49.695069748Z",
+  "generated_at": "2026-12-19T20:17:38.761124927Z",
   "locale": "de-DE",
-  "period_start": "2026-12-18T17:00:00Z",
-  "period_start_local": "2026-12-18T18:00:00+01:00",
-  "reset_at": "2026-12-19T17:00:00Z",
-  "reset_at_local": "2026-12-19T18:00:00+01:00",
+  "period_start": "2026-12-19T17:00:00Z",
+  "period_start_local": "2026-12-19T18:00:00+01:00",
+  "reset_at": "2026-12-20T17:00:00Z",
+  "reset_at_local": "2026-12-20T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
