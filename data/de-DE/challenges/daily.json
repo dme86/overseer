@@ -1,7 +1,7 @@
 {
   "challenges": [
     {
-      "name": "Baue Verteidigungs-, Geräte- oder Herstellungs-Gegenstände in einer Werkstatt oder einem C.A.M.P.",
+      "name": "Baue Lichtquellen in einer Werkstatt oder einem C.A.M.P.",
       "score_reward": 500,
       "target": 3
     },
@@ -11,27 +11,12 @@
       "target": 6
     },
     {
-      "name": "Baue eine Dekoration in einer Unterkunft.",
+      "name": "Sammle Mirelurk-Eier.",
       "score_reward": 500,
-      "target": 5
+      "target": 3
     },
     {
-      "name": "Sammle eine Nuka-Cola Quantum auf.",
-      "score_reward": 500,
-      "target": 2
-    },
-    {
-      "name": "Schließe ein Event oder eine Aktivität mit einem Haustier ab.",
-      "score_reward": 500,
-      "target": null
-    },
-    {
-      "name": "Trinke Nuka-Cola Quantum.",
-      "score_reward": 500,
-      "target": 2
-    },
-    {
-      "name": "Töte einen festlichen Verbrannten, während du einem Team angehörst und ein Kostüm trägst.",
+      "name": "Trinke ein alkoholisches Getränk, während du einem Team angehörst und ein Kostüm trägst.",
       "score_reward": 500,
       "target": 10,
       "tips": [
@@ -42,23 +27,42 @@
       ]
     },
     {
-      "name": "Töte einen Rost-Raider.",
+      "name": "Iss eine gekochte Mahlzeit im C.A.M.P. eines Teammitglieds.",
       "score_reward": 500,
-      "target": 5,
+      "target": 5
+    },
+    {
+      "name": "Tritt mit einem anderen Spieler einem Team bei.",
+      "score_reward": 500,
+      "target": null
+    },
+    {
+      "name": "Töte einen Mirelurk.",
+      "score_reward": 500,
+      "target": 5
+    },
+    {
+      "name": "Töte einen Snallygaster.",
+      "score_reward": 500,
+      "target": 3,
       "tips": [
         {
-          "title": "Burning Springs: Spawn Karte RAD-Keiler / RAD Skorpione / Todeskrallen / Ogua & Rost Raide...",
-          "url": "https://nukaknights.com/blog/burning-springs-spawn-karte-rad-keiler-rad-skorpione-todeskrallen-ogua-and-rost-raider.html"
+          "title": "Alle Kryptiden in Fallout 76",
+          "url": "https://nukaknights.com/blog/alle-kryptiden-in-fallout-76.html"
+        },
+        {
+          "title": "Snallygaster Spawn Orte mit Karte",
+          "url": "https://nukaknights.com/blog/snallygaster-spawn-orte-mit-karte.html"
         }
       ]
     }
   ],
-  "generated_at": "2026-12-19T20:17:38.761124927Z",
+  "generated_at": "2026-12-20T20:35:38.965384306Z",
   "locale": "de-DE",
-  "period_start": "2026-12-19T17:00:00Z",
-  "period_start_local": "2026-12-19T18:00:00+01:00",
-  "reset_at": "2026-12-20T17:00:00Z",
-  "reset_at_local": "2026-12-20T18:00:00+01:00",
+  "period_start": "2026-12-20T17:00:00Z",
+  "period_start_local": "2026-12-20T18:00:00+01:00",
+  "reset_at": "2026-12-21T17:00:00Z",
+  "reset_at_local": "2026-12-21T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

@@ -1,0 +1,72 @@
+{
+  "challenges": [
+    {
+      "name": "Build light sources in a Workshop or C.A.M.P.",
+      "score_reward": 500,
+      "target": 3
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 2000,
+      "target": 6
+    },
+    {
+      "name": "Collect Mirelurk Eggs",
+      "score_reward": 500,
+      "target": 3
+    },
+    {
+      "name": "Consume an Alcoholic Beverage while on a Team and Wearing a Costume",
+      "score_reward": 500,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Costume: What counts as costume? Here is a complete list",
+          "url": "https://nukaknights.com/articles/costume-what-counts-as-costume-check-out-this-complete-list.html"
+        }
+      ]
+    },
+    {
+      "name": "Eat a Cooked Meal in a Teammate's C.A.M.P.",
+      "score_reward": 500,
+      "target": 5
+    },
+    {
+      "name": "Join a Team with another Player",
+      "score_reward": 500,
+      "target": null
+    },
+    {
+      "name": "Kill a Mirelurk",
+      "score_reward": 500,
+      "target": 5
+    },
+    {
+      "name": "Kill a Snallygaster",
+      "score_reward": 500,
+      "target": 3,
+      "tips": [
+        {
+          "title": "All Cryptids in Fallout 76",
+          "url": "https://nukaknights.com/articles/all-cryptids-in-fallout-76.html"
+        },
+        {
+          "title": "Snallygaster Spawn Locations with Map",
+          "url": "https://nukaknights.com/articles/snallygaster-spawn-locations-with-map.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-20T20:35:38.965384306Z",
+  "locale": "en-US",
+  "period_start": "2026-12-20T17:00:00Z",
+  "period_start_local": "2026-12-20T12:00:00-05:00",
+  "reset_at": "2026-12-21T17:00:00Z",
+  "reset_at_local": "2026-12-21T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

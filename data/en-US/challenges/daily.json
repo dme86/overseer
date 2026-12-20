@@ -1,7 +1,7 @@
 {
   "challenges": [
     {
-      "name": "Build Defense, Appliance, or Crafting items in a Workshop or C.A.M.P.",
+      "name": "Build light sources in a Workshop or C.A.M.P.",
       "score_reward": 500,
       "target": 3
     },
@@ -11,27 +11,12 @@
       "target": 6
     },
     {
-      "name": "Build a Decoration in a Shelter",
+      "name": "Collect Mirelurk Eggs",
       "score_reward": 500,
-      "target": 5
+      "target": 3
     },
     {
-      "name": "Collect a Nuka-Cola Quantum",
-      "score_reward": 500,
-      "target": 2
-    },
-    {
-      "name": "Complete an Event or Activity with any Pet",
-      "score_reward": 500,
-      "target": null
-    },
-    {
-      "name": "Drink Nuka-Cola Quantum",
-      "score_reward": 500,
-      "target": 2
-    },
-    {
-      "name": "Kill a Festive Scorched while on a Team and Wearing a Costume",
+      "name": "Consume an Alcoholic Beverage while on a Team and Wearing a Costume",
       "score_reward": 500,
       "target": 10,
       "tips": [
@@ -42,23 +27,42 @@
       ]
     },
     {
-      "name": "Kill a Rust Raider",
+      "name": "Eat a Cooked Meal in a Teammate's C.A.M.P.",
       "score_reward": 500,
-      "target": 5,
+      "target": 5
+    },
+    {
+      "name": "Join a Team with another Player",
+      "score_reward": 500,
+      "target": null
+    },
+    {
+      "name": "Kill a Mirelurk",
+      "score_reward": 500,
+      "target": 5
+    },
+    {
+      "name": "Kill a Snallygaster",
+      "score_reward": 500,
+      "target": 3,
       "tips": [
         {
-          "title": "Burning Springs Spawn Map Radhogs / RAD Scorpions / Deathclaws / Ogua & Rust Raiders",
-          "url": "https://nukaknights.com/articles/burning-springs-spawn-map-radhogs-rad-scorpions-deathclaws-ogua-and-rust-raiders.html"
+          "title": "All Cryptids in Fallout 76",
+          "url": "https://nukaknights.com/articles/all-cryptids-in-fallout-76.html"
+        },
+        {
+          "title": "Snallygaster Spawn Locations with Map",
+          "url": "https://nukaknights.com/articles/snallygaster-spawn-locations-with-map.html"
         }
       ]
     }
   ],
-  "generated_at": "2026-12-19T20:17:38.761124927Z",
+  "generated_at": "2026-12-20T20:35:38.965384306Z",
   "locale": "en-US",
-  "period_start": "2026-12-19T17:00:00Z",
-  "period_start_local": "2026-12-19T12:00:00-05:00",
-  "reset_at": "2026-12-20T17:00:00Z",
-  "reset_at_local": "2026-12-20T12:00:00-05:00",
+  "period_start": "2026-12-20T17:00:00Z",
+  "period_start_local": "2026-12-20T12:00:00-05:00",
+  "reset_at": "2026-12-21T17:00:00Z",
+  "reset_at_local": "2026-12-21T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
