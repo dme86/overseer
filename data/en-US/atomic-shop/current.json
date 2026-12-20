@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:17:38.761124927Z",
+  "generated_at": "2026-12-20T17:17:51.694847117Z",
   "locale": "en-US",
   "offers": [
     {
@@ -131,15 +131,15 @@
     {
       "active": true,
       "discount_percent": 50,
-      "ends_at": "2026-12-20T17:00:00Z",
-      "ends_at_local": "2026-12-20T12:00:00-05:00",
-      "item": "Two-Piece Pajamas",
+      "ends_at": "2026-12-21T17:00:00Z",
+      "ends_at_local": "2026-12-21T12:00:00-05:00",
+      "item": "Busted Radio",
       "offer_type": "daily",
-      "price_atoms": 300,
-      "price_text": "300 (50% off!)",
+      "price_atoms": 150,
+      "price_text": "150 (50% off!)",
       "section": "",
-      "starts_at": "2026-12-19T17:00:00Z",
-      "starts_at_local": "2026-12-19T12:00:00-05:00",
+      "starts_at": "2026-12-20T17:00:00Z",
+      "starts_at_local": "2026-12-20T12:00:00-05:00",
       "subsection": "Week of December 15"
     }
   ],

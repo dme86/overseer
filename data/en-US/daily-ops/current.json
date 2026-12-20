@@ -1,17 +1,17 @@
 {
-  "enemies": "Super Mutants",
-  "generated_at": "2026-12-19T20:17:38.761124927Z",
+  "enemies": "Fanatics",
+  "generated_at": "2026-12-20T17:17:51.694847117Z",
   "locale": "en-US",
-  "location": "Vault 96",
-  "mode": "Uplink",
+  "location": "Charleston Capitol Building",
+  "mode": "Decryption",
   "mutations": [
-    "Piercing Gaze",
-    "Group Regeneration + Freezing Touch"
+    "Savage Strike",
+    "Group Regeneration + Resilient"
   ],
-  "period_start": "2026-12-19T17:00:00Z",
-  "period_start_local": "2026-12-19T12:00:00-05:00",
-  "reset_at": "2026-12-20T17:00:00Z",
-  "reset_at_local": "2026-12-20T12:00:00-05:00",
+  "period_start": "2026-12-20T17:00:00Z",
+  "period_start_local": "2026-12-20T12:00:00-05:00",
+  "reset_at": "2026-12-21T17:00:00Z",
+  "reset_at_local": "2026-12-21T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
