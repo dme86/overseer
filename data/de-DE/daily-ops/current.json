@@ -1,17 +1,17 @@
 {
-  "enemies": "Fanatiker",
-  "generated_at": "2026-12-20T17:17:51.694847117Z",
+  "enemies": "Grubenhauer",
+  "generated_at": "2026-12-21T23:36:48.880839015Z",
   "locale": "de-DE",
-  "location": "Charleston Capitol Building",
-  "mode": "Entschlüsselung",
+  "location": "Das brennende Bergwerk",
+  "mode": "Verbindungsgerät",
   "mutations": [
-    "Wilder Schlag",
-    "Gruppen Regeneration + Abgehärtet"
+    "Tödlicher Blick",
+    "Flink + Explosiv"
   ],
-  "period_start": "2026-12-20T17:00:00Z",
-  "period_start_local": "2026-12-20T18:00:00+01:00",
-  "reset_at": "2026-12-21T17:00:00Z",
-  "reset_at_local": "2026-12-21T18:00:00+01:00",
+  "period_start": "2026-12-21T17:00:00Z",
+  "period_start_local": "2026-12-21T18:00:00+01:00",
+  "reset_at": "2026-12-22T17:00:00Z",
+  "reset_at_local": "2026-12-22T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

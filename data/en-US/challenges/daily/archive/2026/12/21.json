@@ -1,0 +1,68 @@
+{
+  "challenges": [
+    {
+      "name": "Eat a Raw Fish",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Fishing: Guide & Datamining of all fish and axolotl",
+          "url": "https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html"
+        }
+      ]
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Complete an Event or Activity with any Pet",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Kill a Festive Scorched with any Pet",
+      "score_reward": 250,
+      "target": 6
+    },
+    {
+      "name": "Kill a Wendigo",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Wendigo: All spawn locations for wendigos incl map",
+          "url": "https://nukaknights.com/articles/wendigo-all-spawn-locations-for-wendigos-incl-map.html"
+        }
+      ]
+    },
+    {
+      "name": "Visit another Player's Shelter",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Eat a Cooked Meal",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Use an Emote while your Pet is deployed",
+      "score_reward": 250,
+      "target": null
+    }
+  ],
+  "generated_at": "2026-12-21T23:36:48.880839015Z",
+  "locale": "en-US",
+  "period_start": "2026-12-21T17:00:00Z",
+  "period_start_local": "2026-12-21T12:00:00-05:00",
+  "reset_at": "2026-12-22T17:00:00Z",
+  "reset_at_local": "2026-12-22T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

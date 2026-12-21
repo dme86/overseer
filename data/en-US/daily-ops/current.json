@@ -1,17 +1,17 @@
 {
-  "enemies": "Fanatics",
-  "generated_at": "2026-12-20T17:17:51.694847117Z",
+  "enemies": "Mole Miners",
+  "generated_at": "2026-12-21T23:36:48.880839015Z",
   "locale": "en-US",
-  "location": "Charleston Capitol Building",
-  "mode": "Decryption",
+  "location": "The Burning Mine",
+  "mode": "Uplink",
   "mutations": [
-    "Savage Strike",
-    "Group Regeneration + Resilient"
+    "Piercing Gaze",
+    "Swift-Footed + Volatile"
   ],
-  "period_start": "2026-12-20T17:00:00Z",
-  "period_start_local": "2026-12-20T12:00:00-05:00",
-  "reset_at": "2026-12-21T17:00:00Z",
-  "reset_at_local": "2026-12-21T12:00:00-05:00",
+  "period_start": "2026-12-21T17:00:00Z",
+  "period_start_local": "2026-12-21T12:00:00-05:00",
+  "reset_at": "2026-12-22T17:00:00Z",
+  "reset_at_local": "2026-12-22T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

@@ -12,35 +12,9 @@
       ],
       "title": "Feiertags Verbrannte",
       "url": "https://nukaknights.com/event/6260987344018992/feiertags-verbrannte/"
-    },
-    {
-      "active": true,
-      "ends_at": "2026-12-21T17:00:00Z",
-      "ends_at_local": "2026-12-21T18:00:00+01:00",
-      "starts_at": "2026-12-17T17:00:00Z",
-      "starts_at_local": "2026-12-17T18:00:00+01:00",
-      "tags": [
-        "minerva"
-      ],
-      "title": "Minervas Sonderangebote (Liste 12)",
-      "url": "https://nukaknights.com/event/6260987344018974/minervas-sonderangebote-liste-12/"
-    },
-    {
-      "active": true,
-      "ends_at": "2026-12-21T17:00:00Z",
-      "ends_at_local": "2026-12-21T18:00:00+01:00",
-      "starts_at": "2026-12-17T17:00:00Z",
-      "starts_at_local": "2026-12-17T18:00:00+01:00",
-      "tags": [
-        "caps_a_plenty",
-        "double_mutations",
-        "double_score"
-      ],
-      "title": "Doppelter SCORE, Reichlich Kronkorken und Doppelmutationen",
-      "url": "https://nukaknights.com/event/6260987344018993/doppelter-score-reichlich-kronkorken-und-doppelmutationen/"
     }
   ],
-  "generated_at": "2026-12-17T21:16:35.557950069Z",
+  "generated_at": "2026-12-21T23:36:48.880839015Z",
   "locale": "de-DE",
   "schema_version": 1,
   "source": {

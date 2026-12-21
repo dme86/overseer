@@ -1,0 +1,68 @@
+{
+  "challenges": [
+    {
+      "name": "Iss einen rohen Fisch.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
+          "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
+        }
+      ]
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Schließe ein Event oder eine Aktivität mit einem Haustier ab.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Töte einen festlichen Verbrannten mit einem beliebigen Haustier.",
+      "score_reward": 250,
+      "target": 6
+    },
+    {
+      "name": "Töte einen Wendigo.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Wendigo: Alle Spawn Orte für Wendigos inkl Karte",
+          "url": "https://nukaknights.com/blog/wendigo-alle-spawn-orte-fuer-wendigos-inkl-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Besuche die Unterkunft eines anderen Spielers.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Iss eine gekochte Mahlzeit.",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Benutze ein Emote, während dein Haustier im Einsatz ist.",
+      "score_reward": 250,
+      "target": null
+    }
+  ],
+  "generated_at": "2026-12-21T23:36:48.880839015Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-21T17:00:00Z",
+  "period_start_local": "2026-12-21T18:00:00+01:00",
+  "reset_at": "2026-12-22T17:00:00Z",
+  "reset_at_local": "2026-12-22T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}
