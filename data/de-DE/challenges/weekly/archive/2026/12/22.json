@@ -1,0 +1,109 @@
+{
+  "challenges": [
+    {
+      "name": "Schließe eine tägliche Goldstern-Challenge ab.",
+      "score_reward": 1500,
+      "target": 3
+    },
+    {
+      "name": "Wiederholbar unter Rang 100: Erhalte EP.",
+      "score_reward": 100,
+      "target": 10000
+    },
+    {
+      "name": "Wiederholbar ab Rang 100: Schließe ein öffentliches Event ab.",
+      "score_reward": 300,
+      "target": 3
+    },
+    {
+      "name": "Fange einen Fisch.",
+      "score_reward": 1000,
+      "target": 21,
+      "tips": [
+        {
+          "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
+          "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
+        },
+        {
+          "title": "Axolotl fangen: Alle Regionen & Karte (inkl Gold Axolotl)",
+          "url": "https://nukaknights.com/blog/axolotl-fangen-alle-regionen-and-monate-inkl-karte.html"
+        },
+        {
+          "title": "Saisonaler Fisch, neue lokale Legende, neue Rezepte & Challenges (inkl Winter)",
+          "url": "https://nukaknights.com/blog/saisonaler-fisch-neue-lokale-legende-neue-rezepte-and-challenges.html"
+        }
+      ]
+    },
+    {
+      "name": "Sammle aufbereitetes Wasser.",
+      "score_reward": 1000,
+      "target": 25
+    },
+    {
+      "name": "Sammle eine Teekanne.",
+      "score_reward": 1000,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Teekanne: Teekannen Orte für die Challenges",
+          "url": "https://nukaknights.com/blog/teekanne-so-findet-teekannen-fuer-die-challenges.html"
+        }
+      ]
+    },
+    {
+      "name": "Sammle eine Teddybären.",
+      "score_reward": 1000,
+      "target": 9,
+      "tips": [
+        {
+          "title": "Teddys: An diesen Orten findet ihr Teddybären (inkl. Karte mit Instanzen)",
+          "url": "https://nukaknights.com/blog/teddys-an-diesen-orten-findet-ihr-teddybaeren.html"
+        }
+      ]
+    },
+    {
+      "name": "Stelle eine große Menge Aluminium her.",
+      "score_reward": 1000,
+      "target": 3,
+      "tips": [
+        {
+          "title": "Tipp für alle Verwerte Schrott Challenges",
+          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
+        }
+      ]
+    },
+    {
+      "name": "Stelle Fischhappen her.",
+      "score_reward": 1000,
+      "target": 35,
+      "tips": [
+        {
+          "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
+          "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
+        }
+      ]
+    },
+    {
+      "name": "Verkrüppele ein Ghul-Bein.",
+      "score_reward": 1000,
+      "target": 15
+    },
+    {
+      "name": "Gehe zu Fuß (km).",
+      "score_reward": 1000,
+      "target": 50
+    }
+  ],
+  "generated_at": "2026-12-22T22:01:29.095519348Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-22T17:00:00Z",
+  "period_start_local": "2026-12-22T18:00:00+01:00",
+  "reset_at": "2026-12-29T17:00:00Z",
+  "reset_at_local": "2026-12-29T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

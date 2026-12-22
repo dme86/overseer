@@ -14,7 +14,7 @@
       "url": "https://nukaknights.com/events/6260987344018992/holiday-scorched/"
     }
   ],
-  "generated_at": "2026-12-21T23:36:48.880839015Z",
+  "generated_at": "2026-12-22T22:01:29.095519348Z",
   "locale": "en-US",
   "schema_version": 1,
   "source": {
@@ -23,19 +23,6 @@
   },
   "timezone": "America/New_York",
   "upcoming": [
-    {
-      "active": false,
-      "ends_at": "2026-12-22T18:00:00Z",
-      "ends_at_local": "2026-12-22T13:00:00-05:00",
-      "starts_at": "2026-12-22T17:00:00Z",
-      "starts_at_local": "2026-12-22T12:00:00-05:00",
-      "tags": [
-        "seasonal_event",
-        "seasonal_fish"
-      ],
-      "title": "Winter Seasonal Fish Arrive",
-      "url": "https://nukaknights.com/events/6260987344019001/winter-seasonal-fish-arrive/"
-    },
     {
       "active": false,
       "ends_at": "2026-12-28T17:00:00Z",
@@ -47,6 +34,18 @@
       ],
       "title": "Double XP Weekend",
       "url": "https://nukaknights.com/events/6260987344018994/double-xp-weekend/"
+    },
+    {
+      "active": false,
+      "ends_at": "2026-12-30T17:00:00Z",
+      "ends_at_local": "2026-12-30T12:00:00-05:00",
+      "starts_at": "2026-12-28T17:00:00Z",
+      "starts_at_local": "2026-12-28T12:00:00-05:00",
+      "tags": [
+        "minerva"
+      ],
+      "title": "Minerva (List 13)",
+      "url": "https://nukaknights.com/events/6260987344018975/minerva-list-13/"
     },
     {
       "active": false,

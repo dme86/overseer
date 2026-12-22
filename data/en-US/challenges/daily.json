@@ -1,13 +1,13 @@
 {
   "challenges": [
     {
-      "name": "Eat a Raw Fish",
+      "name": "Collect a Microscope or Biometric Scanner",
       "score_reward": 250,
-      "target": 5,
+      "target": 2,
       "tips": [
         {
-          "title": "Fishing: Guide & Datamining of all fish and axolotl",
-          "url": "https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html"
+          "title": "Find Fiber Optics for the Challenges",
+          "url": "https://nukaknights.com/articles/find-fiber-optics-for-the-challenges.html"
         }
       ]
     },
@@ -17,48 +17,70 @@
       "target": 6
     },
     {
-      "name": "Complete an Event or Activity with any Pet",
+      "name": "Collect a Blood pack",
       "score_reward": 250,
-      "target": null
+      "target": 3
     },
     {
-      "name": "Kill a Festive Scorched with any Pet",
-      "score_reward": 250,
-      "target": 6
-    },
-    {
-      "name": "Kill a Wendigo",
+      "name": "Collect a box of Dandy Boy Apples",
       "score_reward": 250,
       "target": null,
       "tips": [
         {
-          "title": "Wendigo: All spawn locations for wendigos incl map",
-          "url": "https://nukaknights.com/articles/wendigo-all-spawn-locations-for-wendigos-incl-map.html"
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
         }
       ]
     },
     {
-      "name": "Visit another Player's Shelter",
+      "name": "Eat a box of Dandy Boy Apples",
       "score_reward": 250,
-      "target": null
+      "target": null,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
     },
     {
-      "name": "Eat a Cooked Meal",
+      "name": "Kill a Festive Scorched",
       "score_reward": 250,
       "target": 10
     },
     {
-      "name": "Use an Emote while your Pet is deployed",
+      "name": "Kill an Enemy in the Ash Heap Region",
       "score_reward": 250,
-      "target": null
+      "target": 5,
+      "tips": [
+        {
+          "title": "Burning Springs: Map with all locations, regions & no-camp zones",
+          "url": "https://nukaknights.com/articles/burning-springs-map-with-all-locations-regions-and-no-camp-zones.html"
+        }
+      ]
+    },
+    {
+      "name": "Take a Camera Picture of a Radscorpion",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Camera: This is the quickest way to get the ProSnap Deluxe camera",
+          "url": "https://nukaknights.com/articles/camera-this-is-the-quickest-way-to-get-the-prosnap-deluxe-camera.html"
+        },
+        {
+          "title": "Burning Springs Spawn Map Radhogs / RAD Scorpions / Deathclaws / Ogua & Rust Raiders",
+          "url": "https://nukaknights.com/articles/burning-springs-spawn-map-radhogs-rad-scorpions-deathclaws-ogua-and-rust-raiders.html"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-21T23:36:48.880839015Z",
+  "generated_at": "2026-12-22T22:01:29.095519348Z",
   "locale": "en-US",
-  "period_start": "2026-12-21T17:00:00Z",
-  "period_start_local": "2026-12-21T12:00:00-05:00",
-  "reset_at": "2026-12-22T17:00:00Z",
-  "reset_at_local": "2026-12-22T12:00:00-05:00",
+  "period_start": "2026-12-22T17:00:00Z",
+  "period_start_local": "2026-12-22T12:00:00-05:00",
+  "reset_at": "2026-12-23T17:00:00Z",
+  "reset_at_local": "2026-12-23T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

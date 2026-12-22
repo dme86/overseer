@@ -1,0 +1,109 @@
+{
+  "challenges": [
+    {
+      "name": "Complete a Gold Star Daily Challenge!",
+      "score_reward": 1500,
+      "target": 3
+    },
+    {
+      "name": "Repeatable Under Rank 100: Gain XP",
+      "score_reward": 100,
+      "target": 10000
+    },
+    {
+      "name": "Repeatable at Rank 100 or above: Complete a Public Event",
+      "score_reward": 300,
+      "target": 3
+    },
+    {
+      "name": "Catch a Fish",
+      "score_reward": 1000,
+      "target": 21,
+      "tips": [
+        {
+          "title": "Fishing: Guide & Datamining of all fish and axolotl",
+          "url": "https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html"
+        },
+        {
+          "title": "Catch Axolotl: All regions & map (incl Gold Axolotl)",
+          "url": "https://nukaknights.com/articles/catch-axolotl-all-regions-and-months-incl-map.html"
+        },
+        {
+          "title": "Seasonal Fish, new local Legend, new Recipes & Challenges (incl Winter)",
+          "url": "https://nukaknights.com/articles/seasonal-fish-new-local-legend-new-recipes-and-challenges.html"
+        }
+      ]
+    },
+    {
+      "name": "Collect Purified Water",
+      "score_reward": 1000,
+      "target": 25
+    },
+    {
+      "name": "Collect a Teapot",
+      "score_reward": 1000,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Teapot Locations: how to find teapots for challenges",
+          "url": "https://nukaknights.com/articles/teapot-this-is-how-to-find-teapots-for-the-challenges.html"
+        }
+      ]
+    },
+    {
+      "name": "Collect a Teddy Bear",
+      "score_reward": 1000,
+      "target": 9,
+      "tips": [
+        {
+          "title": "Teddy Bears: Find teddys at this locations (incl. Map and Instances)",
+          "url": "https://nukaknights.com/articles/teddy-bears-find-teddys-at-this-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Craft Bulk Aluminum",
+      "score_reward": 1000,
+      "target": 3,
+      "tips": [
+        {
+          "title": "Tip for all Scrap Junk Challenges",
+          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
+        }
+      ]
+    },
+    {
+      "name": "Craft Fish Bits",
+      "score_reward": 1000,
+      "target": 35,
+      "tips": [
+        {
+          "title": "Fishing: Guide & Datamining of all fish and axolotl",
+          "url": "https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html"
+        }
+      ]
+    },
+    {
+      "name": "Cripple a Ghoul's Leg",
+      "score_reward": 1000,
+      "target": 15
+    },
+    {
+      "name": "Travel on foot (KM)",
+      "score_reward": 1000,
+      "target": 50
+    }
+  ],
+  "generated_at": "2026-12-22T22:01:29.095519348Z",
+  "locale": "en-US",
+  "period_start": "2026-12-22T17:00:00Z",
+  "period_start_local": "2026-12-22T12:00:00-05:00",
+  "reset_at": "2026-12-29T17:00:00Z",
+  "reset_at_local": "2026-12-29T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

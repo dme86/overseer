@@ -17,6 +17,14 @@
       "checked_at": "2026-12-21T15:07:29.512Z",
       "page": null
     },
+    "[\"de\",\"Bauplan: bruderschafts-aufklärungsrüstung - jetpack\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Bruderschafts-Aufklärungsrüstung - Jetpack\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
     "[\"de\",\"Bauplan: bruderschafts-aufklärungsrüstung - körperteile (mit taschen)\"]": {
       "checked_at": "2026-12-21T15:07:29.512Z",
       "page": null
@@ -89,6 +97,38 @@
       "checked_at": "2026-12-21T15:07:29.512Z",
       "page": null
     },
+    "[\"de\",\"Bauplan: gauss-minigun\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Gauss-Minigun\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: gauss-pistole (brutaler verschluss)\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Gauss-Pistole (brutaler Verschluss)\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: gauss-pistole (gehärteter verschluss)\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Gauss-Pistole (gehärteter Verschluss)\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: gauss-pistole (schallgedämpfter lauf)\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Gauss-Pistole (schallgedämpfter Lauf)\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
     "[\"de\",\"Bauplan: gauss-schrotflinte (brutaler verschluss)\"]": {
       "checked_at": "2026-12-21T15:07:29.512Z",
       "page": null
@@ -113,6 +153,14 @@
       "checked_at": "2026-12-21T15:07:29.512Z",
       "page": null
     },
+    "[\"de\",\"Bauplan: gießereischmelzofen\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Gießereischmelzofen\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
     "[\"de\",\"Bauplan: gorillastuhl\"]": {
       "checked_at": "2026-12-21T15:07:29.512Z",
       "page": null
@@ -135,6 +183,14 @@
     },
     "[\"de\",\"Bauplan: Hellstorm-Raketenwerfer\"]": {
       "checked_at": "2026-12-21T15:07:29.512Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: käfig-glühbirnen\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Käfig-Glühbirnen\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"de\",\"Bauplan: kreuzritterpistole\"]": {
@@ -169,6 +225,14 @@
       "checked_at": "2026-12-21T15:07:29.512Z",
       "page": null
     },
+    "[\"de\",\"Bauplan: neonschild: hallo\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Neonschild: Hallo\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
     "[\"de\",\"Bauplan: rechter t65-arm\"]": {
       "checked_at": "2026-12-21T15:07:29.512Z",
       "page": null
@@ -183,6 +247,46 @@
     },
     "[\"de\",\"Bauplan: Rechtes T-65-Bein\"]": {
       "checked_at": "2026-12-21T15:07:29.512Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: sb-medaillon\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: SB-Medaillon\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: schilder - höhlen\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Schilder - Höhlen\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: schilder - mülldeponie von emmett mountain\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Schilder - Mülldeponie von Emmett Mountain\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: schilder - valley galleria\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Schilder - Valley Galleria\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: stahlbüste\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"de\",\"Bauplan: Stahlbüste\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"de\",\"Bauplan: t-65-helm\"]": {
@@ -286,11 +390,11 @@
       "page": null
     },
     "[\"de\",\"Valley galeria\"]": {
-      "checked_at": "2026-12-15T10:02:28.999Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"de\",\"Valley Galeria\"]": {
-      "checked_at": "2026-12-15T10:02:28.999Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"de\",\"Vault 94\"]": {
@@ -322,19 +426,19 @@
       "page": null
     },
     "[\"en\",\"8 ball backpack flair (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"8 Ball Backpack Flair (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"8 ball backpack flair\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"8 Ball Backpack Flair\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Alien invader power armor paint (Fallout 76)\"]": {
@@ -458,19 +562,19 @@
       }
     },
     "[\"en\",\"Bright lights bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Bright Lights Bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Bright lights bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Bright Lights Bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Busted radio (Fallout 76)\"]": {
@@ -510,35 +614,35 @@
       "page": null
     },
     "[\"en\",\"Candy cane velvet ropes (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Candy Cane Velvet Ropes (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Candy cane velvet ropes\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Candy Cane Velvet Ropes\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Cardboard robot costume & helmet (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Cardboard Robot Costume & Helmet (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Cardboard robot costume & helmet\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Cardboard Robot Costume & Helmet\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Charleston capitol building (Fallout 76)\"]": {
@@ -562,19 +666,19 @@
       }
     },
     "[\"en\",\"Christmas presents (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Christmas Presents (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Christmas presents\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Christmas Presents\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Christmas radstags (Fallout 76)\"]": {
@@ -626,19 +730,19 @@
       "page": null
     },
     "[\"en\",\"Dancer pose (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Dancer Pose (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Dancer pose\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Dancer Pose\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Deathclaw helmet (Fallout 76)\"]": {
@@ -682,19 +786,19 @@
       "page": null
     },
     "[\"en\",\"Emergency technician repair bot (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Emergency Technician Repair Bot (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Emergency technician repair bot\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Emergency Technician Repair Bot\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Enclave light machine gun paint (Fallout 76)\"]": {
@@ -726,19 +830,19 @@
       }
     },
     "[\"en\",\"Fill 'er up bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Fill 'Er Up Bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Fill 'er up bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Fill 'Er Up Bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Floater freezer grenade\"]": {
@@ -790,35 +894,35 @@
       }
     },
     "[\"en\",\"Gleaming soda bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Gleaming Soda Bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Gleaming soda bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Gleaming Soda Bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"H.a.r.e. power armor model (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"H.A.R.E. Power Armor Model (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"H.a.r.e. power armor model\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"H.A.R.E. Power Armor Model\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Independence sword (Fallout 76)\"]": {
@@ -854,19 +958,19 @@
       "page": null
     },
     "[\"en\",\"Mass marketing bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Mass Marketing Bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Mass marketing bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Mass Marketing Bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Matchstick hat (Fallout 76)\"]": {
@@ -890,35 +994,35 @@
       "page": null
     },
     "[\"en\",\"Mechanical feline bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Mechanical Feline Bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Mechanical feline bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Mechanical Feline Bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Military huddle pose set (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Military Huddle Pose Set (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Military huddle pose set\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Military Huddle Pose Set\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Military intel officer uniform w/ beret and dress cover (Fallout 76)\"]": {
@@ -1090,51 +1194,51 @@
       "page": null
     },
     "[\"en\",\"Nuka-Cola quantun tinkers workbench (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Nuka-Cola Quantun Tinkers Workbench (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Nuka-Cola quantun tinkers workbench\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Nuka-Cola Quantun Tinkers Workbench\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Nuka-Cola quantun weapon display (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Nuka-Cola Quantun Weapon Display (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Nuka-Cola quantun weapon display\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Nuka-Cola Quantun Weapon Display\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Nuka-Cola quantun weapon workbench (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Nuka-Cola Quantun Weapon Workbench (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Nuka-Cola quantun weapon workbench\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Nuka-Cola Quantun Weapon Workbench\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Overgrown (Fallout 76)\"]": {
@@ -1209,6 +1313,30 @@
         "evidence": true
       }
     },
+    "[\"en\",\"Plan: bos medallion\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: BoS medallion\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": {
+        "title": "Plan: BoS medallion",
+        "url": "https://fallout.fandom.com/wiki/Plan:_BoS_medallion",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: brotherhood recon jet pack\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Brotherhood recon jet pack\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": {
+        "title": "Plan: Brotherhood recon jet pack",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Brotherhood_recon_jet_pack",
+        "evidence": true
+      }
+    },
     "[\"en\",\"Plan: brotherhood recon pocketed armor limb\"]": {
       "checked_at": "2026-12-11T08:33:10.726Z",
       "page": null
@@ -1232,6 +1360,22 @@
         "url": "https://fallout.fandom.com/wiki/Plan:_Brotherhood_recon_pocketed_armor_torso",
         "evidence": true
       }
+    },
+    "[\"en\",\"Plan: burrows signs\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Burrows Signs\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: caged bulb lights\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Caged Bulb Lights\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
     },
     "[\"en\",\"Plan: cowboy duster\"]": {
       "checked_at": "2026-12-21T15:07:29.512Z",
@@ -1262,6 +1406,18 @@
       "page": {
         "title": "Plan: Dynamite bundle",
         "url": "https://fallout.fandom.com/wiki/Plan:_Dynamite_bundle",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: emmett mountain disposal signs\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Emmett Mountain Disposal signs\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": {
+        "title": "Plan: Emmett Mountain Disposal signs",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Emmett_Mountain_Disposal_signs",
         "evidence": true
       }
     },
@@ -1297,6 +1453,14 @@
       "checked_at": "2026-12-21T15:07:29.512Z",
       "page": null
     },
+    "[\"en\",\"Plan: foundry smelter\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Foundry Smelter\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
     "[\"en\",\"Plan: gauntlet\"]": {
       "checked_at": "2026-12-11T08:33:10.726Z",
       "page": null
@@ -1318,6 +1482,54 @@
       "page": {
         "title": "Plan: Gauss minigun triple barrel",
         "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_minigun_triple_barrel",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: gauss minigun\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Gauss minigun\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": {
+        "title": "Plan: Gauss minigun",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_minigun",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: gauss pistol hardened receiver\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Gauss pistol hardened receiver\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": {
+        "title": "Plan: Gauss pistol hardened receiver",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_pistol_hardened_receiver",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: gauss pistol suppressed barrel\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Gauss pistol suppressed barrel\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": {
+        "title": "Plan: Gauss pistol suppressed barrel",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_pistol_suppressed_barrel",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: gauss pistol vicious receiver\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Gauss pistol vicious receiver\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": {
+        "title": "Plan: Gauss pistol vicious receiver",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_pistol_vicious_receiver",
         "evidence": true
       }
     },
@@ -1378,6 +1590,18 @@
       "page": {
         "title": "Plan: Gorilla chair",
         "url": "https://fallout.fandom.com/wiki/Plan:_Gorilla_chair",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Plan: hello neon sign\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Hello neon sign\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": {
+        "title": "Plan: Hello neon sign",
+        "url": "https://fallout.fandom.com/wiki/Plan:_Hello_neon_sign",
         "evidence": true
       }
     },
@@ -1537,6 +1761,14 @@
         "evidence": true
       }
     },
+    "[\"en\",\"Plan: steel bust\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Steel Bust\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
     "[\"en\",\"Plan: super mutant tube\"]": {
       "checked_at": "2026-12-06T23:27:21.213Z",
       "page": null
@@ -1645,6 +1877,14 @@
         "evidence": true
       }
     },
+    "[\"en\",\"Plan: valley galleria signs\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
+    "[\"en\",\"Plan: Valley Galleria Signs\"]": {
+      "checked_at": "2026-12-22T22:01:33.500Z",
+      "page": null
+    },
     "[\"en\",\"Plasma caster (Fallout 76)\"]": {
       "checked_at": "2026-12-06T23:27:21.213Z",
       "page": {
@@ -1662,35 +1902,35 @@
       }
     },
     "[\"en\",\"Princess castle bed (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Princess Castle Bed (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Princess castle bed\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Princess Castle Bed\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Quantum bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Quantum Bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Quantum bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Quantum Bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Raider snowman (Fallout 76)\"]": {
@@ -1742,71 +1982,71 @@
       "page": null
     },
     "[\"en\",\"Robco christmas bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"RobCo Christmas Bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Robco christmas bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"RobCo Christmas Bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Robco jumpsuit (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"RobCo Jumpsuit (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Robco jumpsuit\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"RobCo Jumpsuit\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Robco mall santa (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"RobCo Mall Santa (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Robco mall santa\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"RobCo Mall Santa\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Robot enthusiast bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Robot Enthusiast Bundle (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Robot enthusiast bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Robot Enthusiast Bundle\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Robots (Fallout 76)\"]": {
-      "checked_at": "2026-12-17T21:16:42.240Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Robots\"]": {
@@ -1818,35 +2058,35 @@
       }
     },
     "[\"en\",\"Safety first frame (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Safety First Frame (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Safety first frame\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Safety First Frame\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Santa's slay power armor paint set (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Santa's Slay Power Armor Paint Set (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Santa's slay power armor paint set\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Santa's Slay Power Armor Paint Set\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Scorched (Fallout 76)\"]": {
@@ -1878,35 +2118,35 @@
       "page": null
     },
     "[\"en\",\"Sizzling isotope jetpack (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Sizzling Isotope Jetpack (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Sizzling isotope jetpack\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Sizzling Isotope Jetpack\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Sizzling isotope paint (gatling plasma) (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Sizzling Isotope Paint (Gatling Plasma) (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Sizzling isotope paint (gatling plasma)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Sizzling Isotope Paint (Gatling Plasma)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Solar armor\"]": {
@@ -1918,19 +2158,19 @@
       }
     },
     "[\"en\",\"Stanley (grognak axe) (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Stanley (Grognak Axe) (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Stanley (grognak axe)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Stanley (Grognak Axe)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Steel forge power armor station (Fallout 76)\"]": {
@@ -2030,11 +2270,11 @@
       }
     },
     "[\"en\",\"Tire toilet outhouse (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Tire Toilet Outhouse (Fallout 76)\"]": {
-      "checked_at": "2026-12-19T20:17:42.997Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Tire toilet outhouse\"]": {
@@ -2166,19 +2406,19 @@
       "page": null
     },
     "[\"en\",\"Valley galeria (Fallout 76)\"]": {
-      "checked_at": "2026-12-15T10:02:28.999Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Valley Galeria (Fallout 76)\"]": {
-      "checked_at": "2026-12-15T10:02:28.999Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Valley galeria\"]": {
-      "checked_at": "2026-12-15T10:02:28.999Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Valley Galeria\"]": {
-      "checked_at": "2026-12-15T10:02:28.999Z",
+      "checked_at": "2026-12-22T22:01:33.500Z",
       "page": null
     },
     "[\"en\",\"Vault 94 (Fallout 76)\"]": {

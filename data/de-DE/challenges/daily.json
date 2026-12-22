@@ -1,13 +1,13 @@
 {
   "challenges": [
     {
-      "name": "Iss einen rohen Fisch.",
+      "name": "Sammle ein Mikroskop oder einen biometrischen Scanner.",
       "score_reward": 250,
-      "target": 5,
+      "target": 2,
       "tips": [
         {
-          "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
-          "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
+          "title": "Glasfaser-Optik für die Challenges finden",
+          "url": "https://nukaknights.com/blog/glasfaser-optik-fuer-die-challenges-finden.html"
         }
       ]
     },
@@ -17,48 +17,70 @@
       "target": 6
     },
     {
-      "name": "Schließe ein Event oder eine Aktivität mit einem Haustier ab.",
+      "name": "Sammle ein Blutpaket auf.",
       "score_reward": 250,
-      "target": null
+      "target": 3
     },
     {
-      "name": "Töte einen festlichen Verbrannten mit einem beliebigen Haustier.",
-      "score_reward": 250,
-      "target": 6
-    },
-    {
-      "name": "Töte einen Wendigo.",
+      "name": "Sammle eine Kiste Dandy-Boy-Äpfel auf.",
       "score_reward": 250,
       "target": null,
       "tips": [
         {
-          "title": "Wendigo: Alle Spawn Orte für Wendigos inkl Karte",
-          "url": "https://nukaknights.com/blog/wendigo-alle-spawn-orte-fuer-wendigos-inkl-karte.html"
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
         }
       ]
     },
     {
-      "name": "Besuche die Unterkunft eines anderen Spielers.",
+      "name": "Iss eine Kiste Dandy-Boy-Äpfel.",
       "score_reward": 250,
-      "target": null
+      "target": null,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
     },
     {
-      "name": "Iss eine gekochte Mahlzeit.",
+      "name": "Töte einen festlichen Verbrannten.",
       "score_reward": 250,
       "target": 10
     },
     {
-      "name": "Benutze ein Emote, während dein Haustier im Einsatz ist.",
+      "name": "Töte einen Gegner in der Ash-Heap-Region.",
       "score_reward": 250,
-      "target": null
+      "target": 5,
+      "tips": [
+        {
+          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
+          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
+        }
+      ]
+    },
+    {
+      "name": "Schieße mit deiner Kamera ein Foto eines RAD-Skorpions.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Kamera: So bekommt ihr die ProSnap Deluxe Kamera am schnellsten",
+          "url": "https://nukaknights.com/blog/kamera-so-bekommt-ihr-die-prosnap-deluxe-kamera-am-schnellsten.html"
+        },
+        {
+          "title": "Burning Springs: Spawn Karte RAD-Keiler / RAD Skorpione / Todeskrallen / Ogua & Rost Raide...",
+          "url": "https://nukaknights.com/blog/burning-springs-spawn-karte-rad-keiler-rad-skorpione-todeskrallen-ogua-and-rost-raider.html"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-21T23:36:48.880839015Z",
+  "generated_at": "2026-12-22T22:01:29.095519348Z",
   "locale": "de-DE",
-  "period_start": "2026-12-21T17:00:00Z",
-  "period_start_local": "2026-12-21T18:00:00+01:00",
-  "reset_at": "2026-12-22T17:00:00Z",
-  "reset_at_local": "2026-12-22T18:00:00+01:00",
+  "period_start": "2026-12-22T17:00:00Z",
+  "period_start_local": "2026-12-22T18:00:00+01:00",
+  "reset_at": "2026-12-23T17:00:00Z",
+  "reset_at_local": "2026-12-23T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

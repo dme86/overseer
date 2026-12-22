@@ -1,0 +1,90 @@
+{
+  "challenges": [
+    {
+      "name": "Sammle ein Mikroskop oder einen biometrischen Scanner.",
+      "score_reward": 250,
+      "target": 2,
+      "tips": [
+        {
+          "title": "Glasfaser-Optik für die Challenges finden",
+          "url": "https://nukaknights.com/blog/glasfaser-optik-fuer-die-challenges-finden.html"
+        }
+      ]
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Sammle ein Blutpaket auf.",
+      "score_reward": 250,
+      "target": 3
+    },
+    {
+      "name": "Sammle eine Kiste Dandy-Boy-Äpfel auf.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Iss eine Kiste Dandy-Boy-Äpfel.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte einen festlichen Verbrannten.",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Töte einen Gegner in der Ash-Heap-Region.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
+          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
+        }
+      ]
+    },
+    {
+      "name": "Schieße mit deiner Kamera ein Foto eines RAD-Skorpions.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Kamera: So bekommt ihr die ProSnap Deluxe Kamera am schnellsten",
+          "url": "https://nukaknights.com/blog/kamera-so-bekommt-ihr-die-prosnap-deluxe-kamera-am-schnellsten.html"
+        },
+        {
+          "title": "Burning Springs: Spawn Karte RAD-Keiler / RAD Skorpione / Todeskrallen / Ogua & Rost Raide...",
+          "url": "https://nukaknights.com/blog/burning-springs-spawn-karte-rad-keiler-rad-skorpione-todeskrallen-ogua-and-rost-raider.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-22T22:01:29.095519348Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-22T17:00:00Z",
+  "period_start_local": "2026-12-22T18:00:00+01:00",
+  "reset_at": "2026-12-23T17:00:00Z",
+  "reset_at_local": "2026-12-23T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

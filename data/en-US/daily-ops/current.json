@@ -1,17 +1,17 @@
 {
-  "enemies": "Mole Miners",
-  "generated_at": "2026-12-21T23:36:48.880839015Z",
+  "enemies": "Robots",
+  "generated_at": "2026-12-22T22:01:29.095519348Z",
   "locale": "en-US",
-  "location": "The Burning Mine",
-  "mode": "Uplink",
+  "location": "Valley Galeria",
+  "mode": "Decryption",
   "mutations": [
-    "Piercing Gaze",
-    "Swift-Footed + Volatile"
+    "Savage Strike",
+    "Swift-Footed"
   ],
-  "period_start": "2026-12-21T17:00:00Z",
-  "period_start_local": "2026-12-21T12:00:00-05:00",
-  "reset_at": "2026-12-22T17:00:00Z",
-  "reset_at_local": "2026-12-22T12:00:00-05:00",
+  "period_start": "2026-12-22T17:00:00Z",
+  "period_start_local": "2026-12-22T12:00:00-05:00",
+  "reset_at": "2026-12-23T17:00:00Z",
+  "reset_at_local": "2026-12-23T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

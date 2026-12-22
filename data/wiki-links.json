@@ -1,24 +1,54 @@
 {
   "schema_version": 1,
   "links": {
-    "[\"de-DE\",\"location\",\"das brennende bergwerk\"]": {
-      "url": "https://fallout.fandom.com/wiki/The_Burning_Mine",
-      "title": "The Burning Mine",
+    "[\"de-DE\",\"item\",\"bauplan: plasmaschneider\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
+      "title": "Plasma cutter",
       "checked_at": "2026-12-06T23:27:21.213Z"
     },
-    "[\"en-US\",\"enemy\",\"mole miners\"]": {
-      "url": "https://fallout.fandom.com/wiki/Mole_miner",
-      "title": "Mole miner",
-      "checked_at": "2026-12-16T05:55:25.266Z"
+    "[\"en-US\",\"item\",\"plan: bos medallion\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_BoS_medallion",
+      "title": "Plan: BoS medallion",
+      "checked_at": "2026-12-22T22:01:33.500Z"
     },
-    "[\"en-US\",\"location\",\"the burning mine\"]": {
-      "url": "https://fallout.fandom.com/wiki/The_Burning_Mine",
-      "title": "The Burning Mine",
-      "checked_at": "2026-12-06T23:27:21.213Z"
+    "[\"en-US\",\"item\",\"plan: brotherhood recon jet pack\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Brotherhood_recon_jet_pack",
+      "title": "Plan: Brotherhood recon jet pack",
+      "checked_at": "2026-12-22T22:01:33.500Z"
     },
-    "[\"en-US\",\"shop\",\"alien invader power armor paint\"]": {
-      "url": "https://fallout.fandom.com/wiki/Alien_invader_power_armor_paint",
-      "title": "Alien invader power armor paint",
+    "[\"en-US\",\"item\",\"plan: emmett mountain disposal signs\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Emmett_Mountain_Disposal_signs",
+      "title": "Plan: Emmett Mountain Disposal signs",
+      "checked_at": "2026-12-22T22:01:33.500Z"
+    },
+    "[\"en-US\",\"item\",\"plan: gauss minigun\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_minigun",
+      "title": "Plan: Gauss minigun",
+      "checked_at": "2026-12-22T22:01:33.500Z"
+    },
+    "[\"en-US\",\"item\",\"plan: gauss pistol hardened receiver\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_pistol_hardened_receiver",
+      "title": "Plan: Gauss pistol hardened receiver",
+      "checked_at": "2026-12-22T22:01:33.500Z"
+    },
+    "[\"en-US\",\"item\",\"plan: gauss pistol suppressed barrel\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_pistol_suppressed_barrel",
+      "title": "Plan: Gauss pistol suppressed barrel",
+      "checked_at": "2026-12-22T22:01:33.500Z"
+    },
+    "[\"en-US\",\"item\",\"plan: gauss pistol vicious receiver\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_pistol_vicious_receiver",
+      "title": "Plan: Gauss pistol vicious receiver",
+      "checked_at": "2026-12-22T22:01:33.500Z"
+    },
+    "[\"en-US\",\"item\",\"plan: hello neon sign\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Hello_neon_sign",
+      "title": "Plan: Hello neon sign",
+      "checked_at": "2026-12-22T22:01:33.500Z"
+    },
+    "[\"en-US\",\"item\",\"plan: plasma cutter\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
+      "title": "Plasma cutter",
       "checked_at": "2026-12-06T23:27:21.213Z"
     },
     "[\"en-US\",\"shop\",\"tire toilet outhouse\"]": {

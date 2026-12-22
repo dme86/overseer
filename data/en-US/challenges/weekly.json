@@ -16,87 +16,90 @@
       "target": 3
     },
     {
-      "name": "Build a Decoration in a Workshop or C.A.M.P.",
+      "name": "Catch a Fish",
+      "score_reward": 1000,
+      "target": 21,
+      "tips": [
+        {
+          "title": "Fishing: Guide & Datamining of all fish and axolotl",
+          "url": "https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html"
+        },
+        {
+          "title": "Catch Axolotl: All regions & map (incl Gold Axolotl)",
+          "url": "https://nukaknights.com/articles/catch-axolotl-all-regions-and-months-incl-map.html"
+        },
+        {
+          "title": "Seasonal Fish, new local Legend, new Recipes & Challenges (incl Winter)",
+          "url": "https://nukaknights.com/articles/seasonal-fish-new-local-legend-new-recipes-and-challenges.html"
+        }
+      ]
+    },
+    {
+      "name": "Collect Purified Water",
       "score_reward": 1000,
       "target": 25
     },
     {
-      "name": "Collect Soap",
+      "name": "Collect a Teapot",
       "score_reward": 1000,
-      "target": 14,
+      "target": 5,
       "tips": [
         {
-          "title": "Soap: All Locations incl Map (Burning Springs & Appalachia)",
-          "url": "https://nukaknights.com/articles/soap-all-locations-incl-map.html"
+          "title": "Teapot Locations: how to find teapots for challenges",
+          "url": "https://nukaknights.com/articles/teapot-this-is-how-to-find-teapots-for-the-challenges.html"
         }
       ]
     },
     {
-      "name": "Collect a Lighter, Cigarette or Cigar",
+      "name": "Collect a Teddy Bear",
       "score_reward": 1000,
-      "target": 15,
+      "target": 9,
       "tips": [
         {
-          "title": "Asbestos: Here is how to find it for the Challenges",
-          "url": "https://nukaknights.com/articles/asbestos-here-is-how-to-find-it-for-the-challenges.html"
+          "title": "Teddy Bears: Find teddys at this locations (incl. Map and Instances)",
+          "url": "https://nukaknights.com/articles/teddy-bears-find-teddys-at-this-locations.html"
         }
       ]
     },
     {
-      "name": "Complete a Head Hunt",
+      "name": "Craft Bulk Aluminum",
       "score_reward": 1000,
-      "target": 4,
+      "target": 3,
       "tips": [
         {
-          "title": "Event: Bounty Hunting: Head Hunt & Bounty Hunting: Grunt Hunt",
-          "url": "https://nukaknights.com/articles/event-bounty-hunting-head-hunt-and-bounty-hunting-grunt-hunt.html"
+          "title": "Tip for all Scrap Junk Challenges",
+          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
         }
       ]
     },
     {
-      "name": "Cripple a Super Mutant's Arm",
+      "name": "Craft Fish Bits",
       "score_reward": 1000,
-      "target": 30,
+      "target": 35,
       "tips": [
         {
-          "title": "Super Mutant Spawns: All Locations incl. Map",
-          "url": "https://nukaknights.com/articles/super-mutant-spawns-all-locations-incl-map.html"
+          "title": "Fishing: Guide & Datamining of all fish and axolotl",
+          "url": "https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html"
         }
       ]
     },
     {
-      "name": "Deal a Critical Hit to an Enemy using Automatic Weapons in VATS",
+      "name": "Cripple a Ghoul's Leg",
       "score_reward": 1000,
-      "target": 30
-    },
-    {
-      "name": "Eat Pre-war Food",
-      "score_reward": 1000,
-      "target": 25,
-      "tips": [
-        {
-          "title": "Pre-war food: Map with all Locations",
-          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
-        }
-      ]
-    },
-    {
-      "name": "Explore Appalachia for 2 hours",
-      "score_reward": 1000,
-      "target": 2
+      "target": 15
     },
     {
       "name": "Travel on foot (KM)",
       "score_reward": 1000,
-      "target": 25
+      "target": 50
     }
   ],
-  "generated_at": "2026-12-16T05:55:19.777920734Z",
+  "generated_at": "2026-12-22T22:01:29.095519348Z",
   "locale": "en-US",
-  "period_start": "2026-12-15T17:00:00Z",
-  "period_start_local": "2026-12-15T12:00:00-05:00",
-  "reset_at": "2026-12-22T17:00:00Z",
-  "reset_at_local": "2026-12-22T12:00:00-05:00",
+  "period_start": "2026-12-22T17:00:00Z",
+  "period_start_local": "2026-12-22T12:00:00-05:00",
+  "reset_at": "2026-12-29T17:00:00Z",
+  "reset_at_local": "2026-12-29T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

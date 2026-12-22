@@ -16,87 +16,90 @@
       "target": 3
     },
     {
-      "name": "Baue eine Dekoration in einer Werkstatt oder einem C.A.M.P.",
+      "name": "Fange einen Fisch.",
+      "score_reward": 1000,
+      "target": 21,
+      "tips": [
+        {
+          "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
+          "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
+        },
+        {
+          "title": "Axolotl fangen: Alle Regionen & Karte (inkl Gold Axolotl)",
+          "url": "https://nukaknights.com/blog/axolotl-fangen-alle-regionen-and-monate-inkl-karte.html"
+        },
+        {
+          "title": "Saisonaler Fisch, neue lokale Legende, neue Rezepte & Challenges (inkl Winter)",
+          "url": "https://nukaknights.com/blog/saisonaler-fisch-neue-lokale-legende-neue-rezepte-and-challenges.html"
+        }
+      ]
+    },
+    {
+      "name": "Sammle aufbereitetes Wasser.",
       "score_reward": 1000,
       "target": 25
     },
     {
-      "name": "Sammle Seife.",
+      "name": "Sammle eine Teekanne.",
       "score_reward": 1000,
-      "target": 14,
+      "target": 5,
       "tips": [
         {
-          "title": "Seife: Alle Orte inkl Karte (Burning Springs & Appalachia)",
-          "url": "https://nukaknights.com/blog/seife-alle-orte-inkl-karte.html"
+          "title": "Teekanne: Teekannen Orte für die Challenges",
+          "url": "https://nukaknights.com/blog/teekanne-so-findet-teekannen-fuer-die-challenges.html"
         }
       ]
     },
     {
-      "name": "Beschaffe ein Feuerzeug, eine Zigarette oder Zigarre.",
+      "name": "Sammle eine Teddybären.",
       "score_reward": 1000,
-      "target": 15,
+      "target": 9,
       "tips": [
         {
-          "title": "Asbest: So findet ihr es für die Challenges",
-          "url": "https://nukaknights.com/blog/asbest-so-findet-ihr-es-fuer-die-challenges.html"
+          "title": "Teddys: An diesen Orten findet ihr Teddybären (inkl. Karte mit Instanzen)",
+          "url": "https://nukaknights.com/blog/teddys-an-diesen-orten-findet-ihr-teddybaeren.html"
         }
       ]
     },
     {
-      "name": "Schließe ein Kopfjagd ab.",
+      "name": "Stelle eine große Menge Aluminium her.",
       "score_reward": 1000,
-      "target": 4,
+      "target": 3,
       "tips": [
         {
-          "title": "Event: Kopfgeldjagd: Kopfjagd & Kopfgeldjagd: Routinejagd",
-          "url": "https://nukaknights.com/blog/event-kopfgeldjagd-kopfjagd-and-kopfgeldjagd-routinejagd.html"
+          "title": "Tipp für alle Verwerte Schrott Challenges",
+          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
         }
       ]
     },
     {
-      "name": "Verkrüppele einen Supermutanten-Arm.",
+      "name": "Stelle Fischhappen her.",
       "score_reward": 1000,
-      "target": 30,
+      "target": 35,
       "tips": [
         {
-          "title": "Supermutanten Spawns: Alle Orte inkl Karte",
-          "url": "https://nukaknights.com/blog/supermutanten-spawns-alle-orte-inkl-karte.html"
+          "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
+          "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
         }
       ]
     },
     {
-      "name": "Lande bei einem Gegner mit automatischen Waffen im V.A.T.S. einen kritischen Treffer.",
+      "name": "Verkrüppele ein Ghul-Bein.",
       "score_reward": 1000,
-      "target": 30
-    },
-    {
-      "name": "Iss Vorkriegsnahrung.",
-      "score_reward": 1000,
-      "target": 25,
-      "tips": [
-        {
-          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
-          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
-        }
-      ]
-    },
-    {
-      "name": "Erkunde Appalachia 2 Stunden lang.",
-      "score_reward": 1000,
-      "target": 2
+      "target": 15
     },
     {
       "name": "Gehe zu Fuß (km).",
       "score_reward": 1000,
-      "target": 25
+      "target": 50
     }
   ],
-  "generated_at": "2026-12-16T05:55:19.777920734Z",
+  "generated_at": "2026-12-22T22:01:29.095519348Z",
   "locale": "de-DE",
-  "period_start": "2026-12-15T17:00:00Z",
-  "period_start_local": "2026-12-15T18:00:00+01:00",
-  "reset_at": "2026-12-22T17:00:00Z",
-  "reset_at_local": "2026-12-22T18:00:00+01:00",
+  "period_start": "2026-12-22T17:00:00Z",
+  "period_start_local": "2026-12-22T18:00:00+01:00",
+  "reset_at": "2026-12-29T17:00:00Z",
+  "reset_at_local": "2026-12-29T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
