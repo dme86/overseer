@@ -1,0 +1,62 @@
+{
+  "challenges": [
+    {
+      "name": "Collect a Nuka-Orange",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Build a Bed, Table, or Stairs in a Workshop or C.A.M.P.",
+      "score_reward": 250,
+      "target": 3
+    },
+    {
+      "name": "Collect Mothman Eggs",
+      "score_reward": 250,
+      "target": 3
+    },
+    {
+      "name": "Kill a Creature",
+      "score_reward": 250,
+      "target": 12
+    },
+    {
+      "name": "Kill a Cultist",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Cultist Spawns: All Locations incl Map",
+          "url": "https://nukaknights.com/articles/cultist-spawns-all-locations-incl-map.html"
+        }
+      ]
+    },
+    {
+      "name": "Kill a Legendary Enemy",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Sell Mothman Egg Omelette to an NPC vendor",
+      "score_reward": 250,
+      "target": null
+    }
+  ],
+  "generated_at": "2026-12-23T21:57:25.971946857Z",
+  "locale": "en-US",
+  "period_start": "2026-12-23T17:00:00Z",
+  "period_start_local": "2026-12-23T12:00:00-05:00",
+  "reset_at": "2026-12-24T17:00:00Z",
+  "reset_at_local": "2026-12-24T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

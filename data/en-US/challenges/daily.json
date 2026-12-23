@@ -1,15 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Collect a Microscope or Biometric Scanner",
+      "name": "Collect a Nuka-Orange",
       "score_reward": 250,
-      "target": 2,
-      "tips": [
-        {
-          "title": "Find Fiber Optics for the Challenges",
-          "url": "https://nukaknights.com/articles/find-fiber-optics-for-the-challenges.html"
-        }
-      ]
+      "target": 2
     },
     {
       "name": "Gold Star: Complete a Daily Challenge",
@@ -17,70 +11,48 @@
       "target": 6
     },
     {
-      "name": "Collect a Blood pack",
+      "name": "Build a Bed, Table, or Stairs in a Workshop or C.A.M.P.",
       "score_reward": 250,
       "target": 3
     },
     {
-      "name": "Collect a box of Dandy Boy Apples",
+      "name": "Collect Mothman Eggs",
       "score_reward": 250,
-      "target": null,
+      "target": 3
+    },
+    {
+      "name": "Kill a Creature",
+      "score_reward": 250,
+      "target": 12
+    },
+    {
+      "name": "Kill a Cultist",
+      "score_reward": 250,
+      "target": 10,
       "tips": [
         {
-          "title": "Pre-war food: Map with all Locations",
-          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+          "title": "Cultist Spawns: All Locations incl Map",
+          "url": "https://nukaknights.com/articles/cultist-spawns-all-locations-incl-map.html"
         }
       ]
     },
     {
-      "name": "Eat a box of Dandy Boy Apples",
+      "name": "Kill a Legendary Enemy",
       "score_reward": 250,
-      "target": null,
-      "tips": [
-        {
-          "title": "Pre-war food: Map with all Locations",
-          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
-        }
-      ]
+      "target": null
     },
     {
-      "name": "Kill a Festive Scorched",
+      "name": "Sell Mothman Egg Omelette to an NPC vendor",
       "score_reward": 250,
-      "target": 10
-    },
-    {
-      "name": "Kill an Enemy in the Ash Heap Region",
-      "score_reward": 250,
-      "target": 5,
-      "tips": [
-        {
-          "title": "Burning Springs: Map with all locations, regions & no-camp zones",
-          "url": "https://nukaknights.com/articles/burning-springs-map-with-all-locations-regions-and-no-camp-zones.html"
-        }
-      ]
-    },
-    {
-      "name": "Take a Camera Picture of a Radscorpion",
-      "score_reward": 250,
-      "target": null,
-      "tips": [
-        {
-          "title": "Camera: This is the quickest way to get the ProSnap Deluxe camera",
-          "url": "https://nukaknights.com/articles/camera-this-is-the-quickest-way-to-get-the-prosnap-deluxe-camera.html"
-        },
-        {
-          "title": "Burning Springs Spawn Map Radhogs / RAD Scorpions / Deathclaws / Ogua & Rust Raiders",
-          "url": "https://nukaknights.com/articles/burning-springs-spawn-map-radhogs-rad-scorpions-deathclaws-ogua-and-rust-raiders.html"
-        }
-      ]
+      "target": null
     }
   ],
-  "generated_at": "2026-12-22T22:01:29.095519348Z",
+  "generated_at": "2026-12-23T21:57:25.971946857Z",
   "locale": "en-US",
-  "period_start": "2026-12-22T17:00:00Z",
-  "period_start_local": "2026-12-22T12:00:00-05:00",
-  "reset_at": "2026-12-23T17:00:00Z",
-  "reset_at_local": "2026-12-23T12:00:00-05:00",
+  "period_start": "2026-12-23T17:00:00Z",
+  "period_start_local": "2026-12-23T12:00:00-05:00",
+  "reset_at": "2026-12-24T17:00:00Z",
+  "reset_at_local": "2026-12-24T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

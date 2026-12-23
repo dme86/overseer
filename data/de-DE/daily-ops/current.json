@@ -1,17 +1,17 @@
 {
-  "enemies": "Roboter",
-  "generated_at": "2026-12-22T22:01:29.095519348Z",
+  "enemies": "Supermutanten",
+  "generated_at": "2026-12-23T21:57:25.971946857Z",
   "locale": "de-DE",
-  "location": "Valley Galeria",
-  "mode": "Entschlüsselung",
+  "location": "Unheimliche Höhlen",
+  "mode": "Verbindungsgerät",
   "mutations": [
-    "Wilder Schlag",
-    "Flink"
+    "Tödlicher Blick",
+    "Aktive Tarnung"
   ],
-  "period_start": "2026-12-22T17:00:00Z",
-  "period_start_local": "2026-12-22T18:00:00+01:00",
-  "reset_at": "2026-12-23T17:00:00Z",
-  "reset_at_local": "2026-12-23T18:00:00+01:00",
+  "period_start": "2026-12-23T17:00:00Z",
+  "period_start_local": "2026-12-23T18:00:00+01:00",
+  "reset_at": "2026-12-24T17:00:00Z",
+  "reset_at_local": "2026-12-24T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

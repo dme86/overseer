@@ -1,0 +1,21 @@
+{
+  "enemies": "Super Mutants",
+  "generated_at": "2026-12-23T21:57:25.971946857Z",
+  "locale": "en-US",
+  "location": "Uncanny Caverns",
+  "mode": "Uplink",
+  "mutations": [
+    "Piercing Gaze",
+    "Active Camouflage"
+  ],
+  "period_start": "2026-12-23T17:00:00Z",
+  "period_start_local": "2026-12-23T12:00:00-05:00",
+  "reset_at": "2026-12-24T17:00:00Z",
+  "reset_at_local": "2026-12-24T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

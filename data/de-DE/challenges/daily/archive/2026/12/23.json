@@ -1,0 +1,62 @@
+{
+  "challenges": [
+    {
+      "name": "Sammle eine Nuka-Orange auf.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Baue ein Bett, einen Tisch oder eine Treppe in einer Werkstatt oder einem C.A.M.P.",
+      "score_reward": 250,
+      "target": 3
+    },
+    {
+      "name": "Sammle Mottenmann-Eier.",
+      "score_reward": 250,
+      "target": 3
+    },
+    {
+      "name": "Töte eine Kreatur.",
+      "score_reward": 250,
+      "target": 12
+    },
+    {
+      "name": "Töte einen Kultisten.",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Kultisten Spawns: Alle Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/kultisten-spawns-alle-orte-inkl-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte einen legendären Gegner.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Verkaufe Mottenmann-Eieromeletts an NPC-Verkäufer.",
+      "score_reward": 250,
+      "target": null
+    }
+  ],
+  "generated_at": "2026-12-23T21:57:25.971946857Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-23T17:00:00Z",
+  "period_start_local": "2026-12-23T18:00:00+01:00",
+  "reset_at": "2026-12-24T17:00:00Z",
+  "reset_at_local": "2026-12-24T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}
