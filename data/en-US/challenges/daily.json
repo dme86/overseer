@@ -1,7 +1,7 @@
 {
   "challenges": [
     {
-      "name": "Collect a Nuka-Orange",
+      "name": "Collect a Nuka-Cola Dark",
       "score_reward": 250,
       "target": 2
     },
@@ -11,48 +11,80 @@
       "target": 6
     },
     {
-      "name": "Build a Bed, Table, or Stairs in a Workshop or C.A.M.P.",
+      "name": "Catch a Fish",
       "score_reward": 250,
-      "target": 3
-    },
-    {
-      "name": "Collect Mothman Eggs",
-      "score_reward": 250,
-      "target": 3
-    },
-    {
-      "name": "Kill a Creature",
-      "score_reward": 250,
-      "target": 12
-    },
-    {
-      "name": "Kill a Cultist",
-      "score_reward": 250,
-      "target": 10,
+      "target": 3,
       "tips": [
         {
-          "title": "Cultist Spawns: All Locations incl Map",
-          "url": "https://nukaknights.com/articles/cultist-spawns-all-locations-incl-map.html"
+          "title": "Fishing: Guide & Datamining of all fish and axolotl",
+          "url": "https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html"
+        },
+        {
+          "title": "Catch Axolotl: All regions & map (incl Gold Axolotl)",
+          "url": "https://nukaknights.com/articles/catch-axolotl-all-regions-and-months-incl-map.html"
+        },
+        {
+          "title": "Seasonal Fish, new local Legend, new Recipes & Challenges (incl Winter)",
+          "url": "https://nukaknights.com/articles/seasonal-fish-new-local-legend-new-recipes-and-challenges.html"
         }
       ]
     },
     {
-      "name": "Kill a Legendary Enemy",
+      "name": "Collect a box of Fancy Lads Snack Cakes",
       "score_reward": 250,
-      "target": null
+      "target": null,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
     },
     {
-      "name": "Sell Mothman Egg Omelette to an NPC vendor",
+      "name": "Eat a Raw Fish",
       "score_reward": 250,
-      "target": null
+      "target": 5,
+      "tips": [
+        {
+          "title": "Fishing: Guide & Datamining of all fish and axolotl",
+          "url": "https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html"
+        }
+      ]
+    },
+    {
+      "name": "Eat a box of Fancy Lads Snack Cakes",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Kill a Festive Scorched while on a Team",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Kill an Enemy in the Forest Region",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Burning Springs: Map with all locations, regions & no-camp zones",
+          "url": "https://nukaknights.com/articles/burning-springs-map-with-all-locations-regions-and-no-camp-zones.html"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-23T21:57:25.971946857Z",
+  "generated_at": "2026-12-24T22:01:05.551499716Z",
   "locale": "en-US",
-  "period_start": "2026-12-23T17:00:00Z",
-  "period_start_local": "2026-12-23T12:00:00-05:00",
-  "reset_at": "2026-12-24T17:00:00Z",
-  "reset_at_local": "2026-12-24T12:00:00-05:00",
+  "period_start": "2026-12-24T17:00:00Z",
+  "period_start_local": "2026-12-24T12:00:00-05:00",
+  "reset_at": "2026-12-25T17:00:00Z",
+  "reset_at_local": "2026-12-25T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

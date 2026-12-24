@@ -6,6 +6,11 @@
       "title": "Plasma cutter",
       "checked_at": "2026-12-06T23:27:21.213Z"
     },
+    "[\"en-US\",\"enemy\",\"blood eagles\"]": {
+      "url": "https://fallout.fandom.com/wiki/Blood_Eagles",
+      "title": "Blood Eagles",
+      "checked_at": "2026-12-12T22:04:20.173Z"
+    },
     "[\"en-US\",\"item\",\"plan: bos medallion\"]": {
       "url": "https://fallout.fandom.com/wiki/Plan:_BoS_medallion",
       "title": "Plan: BoS medallion",
@@ -51,15 +56,10 @@
       "title": "Plasma cutter",
       "checked_at": "2026-12-06T23:27:21.213Z"
     },
-    "[\"en-US\",\"location\",\"uncanny caverns\"]": {
-      "url": "https://fallout.fandom.com/wiki/Uncanny_Caverns",
-      "title": "Uncanny Caverns",
-      "checked_at": "2026-12-09T20:50:52.985Z"
-    },
-    "[\"en-US\",\"shop\",\"tire toilet outhouse\"]": {
-      "url": "https://fallout.fandom.com/wiki/Tire_toilet_outhouse",
-      "title": "Tire toilet outhouse",
-      "checked_at": "2026-12-06T23:27:21.213Z"
+    "[\"en-US\",\"location\",\"glassed cavern\"]": {
+      "url": "https://fallout.fandom.com/wiki/Glassed_cavern",
+      "title": "Glassed cavern",
+      "checked_at": "2026-12-11T08:33:10.726Z"
     }
   }
 }

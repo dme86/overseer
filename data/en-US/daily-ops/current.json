@@ -1,17 +1,17 @@
 {
-  "enemies": "Super Mutants",
-  "generated_at": "2026-12-23T21:57:25.971946857Z",
+  "enemies": "Blood Eagles",
+  "generated_at": "2026-12-24T22:01:05.551499716Z",
   "locale": "en-US",
-  "location": "Uncanny Caverns",
-  "mode": "Uplink",
+  "location": "Glassed Cavern",
+  "mode": "Decryption",
   "mutations": [
-    "Piercing Gaze",
-    "Active Camouflage"
+    "Savage Strike",
+    "Reflective Skin"
   ],
-  "period_start": "2026-12-23T17:00:00Z",
-  "period_start_local": "2026-12-23T12:00:00-05:00",
-  "reset_at": "2026-12-24T17:00:00Z",
-  "reset_at_local": "2026-12-24T12:00:00-05:00",
+  "period_start": "2026-12-24T17:00:00Z",
+  "period_start_local": "2026-12-24T12:00:00-05:00",
+  "reset_at": "2026-12-25T17:00:00Z",
+  "reset_at_local": "2026-12-25T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

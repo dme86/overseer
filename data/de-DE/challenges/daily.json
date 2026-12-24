@@ -1,7 +1,7 @@
 {
   "challenges": [
     {
-      "name": "Sammle eine Nuka-Orange auf.",
+      "name": "Sammle eine Nuka-Cola Dark auf.",
       "score_reward": 250,
       "target": 2
     },
@@ -11,48 +11,80 @@
       "target": 6
     },
     {
-      "name": "Baue ein Bett, einen Tisch oder eine Treppe in einer Werkstatt oder einem C.A.M.P.",
+      "name": "Fange einen Fisch.",
       "score_reward": 250,
-      "target": 3
-    },
-    {
-      "name": "Sammle Mottenmann-Eier.",
-      "score_reward": 250,
-      "target": 3
-    },
-    {
-      "name": "Töte eine Kreatur.",
-      "score_reward": 250,
-      "target": 12
-    },
-    {
-      "name": "Töte einen Kultisten.",
-      "score_reward": 250,
-      "target": 10,
+      "target": 3,
       "tips": [
         {
-          "title": "Kultisten Spawns: Alle Orte inkl Karte",
-          "url": "https://nukaknights.com/blog/kultisten-spawns-alle-orte-inkl-karte.html"
+          "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
+          "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
+        },
+        {
+          "title": "Axolotl fangen: Alle Regionen & Karte (inkl Gold Axolotl)",
+          "url": "https://nukaknights.com/blog/axolotl-fangen-alle-regionen-and-monate-inkl-karte.html"
+        },
+        {
+          "title": "Saisonaler Fisch, neue lokale Legende, neue Rezepte & Challenges (inkl Winter)",
+          "url": "https://nukaknights.com/blog/saisonaler-fisch-neue-lokale-legende-neue-rezepte-and-challenges.html"
         }
       ]
     },
     {
-      "name": "Töte einen legendären Gegner.",
+      "name": "Sammle eine Packung Fancy-Lads-Kuchen auf.",
       "score_reward": 250,
-      "target": null
+      "target": null,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
     },
     {
-      "name": "Verkaufe Mottenmann-Eieromeletts an NPC-Verkäufer.",
+      "name": "Iss einen rohen Fisch.",
       "score_reward": 250,
-      "target": null
+      "target": 5,
+      "tips": [
+        {
+          "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
+          "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
+        }
+      ]
+    },
+    {
+      "name": "Iss eine Packung Fancy-Lads-Kuchen.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte einen festlichen Verbrannten, während du einem Team angehörst.",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Töte einen Gegner in der Wald-Region.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
+          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-23T21:57:25.971946857Z",
+  "generated_at": "2026-12-24T22:01:05.551499716Z",
   "locale": "de-DE",
-  "period_start": "2026-12-23T17:00:00Z",
-  "period_start_local": "2026-12-23T18:00:00+01:00",
-  "reset_at": "2026-12-24T17:00:00Z",
-  "reset_at_local": "2026-12-24T18:00:00+01:00",
+  "period_start": "2026-12-24T17:00:00Z",
+  "period_start_local": "2026-12-24T18:00:00+01:00",
+  "reset_at": "2026-12-25T17:00:00Z",
+  "reset_at_local": "2026-12-25T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
