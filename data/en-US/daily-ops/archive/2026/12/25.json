@@ -1,0 +1,21 @@
+{
+  "enemies": "Robots",
+  "generated_at": "2026-12-25T21:58:04.254180617Z",
+  "locale": "en-US",
+  "location": "Vault 96",
+  "mode": "Uplink",
+  "mutations": [
+    "Piercing Gaze",
+    "Active Camouflage"
+  ],
+  "period_start": "2026-12-25T17:00:00Z",
+  "period_start_local": "2026-12-25T12:00:00-05:00",
+  "reset_at": "2026-12-26T17:00:00Z",
+  "reset_at_local": "2026-12-26T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

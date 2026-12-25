@@ -1,17 +1,17 @@
 {
-  "enemies": "Blood Eagles",
-  "generated_at": "2026-12-24T22:01:05.551499716Z",
+  "enemies": "Robots",
+  "generated_at": "2026-12-25T21:58:04.254180617Z",
   "locale": "en-US",
-  "location": "Glassed Cavern",
-  "mode": "Decryption",
+  "location": "Vault 96",
+  "mode": "Uplink",
   "mutations": [
-    "Savage Strike",
-    "Reflective Skin"
+    "Piercing Gaze",
+    "Active Camouflage"
   ],
-  "period_start": "2026-12-24T17:00:00Z",
-  "period_start_local": "2026-12-24T12:00:00-05:00",
-  "reset_at": "2026-12-25T17:00:00Z",
-  "reset_at_local": "2026-12-25T12:00:00-05:00",
+  "period_start": "2026-12-25T17:00:00Z",
+  "period_start_local": "2026-12-25T12:00:00-05:00",
+  "reset_at": "2026-12-26T17:00:00Z",
+  "reset_at_local": "2026-12-26T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

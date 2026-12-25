@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Collect a Nuka-Cola Dark",
+      "name": "Harvest Corn, Razorgrain, or a Tato Plant",
       "score_reward": 250,
-      "target": 2
+      "target": 12
     },
     {
       "name": "Gold Star: Complete a Daily Challenge",
@@ -11,39 +11,45 @@
       "target": 6
     },
     {
-      "name": "Catch a Fish",
+      "name": "Collect a Board Game",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Cook Grilled Fish",
       "score_reward": 250,
       "target": 3,
       "tips": [
         {
           "title": "Fishing: Guide & Datamining of all fish and axolotl",
           "url": "https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html"
-        },
-        {
-          "title": "Catch Axolotl: All regions & map (incl Gold Axolotl)",
-          "url": "https://nukaknights.com/articles/catch-axolotl-all-regions-and-months-incl-map.html"
-        },
-        {
-          "title": "Seasonal Fish, new local Legend, new Recipes & Challenges (incl Winter)",
-          "url": "https://nukaknights.com/articles/seasonal-fish-new-local-legend-new-recipes-and-challenges.html"
         }
       ]
     },
     {
-      "name": "Collect a box of Fancy Lads Snack Cakes",
+      "name": "Kill a Festive Scorched",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Kill a Honey Beast",
       "score_reward": 250,
       "target": null,
       "tips": [
         {
-          "title": "Pre-war food: Map with all Locations",
-          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+          "title": "Insects: All 100% Chance Spawn Locations incl Map",
+          "url": "https://nukaknights.com/articles/insects-all-100-chance-spawn-locations-incl-map.html"
+        },
+        {
+          "title": "Honey beasts: Find them on these locations and events",
+          "url": "https://nukaknights.com/articles/honey-beasts-find-them-on-these-locations-and-events.html"
         }
       ]
     },
     {
-      "name": "Eat a Raw Fish",
+      "name": "Sell Grilled Fish to an NPC vendor",
       "score_reward": 250,
-      "target": 5,
+      "target": null,
       "tips": [
         {
           "title": "Fishing: Guide & Datamining of all fish and axolotl",
@@ -52,39 +58,17 @@
       ]
     },
     {
-      "name": "Eat a box of Fancy Lads Snack Cakes",
-      "score_reward": 250,
-      "target": null,
-      "tips": [
-        {
-          "title": "Pre-war food: Map with all Locations",
-          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
-        }
-      ]
-    },
-    {
-      "name": "Kill a Festive Scorched while on a Team",
+      "name": "Travel on foot with any Pet (KM)",
       "score_reward": 250,
       "target": 10
-    },
-    {
-      "name": "Kill an Enemy in the Forest Region",
-      "score_reward": 250,
-      "target": 5,
-      "tips": [
-        {
-          "title": "Burning Springs: Map with all locations, regions & no-camp zones",
-          "url": "https://nukaknights.com/articles/burning-springs-map-with-all-locations-regions-and-no-camp-zones.html"
-        }
-      ]
     }
   ],
-  "generated_at": "2026-12-24T22:01:05.551499716Z",
+  "generated_at": "2026-12-25T21:58:04.254180617Z",
   "locale": "en-US",
-  "period_start": "2026-12-24T17:00:00Z",
-  "period_start_local": "2026-12-24T12:00:00-05:00",
-  "reset_at": "2026-12-25T17:00:00Z",
-  "reset_at_local": "2026-12-25T12:00:00-05:00",
+  "period_start": "2026-12-25T17:00:00Z",
+  "period_start_local": "2026-12-25T12:00:00-05:00",
+  "reset_at": "2026-12-26T17:00:00Z",
+  "reset_at_local": "2026-12-26T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

@@ -1,0 +1,78 @@
+{
+  "challenges": [
+    {
+      "name": "Harvest Corn, Razorgrain, or a Tato Plant",
+      "score_reward": 250,
+      "target": 12
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Collect a Board Game",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Cook Grilled Fish",
+      "score_reward": 250,
+      "target": 3,
+      "tips": [
+        {
+          "title": "Fishing: Guide & Datamining of all fish and axolotl",
+          "url": "https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html"
+        }
+      ]
+    },
+    {
+      "name": "Kill a Festive Scorched",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Kill a Honey Beast",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Insects: All 100% Chance Spawn Locations incl Map",
+          "url": "https://nukaknights.com/articles/insects-all-100-chance-spawn-locations-incl-map.html"
+        },
+        {
+          "title": "Honey beasts: Find them on these locations and events",
+          "url": "https://nukaknights.com/articles/honey-beasts-find-them-on-these-locations-and-events.html"
+        }
+      ]
+    },
+    {
+      "name": "Sell Grilled Fish to an NPC vendor",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Fishing: Guide & Datamining of all fish and axolotl",
+          "url": "https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html"
+        }
+      ]
+    },
+    {
+      "name": "Travel on foot with any Pet (KM)",
+      "score_reward": 250,
+      "target": 10
+    }
+  ],
+  "generated_at": "2026-12-25T21:58:04.254180617Z",
+  "locale": "en-US",
+  "period_start": "2026-12-25T17:00:00Z",
+  "period_start_local": "2026-12-25T12:00:00-05:00",
+  "reset_at": "2026-12-26T17:00:00Z",
+  "reset_at_local": "2026-12-26T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Sammle eine Nuka-Cola Dark auf.",
+      "name": "Ernte Mais, Klingenkorn oder eine Tatopflanze.",
       "score_reward": 250,
-      "target": 2
+      "target": 12
     },
     {
       "name": "Goldstern: Schließe eine tägliche Challenge ab.",
@@ -11,39 +11,45 @@
       "target": 6
     },
     {
-      "name": "Fange einen Fisch.",
+      "name": "Sammle ein Brettspiel.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Gegrillten Fisch kochen",
       "score_reward": 250,
       "target": 3,
       "tips": [
         {
           "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
           "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
-        },
-        {
-          "title": "Axolotl fangen: Alle Regionen & Karte (inkl Gold Axolotl)",
-          "url": "https://nukaknights.com/blog/axolotl-fangen-alle-regionen-and-monate-inkl-karte.html"
-        },
-        {
-          "title": "Saisonaler Fisch, neue lokale Legende, neue Rezepte & Challenges (inkl Winter)",
-          "url": "https://nukaknights.com/blog/saisonaler-fisch-neue-lokale-legende-neue-rezepte-and-challenges.html"
         }
       ]
     },
     {
-      "name": "Sammle eine Packung Fancy-Lads-Kuchen auf.",
+      "name": "Töte einen festlichen Verbrannten.",
+      "score_reward": 250,
+      "target": 10
+    },
+    {
+      "name": "Töte eine Honigbestie.",
       "score_reward": 250,
       "target": null,
       "tips": [
         {
-          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
-          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+          "title": "Insekten: Alle 100% Chance Spawn Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/insekten-alle-100-chance-spawn-orte-inkl-karte.html"
+        },
+        {
+          "title": "Honigbestien: An diesen Orten und Events findet ihr sie",
+          "url": "https://nukaknights.com/blog/honigbestien-an-diesen-orten-und-events-findet-ihr-sie.html"
         }
       ]
     },
     {
-      "name": "Iss einen rohen Fisch.",
+      "name": "Verkaufe gegrillten Fisch an einen NPC-Händler.",
       "score_reward": 250,
-      "target": 5,
+      "target": null,
       "tips": [
         {
           "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
@@ -52,39 +58,17 @@
       ]
     },
     {
-      "name": "Iss eine Packung Fancy-Lads-Kuchen.",
-      "score_reward": 250,
-      "target": null,
-      "tips": [
-        {
-          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
-          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
-        }
-      ]
-    },
-    {
-      "name": "Töte einen festlichen Verbrannten, während du einem Team angehörst.",
+      "name": "Gehe mit einem Haustier zu Fuß (km).",
       "score_reward": 250,
       "target": 10
-    },
-    {
-      "name": "Töte einen Gegner in der Wald-Region.",
-      "score_reward": 250,
-      "target": 5,
-      "tips": [
-        {
-          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
-          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
-        }
-      ]
     }
   ],
-  "generated_at": "2026-12-24T22:01:05.551499716Z",
+  "generated_at": "2026-12-25T21:58:04.254180617Z",
   "locale": "de-DE",
-  "period_start": "2026-12-24T17:00:00Z",
-  "period_start_local": "2026-12-24T18:00:00+01:00",
-  "reset_at": "2026-12-25T17:00:00Z",
-  "reset_at_local": "2026-12-25T18:00:00+01:00",
+  "period_start": "2026-12-25T17:00:00Z",
+  "period_start_local": "2026-12-25T18:00:00+01:00",
+  "reset_at": "2026-12-26T17:00:00Z",
+  "reset_at_local": "2026-12-26T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
