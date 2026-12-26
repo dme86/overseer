@@ -1,0 +1,80 @@
+{
+  "challenges": [
+    {
+      "name": "Sammle Vorkriegsnahrung.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Sammle ballistische Munition.",
+      "score_reward": 250,
+      "target": 20
+    },
+    {
+      "name": "Sammle EP mit deinem Haustier.",
+      "score_reward": 250,
+      "target": 2500
+    },
+    {
+      "name": "Heile dein Haustier.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Töte einen festlichen Verbrannten, während du einem Team angehörst und ein Kostüm trägst.",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Kostüme: Was zählt alles? Eine vollständige Liste",
+          "url": "https://nukaknights.com/blog/kostueme-was-zaehlt-alles-eine-vollstaendige-liste.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte einen Gegner in der Moor-Region.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
+          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
+        }
+      ]
+    },
+    {
+      "name": "Verwerte Schrott, um Leder herzustellen.",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Tipp für alle Verwerte Schrott Challenges",
+          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-26T20:56:24.392831164Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-26T17:00:00Z",
+  "period_start_local": "2026-12-26T18:00:00+01:00",
+  "reset_at": "2026-12-27T17:00:00Z",
+  "reset_at_local": "2026-12-27T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

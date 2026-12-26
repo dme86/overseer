@@ -1,9 +1,15 @@
 {
   "challenges": [
     {
-      "name": "Ernte Mais, Klingenkorn oder eine Tatopflanze.",
+      "name": "Sammle Vorkriegsnahrung.",
       "score_reward": 250,
-      "target": 12
+      "target": 5,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
     },
     {
       "name": "Goldstern: Schließe eine tägliche Challenge ab.",
@@ -11,64 +17,60 @@
       "target": 6
     },
     {
-      "name": "Sammle ein Brettspiel.",
+      "name": "Sammle ballistische Munition.",
       "score_reward": 250,
-      "target": null
+      "target": 20
     },
     {
-      "name": "Gegrillten Fisch kochen",
+      "name": "Sammle EP mit deinem Haustier.",
       "score_reward": 250,
-      "target": 3,
+      "target": 2500
+    },
+    {
+      "name": "Heile dein Haustier.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Töte einen festlichen Verbrannten, während du einem Team angehörst und ein Kostüm trägst.",
+      "score_reward": 250,
+      "target": 10,
       "tips": [
         {
-          "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
-          "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
+          "title": "Kostüme: Was zählt alles? Eine vollständige Liste",
+          "url": "https://nukaknights.com/blog/kostueme-was-zaehlt-alles-eine-vollstaendige-liste.html"
         }
       ]
     },
     {
-      "name": "Töte einen festlichen Verbrannten.",
+      "name": "Töte einen Gegner in der Moor-Region.",
       "score_reward": 250,
-      "target": 10
-    },
-    {
-      "name": "Töte eine Honigbestie.",
-      "score_reward": 250,
-      "target": null,
+      "target": 5,
       "tips": [
         {
-          "title": "Insekten: Alle 100% Chance Spawn Orte inkl Karte",
-          "url": "https://nukaknights.com/blog/insekten-alle-100-chance-spawn-orte-inkl-karte.html"
-        },
-        {
-          "title": "Honigbestien: An diesen Orten und Events findet ihr sie",
-          "url": "https://nukaknights.com/blog/honigbestien-an-diesen-orten-und-events-findet-ihr-sie.html"
+          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
+          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
         }
       ]
     },
     {
-      "name": "Verkaufe gegrillten Fisch an einen NPC-Händler.",
+      "name": "Verwerte Schrott, um Leder herzustellen.",
       "score_reward": 250,
-      "target": null,
+      "target": 10,
       "tips": [
         {
-          "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
-          "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
+          "title": "Tipp für alle Verwerte Schrott Challenges",
+          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
         }
       ]
-    },
-    {
-      "name": "Gehe mit einem Haustier zu Fuß (km).",
-      "score_reward": 250,
-      "target": 10
     }
   ],
-  "generated_at": "2026-12-25T21:58:04.254180617Z",
+  "generated_at": "2026-12-26T20:56:24.392831164Z",
   "locale": "de-DE",
-  "period_start": "2026-12-25T17:00:00Z",
-  "period_start_local": "2026-12-25T18:00:00+01:00",
-  "reset_at": "2026-12-26T17:00:00Z",
-  "reset_at_local": "2026-12-26T18:00:00+01:00",
+  "period_start": "2026-12-26T17:00:00Z",
+  "period_start_local": "2026-12-26T18:00:00+01:00",
+  "reset_at": "2026-12-27T17:00:00Z",
+  "reset_at_local": "2026-12-27T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

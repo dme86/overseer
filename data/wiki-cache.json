@@ -406,7 +406,7 @@
       "page": null
     },
     "[\"de\",\"Verbrannte\"]": {
-      "checked_at": "2026-12-18T21:09:54.406Z",
+      "checked_at": "2026-12-26T20:56:32.530Z",
       "page": null
     },
     "[\"de\",\"Verglaste höhle\"]": {
@@ -424,6 +424,18 @@
     "[\"de\",\"Watoga Raider Arena\"]": {
       "checked_at": "2026-12-08T18:16:24.644Z",
       "page": null
+    },
+    "[\"de\",\"West tek\"]": {
+      "checked_at": "2026-12-26T20:56:32.530Z",
+      "page": null
+    },
+    "[\"de\",\"West Tek\"]": {
+      "checked_at": "2026-12-26T20:56:32.530Z",
+      "page": {
+        "title": "West Tek",
+        "url": "https://fallout.fandom.com/de/wiki/West_Tek",
+        "evidence": false
+      }
     },
     "[\"en\",\"8 ball backpack flair (Fallout 76)\"]": {
       "checked_at": "2026-12-25T22:50:18.415Z",
@@ -2090,7 +2102,7 @@
       "page": null
     },
     "[\"en\",\"Scorched (Fallout 76)\"]": {
-      "checked_at": "2026-12-18T21:09:54.406Z",
+      "checked_at": "2026-12-26T20:56:32.530Z",
       "page": null
     },
     "[\"en\",\"Scorched\"]": {
@@ -2492,6 +2504,26 @@
     "[\"en\",\"Watoga Raider Arena\"]": {
       "checked_at": "2026-12-08T18:16:24.644Z",
       "page": null
+    },
+    "[\"en\",\"West tek (Fallout 76)\"]": {
+      "checked_at": "2026-12-26T20:56:32.530Z",
+      "page": null
+    },
+    "[\"en\",\"West Tek (Fallout 76)\"]": {
+      "checked_at": "2026-12-26T20:56:32.530Z",
+      "page": null
+    },
+    "[\"en\",\"West tek\"]": {
+      "checked_at": "2026-12-26T20:56:32.530Z",
+      "page": null
+    },
+    "[\"en\",\"West Tek\"]": {
+      "checked_at": "2026-12-26T20:56:32.530Z",
+      "page": {
+        "title": "West Tek",
+        "url": "https://fallout.fandom.com/wiki/West_Tek",
+        "evidence": false
+      }
     },
     "[\"en\",\"Winter man fasnacht mask backpack flair (Fallout 76)\"]": {
       "checked_at": "2026-12-10T06:54:36.047Z",
