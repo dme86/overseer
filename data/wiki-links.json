@@ -6,11 +6,6 @@
       "title": "Plasma cutter",
       "checked_at": "2026-12-06T23:27:21.213Z"
     },
-    "[\"en-US\",\"enemy\",\"scorched\"]": {
-      "url": "https://fallout.fandom.com/wiki/Scorched",
-      "title": "Scorched",
-      "checked_at": "2026-12-11T08:33:10.726Z"
-    },
     "[\"en-US\",\"item\",\"plan: bos medallion\"]": {
       "url": "https://fallout.fandom.com/wiki/Plan:_BoS_medallion",
       "title": "Plan: BoS medallion",
@@ -55,6 +50,11 @@
       "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
       "title": "Plasma cutter",
       "checked_at": "2026-12-06T23:27:21.213Z"
+    },
+    "[\"en-US\",\"location\",\"community center\"]": {
+      "url": "https://fallout.fandom.com/wiki/Community_center",
+      "title": "Community center",
+      "checked_at": "2026-12-27T21:27:56.834Z"
     }
   }
 }

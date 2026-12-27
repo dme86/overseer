@@ -1,0 +1,78 @@
+{
+  "challenges": [
+    {
+      "name": "Füge Gegnern Feuerschaden zu.",
+      "score_reward": 250,
+      "target": 100
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Sammle Dosenkaffee auf.",
+      "score_reward": 250,
+      "target": 2,
+      "tips": [
+        {
+          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
+          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+        }
+      ]
+    },
+    {
+      "name": "Verkrüppele einen Blutadler-Arm.",
+      "score_reward": 250,
+      "target": 2,
+      "tips": [
+        {
+          "title": "Blutadler Spawns: Alle Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/blutadler-spawns-alle-orte-inkl-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Trinke Dosenkaffee.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Gib deinem Welt-Haustier einen Befehl.",
+      "score_reward": 250,
+      "target": 3
+    },
+    {
+      "name": "Töte einen Snallygaster.",
+      "score_reward": 250,
+      "target": 3,
+      "tips": [
+        {
+          "title": "Alle Kryptiden in Fallout 76",
+          "url": "https://nukaknights.com/blog/alle-kryptiden-in-fallout-76.html"
+        },
+        {
+          "title": "Snallygaster Spawn Orte mit Karte",
+          "url": "https://nukaknights.com/blog/snallygaster-spawn-orte-mit-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Schließe eine Tagesquest ab.",
+      "score_reward": 250,
+      "target": null
+    }
+  ],
+  "generated_at": "2026-12-27T21:27:52.239132934Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-27T17:00:00Z",
+  "period_start_local": "2026-12-27T18:00:00+01:00",
+  "reset_at": "2026-12-28T17:00:00Z",
+  "reset_at_local": "2026-12-28T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

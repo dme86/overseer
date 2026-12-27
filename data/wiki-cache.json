@@ -325,6 +325,10 @@
       "checked_at": "2026-12-24T22:01:10.144Z",
       "page": null
     },
+    "[\"de\",\"Bürgerhaus\"]": {
+      "checked_at": "2026-12-27T21:27:56.834Z",
+      "page": null
+    },
     "[\"de\",\"Charleston capitol building\"]": {
       "checked_at": "2026-12-20T17:17:55.893Z",
       "page": null
@@ -723,6 +727,26 @@
     },
     "[\"en\",\"Christmas Raider Cages\"]": {
       "checked_at": "2026-12-13T13:22:55.094Z",
+      "page": null
+    },
+    "[\"en\",\"Community center (Fallout 76)\"]": {
+      "checked_at": "2026-12-27T21:27:56.834Z",
+      "page": null
+    },
+    "[\"en\",\"Community Center (Fallout 76)\"]": {
+      "checked_at": "2026-12-27T21:27:56.834Z",
+      "page": null
+    },
+    "[\"en\",\"Community center\"]": {
+      "checked_at": "2026-12-27T21:27:56.834Z",
+      "page": {
+        "title": "Community center",
+        "url": "https://fallout.fandom.com/wiki/Community_center",
+        "evidence": true
+      }
+    },
+    "[\"en\",\"Community Center\"]": {
+      "checked_at": "2026-12-27T21:27:56.834Z",
       "page": null
     },
     "[\"en\",\"Contemporary C.A.M.P. bundle (Fallout 76)\"]": {
@@ -2234,11 +2258,11 @@
       "page": null
     },
     "[\"en\",\"Super mutants (Fallout 76)\"]": {
-      "checked_at": "2026-12-23T21:57:30.873Z",
+      "checked_at": "2026-12-27T21:27:56.834Z",
       "page": null
     },
     "[\"en\",\"Super Mutants (Fallout 76)\"]": {
-      "checked_at": "2026-12-23T21:57:30.873Z",
+      "checked_at": "2026-12-27T21:27:56.834Z",
       "page": null
     },
     "[\"en\",\"Super mutants\"]": {

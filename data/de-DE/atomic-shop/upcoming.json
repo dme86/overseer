@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-26T20:56:24.392831164Z",
+  "generated_at": "2026-12-27T21:27:52.239132934Z",
   "locale": "de-DE",
   "offers": [
-    {
-      "active": false,
-      "discount_percent": 50,
-      "ends_at": "2026-12-28T17:00:00Z",
-      "ends_at_local": "2026-12-28T18:00:00+01:00",
-      "item": "Mass Marketing Bundle",
-      "offer_type": "daily",
-      "price_atoms": 500,
-      "price_text": "500 (50% off!)",
-      "section": "",
-      "starts_at": "2026-12-27T17:00:00Z",
-      "starts_at_local": "2026-12-27T18:00:00+01:00",
-      "subsection": "Week of December 22"
-    },
     {
       "active": false,
       "discount_percent": 50,

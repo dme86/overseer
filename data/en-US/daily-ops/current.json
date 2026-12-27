@@ -1,17 +1,17 @@
 {
-  "enemies": "Scorched",
-  "generated_at": "2026-12-26T20:56:24.392831164Z",
+  "enemies": "Super Mutants",
+  "generated_at": "2026-12-27T21:27:52.239132934Z",
   "locale": "en-US",
-  "location": "West Tek",
-  "mode": "Decryption",
+  "location": "Community Center",
+  "mode": "Uplink",
   "mutations": [
-    "Savage Strike",
-    "Resilient"
+    "Piercing Gaze",
+    "Freezing Touch"
   ],
-  "period_start": "2026-12-26T17:00:00Z",
-  "period_start_local": "2026-12-26T12:00:00-05:00",
-  "reset_at": "2026-12-27T17:00:00Z",
-  "reset_at_local": "2026-12-27T12:00:00-05:00",
+  "period_start": "2026-12-27T17:00:00Z",
+  "period_start_local": "2026-12-27T12:00:00-05:00",
+  "reset_at": "2026-12-28T17:00:00Z",
+  "reset_at_local": "2026-12-28T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

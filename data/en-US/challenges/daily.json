@@ -1,9 +1,19 @@
 {
   "challenges": [
     {
-      "name": "Collect Pre-war Food",
+      "name": "Deal Fire Damage to Enemies",
       "score_reward": 250,
-      "target": 5,
+      "target": 100
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Collect Canned Coffee",
+      "score_reward": 250,
+      "target": 2,
       "tips": [
         {
           "title": "Pre-war food: Map with all Locations",
@@ -12,65 +22,53 @@
       ]
     },
     {
-      "name": "Gold Star: Complete a Daily Challenge",
-      "score_reward": 1000,
-      "target": 6
-    },
-    {
-      "name": "Collect Ballistic Ammo",
+      "name": "Cripple a Blood Eagle's Arm",
       "score_reward": 250,
-      "target": 20
+      "target": 2,
+      "tips": [
+        {
+          "title": "Blood Eagle Spawns: All Locations incl Map",
+          "url": "https://nukaknights.com/articles/blood-eagle-spawns-all-locations-incl-map.html"
+        }
+      ]
     },
     {
-      "name": "Gain XP with your Pet",
-      "score_reward": 250,
-      "target": 2500
-    },
-    {
-      "name": "Heal your Pet",
+      "name": "Drink Canned Coffee",
       "score_reward": 250,
       "target": 2
     },
     {
-      "name": "Kill a Festive Scorched while on a Team and Wearing a Costume",
+      "name": "Give a Command to your World Pet",
       "score_reward": 250,
-      "target": 10,
+      "target": 3
+    },
+    {
+      "name": "Kill a Snallygaster",
+      "score_reward": 250,
+      "target": 3,
       "tips": [
         {
-          "title": "Costume: What counts as costume? Here is a complete list",
-          "url": "https://nukaknights.com/articles/costume-what-counts-as-costume-check-out-this-complete-list.html"
+          "title": "All Cryptids in Fallout 76",
+          "url": "https://nukaknights.com/articles/all-cryptids-in-fallout-76.html"
+        },
+        {
+          "title": "Snallygaster Spawn Locations with Map",
+          "url": "https://nukaknights.com/articles/snallygaster-spawn-locations-with-map.html"
         }
       ]
     },
     {
-      "name": "Kill an Enemy in the Mire Region",
+      "name": "Complete a Daily Quest",
       "score_reward": 250,
-      "target": 5,
-      "tips": [
-        {
-          "title": "Burning Springs: Map with all locations, regions & no-camp zones",
-          "url": "https://nukaknights.com/articles/burning-springs-map-with-all-locations-regions-and-no-camp-zones.html"
-        }
-      ]
-    },
-    {
-      "name": "Scrap junk to produce Leather",
-      "score_reward": 250,
-      "target": 10,
-      "tips": [
-        {
-          "title": "Tip for all Scrap Junk Challenges",
-          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
-        }
-      ]
+      "target": null
     }
   ],
-  "generated_at": "2026-12-26T20:56:24.392831164Z",
+  "generated_at": "2026-12-27T21:27:52.239132934Z",
   "locale": "en-US",
-  "period_start": "2026-12-26T17:00:00Z",
-  "period_start_local": "2026-12-26T12:00:00-05:00",
-  "reset_at": "2026-12-27T17:00:00Z",
-  "reset_at_local": "2026-12-27T12:00:00-05:00",
+  "period_start": "2026-12-27T17:00:00Z",
+  "period_start_local": "2026-12-27T12:00:00-05:00",
+  "reset_at": "2026-12-28T17:00:00Z",
+  "reset_at_local": "2026-12-28T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

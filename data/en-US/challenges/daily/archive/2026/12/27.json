@@ -1,0 +1,78 @@
+{
+  "challenges": [
+    {
+      "name": "Deal Fire Damage to Enemies",
+      "score_reward": 250,
+      "target": 100
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Collect Canned Coffee",
+      "score_reward": 250,
+      "target": 2,
+      "tips": [
+        {
+          "title": "Pre-war food: Map with all Locations",
+          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+        }
+      ]
+    },
+    {
+      "name": "Cripple a Blood Eagle's Arm",
+      "score_reward": 250,
+      "target": 2,
+      "tips": [
+        {
+          "title": "Blood Eagle Spawns: All Locations incl Map",
+          "url": "https://nukaknights.com/articles/blood-eagle-spawns-all-locations-incl-map.html"
+        }
+      ]
+    },
+    {
+      "name": "Drink Canned Coffee",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Give a Command to your World Pet",
+      "score_reward": 250,
+      "target": 3
+    },
+    {
+      "name": "Kill a Snallygaster",
+      "score_reward": 250,
+      "target": 3,
+      "tips": [
+        {
+          "title": "All Cryptids in Fallout 76",
+          "url": "https://nukaknights.com/articles/all-cryptids-in-fallout-76.html"
+        },
+        {
+          "title": "Snallygaster Spawn Locations with Map",
+          "url": "https://nukaknights.com/articles/snallygaster-spawn-locations-with-map.html"
+        }
+      ]
+    },
+    {
+      "name": "Complete a Daily Quest",
+      "score_reward": 250,
+      "target": null
+    }
+  ],
+  "generated_at": "2026-12-27T21:27:52.239132934Z",
+  "locale": "en-US",
+  "period_start": "2026-12-27T17:00:00Z",
+  "period_start_local": "2026-12-27T12:00:00-05:00",
+  "reset_at": "2026-12-28T17:00:00Z",
+  "reset_at_local": "2026-12-28T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}
