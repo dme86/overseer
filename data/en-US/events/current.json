@@ -15,28 +15,6 @@
     },
     {
       "active": true,
-      "ends_at": "2026-12-28T17:00:00Z",
-      "ends_at_local": "2026-12-28T12:00:00-05:00",
-      "starts_at": "2026-12-24T17:00:00Z",
-      "starts_at_local": "2026-12-24T12:00:00-05:00",
-      "tags": [
-        "double_xp"
-      ],
-      "title": "Double XP Weekend",
-      "url": "https://nukaknights.com/events/6260987344018994/double-xp-weekend/"
-    }
-  ],
-  "generated_at": "2026-12-24T22:01:05.551499716Z",
-  "locale": "en-US",
-  "schema_version": 1,
-  "source": {
-    "provider": "Nuka Knights",
-    "url": "https://nukaknights.com/events-calendar.html"
-  },
-  "timezone": "America/New_York",
-  "upcoming": [
-    {
-      "active": false,
       "ends_at": "2026-12-30T17:00:00Z",
       "ends_at_local": "2026-12-30T12:00:00-05:00",
       "starts_at": "2026-12-28T17:00:00Z",
@@ -46,7 +24,17 @@
       ],
       "title": "Minerva (List 13)",
       "url": "https://nukaknights.com/events/6260987344018975/minerva-list-13/"
-    },
+    }
+  ],
+  "generated_at": "2026-12-28T22:23:37.677819611Z",
+  "locale": "en-US",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/events-calendar.html"
+  },
+  "timezone": "America/New_York",
+  "upcoming": [
     {
       "active": false,
       "ends_at": "2027-01-04T17:00:00Z",

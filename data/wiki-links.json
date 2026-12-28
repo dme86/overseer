@@ -6,6 +6,11 @@
       "title": "Plasma cutter",
       "checked_at": "2026-12-06T23:27:21.213Z"
     },
+    "[\"de-DE\",\"location\",\"das brennende bergwerk\"]": {
+      "url": "https://fallout.fandom.com/wiki/The_Burning_Mine",
+      "title": "The Burning Mine",
+      "checked_at": "2026-12-06T23:27:21.213Z"
+    },
     "[\"en-US\",\"item\",\"plan: bos medallion\"]": {
       "url": "https://fallout.fandom.com/wiki/Plan:_BoS_medallion",
       "title": "Plan: BoS medallion",
@@ -51,10 +56,10 @@
       "title": "Plasma cutter",
       "checked_at": "2026-12-06T23:27:21.213Z"
     },
-    "[\"en-US\",\"location\",\"community center\"]": {
-      "url": "https://fallout.fandom.com/wiki/Community_center",
-      "title": "Community center",
-      "checked_at": "2026-12-27T21:27:56.834Z"
+    "[\"en-US\",\"location\",\"the burning mine\"]": {
+      "url": "https://fallout.fandom.com/wiki/The_Burning_Mine",
+      "title": "The Burning Mine",
+      "checked_at": "2026-12-06T23:27:21.213Z"
     }
   }
 }

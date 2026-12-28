@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Füge Gegnern Feuerschaden zu.",
+      "name": "Modifiziere eine Waffe.",
       "score_reward": 250,
-      "target": 100
+      "target": 3
     },
     {
       "name": "Goldstern: Schließe eine tägliche Challenge ab.",
@@ -11,64 +11,66 @@
       "target": 6
     },
     {
-      "name": "Sammle Dosenkaffee auf.",
+      "name": "Schließe eine tägliche Operation in einem öffentlichen Team ab!",
       "score_reward": 250,
-      "target": 2,
+      "target": null,
       "tips": [
         {
-          "title": "Vorkriegsnahrung finden: Karte mit allen Orten",
-          "url": "https://nukaknights.com/blog/vorkriegsnahrung-finden-karte-mit-allen-orten.html"
+          "title": "Tägliche Operationen / Daily Ops: Neue & saisonale Belohnungen 2026",
+          "url": "https://nukaknights.com/blog/alles-ueber-die-taeglichen-operationen.html"
         }
       ]
     },
     {
-      "name": "Verkrüppele einen Blutadler-Arm.",
+      "name": "Koche ein Gericht aus Pflanzen oder Pilzen.",
       "score_reward": 250,
-      "target": 2,
+      "target": 5,
       "tips": [
         {
-          "title": "Blutadler Spawns: Alle Orte inkl Karte",
-          "url": "https://nukaknights.com/blog/blutadler-spawns-alle-orte-inkl-karte.html"
+          "title": "Cranberries, Hirnpilz & Flaschenkürbis Orte für Cranberry-Soße und Hirnbomben",
+          "url": "https://nukaknights.com/blog/cranberries-hirnpilz-and-flaschenkuerbis-orte-fuer-cranberry-sosse-und-hirnbomben.html"
         }
       ]
     },
     {
-      "name": "Trinke Dosenkaffee.",
+      "name": "Ernte eine Wildpflanze oder einen Pilz.",
       "score_reward": 250,
-      "target": 2
+      "target": 12
     },
     {
-      "name": "Gib deinem Welt-Haustier einen Befehl.",
+      "name": "Töte einen festlichen Verbrannten mit einem beliebigen Haustier.",
       "score_reward": 250,
-      "target": 3
+      "target": 6
     },
     {
-      "name": "Töte einen Snallygaster.",
+      "name": "Töte einen Gegner in der Savage-Divide-Region.",
       "score_reward": 250,
-      "target": 3,
+      "target": 5,
       "tips": [
         {
-          "title": "Alle Kryptiden in Fallout 76",
-          "url": "https://nukaknights.com/blog/alle-kryptiden-in-fallout-76.html"
-        },
-        {
-          "title": "Snallygaster Spawn Orte mit Karte",
-          "url": "https://nukaknights.com/blog/snallygaster-spawn-orte-mit-karte.html"
+          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
+          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
         }
       ]
     },
     {
-      "name": "Schließe eine Tagesquest ab.",
+      "name": "Verwerte Schrott, um Stahl herzustellen.",
       "score_reward": 250,
-      "target": null
+      "target": 10,
+      "tips": [
+        {
+          "title": "Tipp für alle Verwerte Schrott Challenges",
+          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-27T21:27:52.239132934Z",
+  "generated_at": "2026-12-28T22:23:37.677819611Z",
   "locale": "de-DE",
-  "period_start": "2026-12-27T17:00:00Z",
-  "period_start_local": "2026-12-27T18:00:00+01:00",
-  "reset_at": "2026-12-28T17:00:00Z",
-  "reset_at_local": "2026-12-28T18:00:00+01:00",
+  "period_start": "2026-12-28T17:00:00Z",
+  "period_start_local": "2026-12-28T18:00:00+01:00",
+  "reset_at": "2026-12-29T17:00:00Z",
+  "reset_at_local": "2026-12-29T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

@@ -1,0 +1,80 @@
+{
+  "challenges": [
+    {
+      "name": "Modifiziere eine Waffe.",
+      "score_reward": 250,
+      "target": 3
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Schließe eine tägliche Operation in einem öffentlichen Team ab!",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Tägliche Operationen / Daily Ops: Neue & saisonale Belohnungen 2026",
+          "url": "https://nukaknights.com/blog/alles-ueber-die-taeglichen-operationen.html"
+        }
+      ]
+    },
+    {
+      "name": "Koche ein Gericht aus Pflanzen oder Pilzen.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Cranberries, Hirnpilz & Flaschenkürbis Orte für Cranberry-Soße und Hirnbomben",
+          "url": "https://nukaknights.com/blog/cranberries-hirnpilz-and-flaschenkuerbis-orte-fuer-cranberry-sosse-und-hirnbomben.html"
+        }
+      ]
+    },
+    {
+      "name": "Ernte eine Wildpflanze oder einen Pilz.",
+      "score_reward": 250,
+      "target": 12
+    },
+    {
+      "name": "Töte einen festlichen Verbrannten mit einem beliebigen Haustier.",
+      "score_reward": 250,
+      "target": 6
+    },
+    {
+      "name": "Töte einen Gegner in der Savage-Divide-Region.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
+          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
+        }
+      ]
+    },
+    {
+      "name": "Verwerte Schrott, um Stahl herzustellen.",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Tipp für alle Verwerte Schrott Challenges",
+          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-28T22:23:37.677819611Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-28T17:00:00Z",
+  "period_start_local": "2026-12-28T18:00:00+01:00",
+  "reset_at": "2026-12-29T17:00:00Z",
+  "reset_at_local": "2026-12-29T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

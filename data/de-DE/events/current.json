@@ -15,28 +15,6 @@
     },
     {
       "active": true,
-      "ends_at": "2026-12-28T17:00:00Z",
-      "ends_at_local": "2026-12-28T18:00:00+01:00",
-      "starts_at": "2026-12-24T17:00:00Z",
-      "starts_at_local": "2026-12-24T18:00:00+01:00",
-      "tags": [
-        "double_xp"
-      ],
-      "title": "Doppel EP Wochenende",
-      "url": "https://nukaknights.com/event/6260987344018994/doppel-ep-wochenende/"
-    }
-  ],
-  "generated_at": "2026-12-24T22:01:05.551499716Z",
-  "locale": "de-DE",
-  "schema_version": 1,
-  "source": {
-    "provider": "Nuka Knights",
-    "url": "https://nukaknights.com/events-kalender.html"
-  },
-  "timezone": "Europe/Berlin",
-  "upcoming": [
-    {
-      "active": false,
       "ends_at": "2026-12-30T17:00:00Z",
       "ends_at_local": "2026-12-30T18:00:00+01:00",
       "starts_at": "2026-12-28T17:00:00Z",
@@ -46,7 +24,17 @@
       ],
       "title": "Minerva (Liste 13)",
       "url": "https://nukaknights.com/event/6260987344018975/minerva-liste-13/"
-    },
+    }
+  ],
+  "generated_at": "2026-12-28T22:23:37.677819611Z",
+  "locale": "de-DE",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/events-kalender.html"
+  },
+  "timezone": "Europe/Berlin",
+  "upcoming": [
     {
       "active": false,
       "ends_at": "2027-01-04T17:00:00Z",

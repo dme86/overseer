@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Deal Fire Damage to Enemies",
+      "name": "Mod a Weapon",
       "score_reward": 250,
-      "target": 100
+      "target": 3
     },
     {
       "name": "Gold Star: Complete a Daily Challenge",
@@ -11,64 +11,66 @@
       "target": 6
     },
     {
-      "name": "Collect Canned Coffee",
+      "name": "Complete a Daily Operation on a Public Team!",
       "score_reward": 250,
-      "target": 2,
+      "target": null,
       "tips": [
         {
-          "title": "Pre-war food: Map with all Locations",
-          "url": "https://nukaknights.com/articles/pre-war-food-map-with-all-locations.html"
+          "title": "Daily Ops: New & seasonal Rewards 2026",
+          "url": "https://nukaknights.com/articles/all-about-the-daily-ops.html"
         }
       ]
     },
     {
-      "name": "Cripple a Blood Eagle's Arm",
+      "name": "Cook a Meal with Plants or Fungi",
       "score_reward": 250,
-      "target": 2,
+      "target": 5,
       "tips": [
         {
-          "title": "Blood Eagle Spawns: All Locations incl Map",
-          "url": "https://nukaknights.com/articles/blood-eagle-spawns-all-locations-incl-map.html"
+          "title": "Cranberries, Brain Fungus & Gourd Locations for Cranberry Relish & Brain Bombs",
+          "url": "https://nukaknights.com/articles/cranberries-brain-fungus-and-gourd-locations-for-cranberry-relish-and-brain-bombs.html"
         }
       ]
     },
     {
-      "name": "Drink Canned Coffee",
+      "name": "Harvest a Wild Plant or Fungi",
       "score_reward": 250,
-      "target": 2
+      "target": 12
     },
     {
-      "name": "Give a Command to your World Pet",
+      "name": "Kill a Festive Scorched with any Pet",
       "score_reward": 250,
-      "target": 3
+      "target": 6
     },
     {
-      "name": "Kill a Snallygaster",
+      "name": "Kill an Enemy in the Savage Divide Region",
       "score_reward": 250,
-      "target": 3,
+      "target": 5,
       "tips": [
         {
-          "title": "All Cryptids in Fallout 76",
-          "url": "https://nukaknights.com/articles/all-cryptids-in-fallout-76.html"
-        },
-        {
-          "title": "Snallygaster Spawn Locations with Map",
-          "url": "https://nukaknights.com/articles/snallygaster-spawn-locations-with-map.html"
+          "title": "Burning Springs: Map with all locations, regions & no-camp zones",
+          "url": "https://nukaknights.com/articles/burning-springs-map-with-all-locations-regions-and-no-camp-zones.html"
         }
       ]
     },
     {
-      "name": "Complete a Daily Quest",
+      "name": "Scrap junk to produce Steel",
       "score_reward": 250,
-      "target": null
+      "target": 10,
+      "tips": [
+        {
+          "title": "Tip for all Scrap Junk Challenges",
+          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-27T21:27:52.239132934Z",
+  "generated_at": "2026-12-28T22:23:37.677819611Z",
   "locale": "en-US",
-  "period_start": "2026-12-27T17:00:00Z",
-  "period_start_local": "2026-12-27T12:00:00-05:00",
-  "reset_at": "2026-12-28T17:00:00Z",
-  "reset_at_local": "2026-12-28T12:00:00-05:00",
+  "period_start": "2026-12-28T17:00:00Z",
+  "period_start_local": "2026-12-28T12:00:00-05:00",
+  "reset_at": "2026-12-29T17:00:00Z",
+  "reset_at_local": "2026-12-29T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

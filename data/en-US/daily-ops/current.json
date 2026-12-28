@@ -1,17 +1,17 @@
 {
-  "enemies": "Super Mutants",
-  "generated_at": "2026-12-27T21:27:52.239132934Z",
+  "enemies": "Robots",
+  "generated_at": "2026-12-28T22:23:37.677819611Z",
   "locale": "en-US",
-  "location": "Community Center",
-  "mode": "Uplink",
+  "location": "The Burning Mine",
+  "mode": "Decryption",
   "mutations": [
-    "Piercing Gaze",
-    "Freezing Touch"
+    "Savage Strike",
+    "Reflective Skin"
   ],
-  "period_start": "2026-12-27T17:00:00Z",
-  "period_start_local": "2026-12-27T12:00:00-05:00",
-  "reset_at": "2026-12-28T17:00:00Z",
-  "reset_at_local": "2026-12-28T12:00:00-05:00",
+  "period_start": "2026-12-28T17:00:00Z",
+  "period_start_local": "2026-12-28T12:00:00-05:00",
+  "reset_at": "2026-12-29T17:00:00Z",
+  "reset_at_local": "2026-12-29T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
