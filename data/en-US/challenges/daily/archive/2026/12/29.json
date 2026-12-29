@@ -1,0 +1,86 @@
+{
+  "challenges": [
+    {
+      "name": "Drink Nuka-Orange",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Gold Star: Complete a Daily Challenge",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Collect Deathclaw eggs",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Complete a Daily Quest",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Kill Insects",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Stingwing Locations incl Map in Burning Springs & Appalachia",
+          "url": "https://nukaknights.com/articles/stingwing-locations-incl-map-in-burning-springs-and-appalachia.html"
+        },
+        {
+          "title": "Insects: All 100% Chance Spawn Locations incl Map",
+          "url": "https://nukaknights.com/articles/insects-all-100-chance-spawn-locations-incl-map.html"
+        },
+        {
+          "title": "Honey beasts: Find them on these locations and events",
+          "url": "https://nukaknights.com/articles/honey-beasts-find-them-on-these-locations-and-events.html"
+        }
+      ]
+    },
+    {
+      "name": "Kill a Deathclaw",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Burning Springs Spawn Map Radhogs / RAD Scorpions / Deathclaws / Ogua & Rust Raiders",
+          "url": "https://nukaknights.com/articles/burning-springs-spawn-map-radhogs-rad-scorpions-deathclaws-ogua-and-rust-raiders.html"
+        }
+      ]
+    },
+    {
+      "name": "Mod a piece of Armor",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Scrap junk to produce Antiseptic",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Antiseptics: Junk & Tics Locations with Map",
+          "url": "https://nukaknights.com/articles/antiseptics-junk-and-tics-locations-with-map.html"
+        },
+        {
+          "title": "Tip for all Scrap Junk Challenges",
+          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-29T19:54:58.718433337Z",
+  "locale": "en-US",
+  "period_start": "2026-12-29T17:00:00Z",
+  "period_start_local": "2026-12-29T12:00:00-05:00",
+  "reset_at": "2026-12-30T17:00:00Z",
+  "reset_at_local": "2026-12-30T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

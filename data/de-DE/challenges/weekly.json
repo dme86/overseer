@@ -16,55 +16,54 @@
       "target": 3
     },
     {
-      "name": "Fange einen Fisch.",
-      "score_reward": 1000,
-      "target": 21,
-      "tips": [
-        {
-          "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
-          "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
-        },
-        {
-          "title": "Axolotl fangen: Alle Regionen & Karte (inkl Gold Axolotl)",
-          "url": "https://nukaknights.com/blog/axolotl-fangen-alle-regionen-and-monate-inkl-karte.html"
-        },
-        {
-          "title": "Saisonaler Fisch, neue lokale Legende, neue Rezepte & Challenges (inkl Winter)",
-          "url": "https://nukaknights.com/blog/saisonaler-fisch-neue-lokale-legende-neue-rezepte-and-challenges.html"
-        }
-      ]
-    },
-    {
-      "name": "Sammle aufbereitetes Wasser.",
+      "name": "Sammle Hirnpilz.",
       "score_reward": 1000,
       "target": 25
     },
     {
-      "name": "Sammle eine Teekanne.",
+      "name": "Stelle ballistische Munition her.",
       "score_reward": 1000,
-      "target": 5,
+      "target": 65
+    },
+    {
+      "name": "Stelle eine Wurfwaffe her.",
+      "score_reward": 1000,
+      "target": 20
+    },
+    {
+      "name": "Lass dein Haustier einem Gegner Schaden zufügen.",
+      "score_reward": 1000,
+      "target": 600
+    },
+    {
+      "name": "Töte ein Huhn oder einen Drescher.",
+      "score_reward": 1000,
+      "target": 25
+    },
+    {
+      "name": "Pflanze etwas in einer Werkstatt oder einem C.A.M.P. an.",
+      "score_reward": 1000,
+      "target": 25
+    },
+    {
+      "name": "Verwerte Schrott, um Antiseptikum herzustellen.",
+      "score_reward": 1000,
+      "target": 15,
       "tips": [
         {
-          "title": "Teekanne: Teekannen Orte für die Challenges",
-          "url": "https://nukaknights.com/blog/teekanne-so-findet-teekannen-fuer-die-challenges.html"
+          "title": "Antiseptikum: Schrott & Zecken Orte mit Karte",
+          "url": "https://nukaknights.com/blog/antiseptikum-schrott-and-zecken-orte-mit-karte.html"
+        },
+        {
+          "title": "Tipp für alle Verwerte Schrott Challenges",
+          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
         }
       ]
     },
     {
-      "name": "Sammle eine Teddybären.",
+      "name": "Verwerte Schrott, um Zahnräder herzustellen.",
       "score_reward": 1000,
-      "target": 9,
-      "tips": [
-        {
-          "title": "Teddys: An diesen Orten findet ihr Teddybären (inkl. Karte mit Instanzen)",
-          "url": "https://nukaknights.com/blog/teddys-an-diesen-orten-findet-ihr-teddybaeren.html"
-        }
-      ]
-    },
-    {
-      "name": "Stelle eine große Menge Aluminium her.",
-      "score_reward": 1000,
-      "target": 3,
+      "target": 15,
       "tips": [
         {
           "title": "Tipp für alle Verwerte Schrott Challenges",
@@ -73,33 +72,17 @@
       ]
     },
     {
-      "name": "Stelle Fischhappen her.",
+      "name": "Schieße ein Foto eines Monsters von Grafton.",
       "score_reward": 1000,
-      "target": 35,
-      "tips": [
-        {
-          "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
-          "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
-        }
-      ]
-    },
-    {
-      "name": "Verkrüppele ein Ghul-Bein.",
-      "score_reward": 1000,
-      "target": 15
-    },
-    {
-      "name": "Gehe zu Fuß (km).",
-      "score_reward": 1000,
-      "target": 50
+      "target": null
     }
   ],
-  "generated_at": "2026-12-22T22:01:29.095519348Z",
+  "generated_at": "2026-12-29T19:54:58.718433337Z",
   "locale": "de-DE",
-  "period_start": "2026-12-22T17:00:00Z",
-  "period_start_local": "2026-12-22T18:00:00+01:00",
-  "reset_at": "2026-12-29T17:00:00Z",
-  "reset_at_local": "2026-12-29T18:00:00+01:00",
+  "period_start": "2026-12-29T17:00:00Z",
+  "period_start_local": "2026-12-29T18:00:00+01:00",
+  "reset_at": "2027-01-05T17:00:00Z",
+  "reset_at_local": "2027-01-05T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

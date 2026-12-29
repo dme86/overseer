@@ -6,10 +6,10 @@
       "title": "Plasma cutter",
       "checked_at": "2026-12-06T23:27:21.213Z"
     },
-    "[\"de-DE\",\"location\",\"das brennende bergwerk\"]": {
-      "url": "https://fallout.fandom.com/wiki/The_Burning_Mine",
-      "title": "The Burning Mine",
-      "checked_at": "2026-12-06T23:27:21.213Z"
+    "[\"en-US\",\"enemy\",\"blood eagles\"]": {
+      "url": "https://fallout.fandom.com/wiki/Blood_Eagles",
+      "title": "Blood Eagles",
+      "checked_at": "2026-12-12T22:04:20.173Z"
     },
     "[\"en-US\",\"item\",\"plan: bos medallion\"]": {
       "url": "https://fallout.fandom.com/wiki/Plan:_BoS_medallion",
@@ -25,6 +25,16 @@
       "url": "https://fallout.fandom.com/wiki/Plan:_Emmett_Mountain_Disposal_signs",
       "title": "Plan: Emmett Mountain Disposal signs",
       "checked_at": "2026-12-22T22:01:33.500Z"
+    },
+    "[\"en-US\",\"item\",\"plan: enclave medallion\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Enclave_medallion",
+      "title": "Plan: Enclave medallion",
+      "checked_at": "2026-12-29T19:55:03.340Z"
+    },
+    "[\"en-US\",\"item\",\"plan: floater flamer grenade\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Floater_flamer_grenade",
+      "title": "Plan: Floater flamer grenade",
+      "checked_at": "2026-12-29T19:55:03.340Z"
     },
     "[\"en-US\",\"item\",\"plan: gauss minigun\"]": {
       "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_minigun",
@@ -51,15 +61,50 @@
       "title": "Plan: Hello neon sign",
       "checked_at": "2026-12-22T22:01:33.500Z"
     },
+    "[\"en-US\",\"item\",\"plan: hellstorm missile launcher cryo payload\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Hellstorm_missile_launcher_cryo_payload",
+      "title": "Plan: Hellstorm missile launcher cryo payload",
+      "checked_at": "2026-12-29T19:55:03.340Z"
+    },
+    "[\"en-US\",\"item\",\"plan: hellstorm missile launcher napalm payload\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Hellstorm_missile_launcher_napalm_payload",
+      "title": "Plan: Hellstorm missile launcher napalm payload",
+      "checked_at": "2026-12-29T19:55:03.340Z"
+    },
+    "[\"en-US\",\"item\",\"plan: hellstorm missile launcher plasma payload\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Hellstorm_missile_launcher_plasma_payload",
+      "title": "Plan: Hellstorm missile launcher plasma payload",
+      "checked_at": "2026-12-29T19:55:03.340Z"
+    },
+    "[\"en-US\",\"item\",\"plan: medical malpractice\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Medical_Malpractice",
+      "title": "Plan: Medical Malpractice",
+      "checked_at": "2026-12-29T19:55:03.340Z"
+    },
     "[\"en-US\",\"item\",\"plan: plasma cutter\"]": {
       "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
       "title": "Plasma cutter",
       "checked_at": "2026-12-06T23:27:21.213Z"
     },
-    "[\"en-US\",\"location\",\"the burning mine\"]": {
-      "url": "https://fallout.fandom.com/wiki/The_Burning_Mine",
-      "title": "The Burning Mine",
-      "checked_at": "2026-12-06T23:27:21.213Z"
+    "[\"en-US\",\"item\",\"plan: war glaive\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_War_glaive",
+      "title": "Plan: War glaive",
+      "checked_at": "2026-12-29T19:55:03.340Z"
+    },
+    "[\"en-US\",\"item\",\"plan: water well\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Water_well",
+      "title": "Plan: Water well",
+      "checked_at": "2026-12-29T19:55:03.340Z"
+    },
+    "[\"en-US\",\"item\",\"plan: wendigo tube\"]": {
+      "url": "https://fallout.fandom.com/wiki/Plan:_Wendigo_tube",
+      "title": "Plan: Wendigo tube",
+      "checked_at": "2026-12-29T19:55:03.340Z"
+    },
+    "[\"en-US\",\"location\",\"vault 94\"]": {
+      "url": "https://fallout.fandom.com/wiki/Vault_94",
+      "title": "Vault 94",
+      "checked_at": "2026-12-08T01:56:49.885Z"
     }
   }
 }

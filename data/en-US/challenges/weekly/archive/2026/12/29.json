@@ -1,0 +1,92 @@
+{
+  "challenges": [
+    {
+      "name": "Complete a Gold Star Daily Challenge!",
+      "score_reward": 1500,
+      "target": 3
+    },
+    {
+      "name": "Repeatable Under Rank 100: Gain XP",
+      "score_reward": 100,
+      "target": 10000
+    },
+    {
+      "name": "Repeatable at Rank 100 or above: Complete a Public Event",
+      "score_reward": 300,
+      "target": 3
+    },
+    {
+      "name": "Collect Brain Fungus",
+      "score_reward": 1000,
+      "target": 25
+    },
+    {
+      "name": "Craft Ballistic Ammo",
+      "score_reward": 1000,
+      "target": 65
+    },
+    {
+      "name": "Craft a Throwable Weapon",
+      "score_reward": 1000,
+      "target": 20
+    },
+    {
+      "name": "Have your Pet deal damage to an Enemy",
+      "score_reward": 1000,
+      "target": 600
+    },
+    {
+      "name": "Kill a Chicken or Thrasher",
+      "score_reward": 1000,
+      "target": 25
+    },
+    {
+      "name": "Plant a Crop in a Workshop or C.A.M.P.",
+      "score_reward": 1000,
+      "target": 25
+    },
+    {
+      "name": "Scrap junk to produce Antiseptic",
+      "score_reward": 1000,
+      "target": 15,
+      "tips": [
+        {
+          "title": "Antiseptics: Junk & Tics Locations with Map",
+          "url": "https://nukaknights.com/articles/antiseptics-junk-and-tics-locations-with-map.html"
+        },
+        {
+          "title": "Tip for all Scrap Junk Challenges",
+          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
+        }
+      ]
+    },
+    {
+      "name": "Scrap junk to produce Gears",
+      "score_reward": 1000,
+      "target": 15,
+      "tips": [
+        {
+          "title": "Tip for all Scrap Junk Challenges",
+          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
+        }
+      ]
+    },
+    {
+      "name": "Take a Picture of a Grafton Monster",
+      "score_reward": 1000,
+      "target": null
+    }
+  ],
+  "generated_at": "2026-12-29T19:54:58.718433337Z",
+  "locale": "en-US",
+  "period_start": "2026-12-29T17:00:00Z",
+  "period_start_local": "2026-12-29T12:00:00-05:00",
+  "reset_at": "2027-01-05T17:00:00Z",
+  "reset_at_local": "2027-01-05T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

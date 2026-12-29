@@ -2,19 +2,6 @@
   "active": [
     {
       "active": true,
-      "ends_at": "2026-12-29T17:00:00Z",
-      "ends_at_local": "2026-12-29T18:00:00+01:00",
-      "starts_at": "2026-12-15T17:00:00Z",
-      "starts_at_local": "2026-12-15T18:00:00+01:00",
-      "tags": [
-        "holiday_scorched",
-        "seasonal_event"
-      ],
-      "title": "Feiertags Verbrannte",
-      "url": "https://nukaknights.com/event/6260987344018992/feiertags-verbrannte/"
-    },
-    {
-      "active": true,
       "ends_at": "2026-12-30T17:00:00Z",
       "ends_at_local": "2026-12-30T18:00:00+01:00",
       "starts_at": "2026-12-28T17:00:00Z",
@@ -26,7 +13,7 @@
       "url": "https://nukaknights.com/event/6260987344018975/minerva-liste-13/"
     }
   ],
-  "generated_at": "2026-12-28T22:23:37.677819611Z",
+  "generated_at": "2026-12-29T19:54:58.718433337Z",
   "locale": "de-DE",
   "schema_version": 1,
   "source": {
@@ -47,6 +34,18 @@
       ],
       "title": "Goldrausch und Doppelmutationen",
       "url": "https://nukaknights.com/event/6260987344019002/goldrausch-und-doppelmutationen/"
+    },
+    {
+      "active": false,
+      "ends_at": "2027-01-06T17:00:00Z",
+      "ends_at_local": "2027-01-06T18:00:00+01:00",
+      "starts_at": "2027-01-04T17:00:00Z",
+      "starts_at_local": "2027-01-04T18:00:00+01:00",
+      "tags": [
+        "minerva"
+      ],
+      "title": "Minerva (Liste 14)",
+      "url": "https://nukaknights.com/event/6260987344018976/minerva-liste-14/"
     },
     {
       "active": false,

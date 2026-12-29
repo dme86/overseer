@@ -16,55 +16,54 @@
       "target": 3
     },
     {
-      "name": "Catch a Fish",
-      "score_reward": 1000,
-      "target": 21,
-      "tips": [
-        {
-          "title": "Fishing: Guide & Datamining of all fish and axolotl",
-          "url": "https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html"
-        },
-        {
-          "title": "Catch Axolotl: All regions & map (incl Gold Axolotl)",
-          "url": "https://nukaknights.com/articles/catch-axolotl-all-regions-and-months-incl-map.html"
-        },
-        {
-          "title": "Seasonal Fish, new local Legend, new Recipes & Challenges (incl Winter)",
-          "url": "https://nukaknights.com/articles/seasonal-fish-new-local-legend-new-recipes-and-challenges.html"
-        }
-      ]
-    },
-    {
-      "name": "Collect Purified Water",
+      "name": "Collect Brain Fungus",
       "score_reward": 1000,
       "target": 25
     },
     {
-      "name": "Collect a Teapot",
+      "name": "Craft Ballistic Ammo",
       "score_reward": 1000,
-      "target": 5,
+      "target": 65
+    },
+    {
+      "name": "Craft a Throwable Weapon",
+      "score_reward": 1000,
+      "target": 20
+    },
+    {
+      "name": "Have your Pet deal damage to an Enemy",
+      "score_reward": 1000,
+      "target": 600
+    },
+    {
+      "name": "Kill a Chicken or Thrasher",
+      "score_reward": 1000,
+      "target": 25
+    },
+    {
+      "name": "Plant a Crop in a Workshop or C.A.M.P.",
+      "score_reward": 1000,
+      "target": 25
+    },
+    {
+      "name": "Scrap junk to produce Antiseptic",
+      "score_reward": 1000,
+      "target": 15,
       "tips": [
         {
-          "title": "Teapot Locations: how to find teapots for challenges",
-          "url": "https://nukaknights.com/articles/teapot-this-is-how-to-find-teapots-for-the-challenges.html"
+          "title": "Antiseptics: Junk & Tics Locations with Map",
+          "url": "https://nukaknights.com/articles/antiseptics-junk-and-tics-locations-with-map.html"
+        },
+        {
+          "title": "Tip for all Scrap Junk Challenges",
+          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
         }
       ]
     },
     {
-      "name": "Collect a Teddy Bear",
+      "name": "Scrap junk to produce Gears",
       "score_reward": 1000,
-      "target": 9,
-      "tips": [
-        {
-          "title": "Teddy Bears: Find teddys at this locations (incl. Map and Instances)",
-          "url": "https://nukaknights.com/articles/teddy-bears-find-teddys-at-this-locations.html"
-        }
-      ]
-    },
-    {
-      "name": "Craft Bulk Aluminum",
-      "score_reward": 1000,
-      "target": 3,
+      "target": 15,
       "tips": [
         {
           "title": "Tip for all Scrap Junk Challenges",
@@ -73,33 +72,17 @@
       ]
     },
     {
-      "name": "Craft Fish Bits",
+      "name": "Take a Picture of a Grafton Monster",
       "score_reward": 1000,
-      "target": 35,
-      "tips": [
-        {
-          "title": "Fishing: Guide & Datamining of all fish and axolotl",
-          "url": "https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html"
-        }
-      ]
-    },
-    {
-      "name": "Cripple a Ghoul's Leg",
-      "score_reward": 1000,
-      "target": 15
-    },
-    {
-      "name": "Travel on foot (KM)",
-      "score_reward": 1000,
-      "target": 50
+      "target": null
     }
   ],
-  "generated_at": "2026-12-22T22:01:29.095519348Z",
+  "generated_at": "2026-12-29T19:54:58.718433337Z",
   "locale": "en-US",
-  "period_start": "2026-12-22T17:00:00Z",
-  "period_start_local": "2026-12-22T12:00:00-05:00",
-  "reset_at": "2026-12-29T17:00:00Z",
-  "reset_at_local": "2026-12-29T12:00:00-05:00",
+  "period_start": "2026-12-29T17:00:00Z",
+  "period_start_local": "2026-12-29T12:00:00-05:00",
+  "reset_at": "2027-01-05T17:00:00Z",
+  "reset_at_local": "2027-01-05T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

@@ -1,0 +1,21 @@
+{
+  "enemies": "Blutadler",
+  "generated_at": "2026-12-29T19:54:58.718433337Z",
+  "locale": "de-DE",
+  "location": "Vault 94",
+  "mode": "Verbindungsgerät",
+  "mutations": [
+    "Tödlicher Blick",
+    "Flink"
+  ],
+  "period_start": "2026-12-29T17:00:00Z",
+  "period_start_local": "2026-12-29T18:00:00+01:00",
+  "reset_at": "2026-12-30T17:00:00Z",
+  "reset_at_local": "2026-12-30T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

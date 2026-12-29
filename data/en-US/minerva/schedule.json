@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:23:37.677819611Z",
+  "generated_at": "2026-12-29T19:54:58.718433337Z",
   "locale": "en-US",
   "schedule": [
     {
@@ -76,8 +76,49 @@
       "big_sale": false,
       "ends_at": "2027-01-06T17:00:00Z",
       "ends_at_local": "2027-01-06T12:00:00-05:00",
-      "inventory_complete": false,
-      "items": [],
+      "inventory_complete": true,
+      "items": [
+        {
+          "name": "Plan: War glaive",
+          "price_gold": 2000
+        },
+        {
+          "name": "Plan: Water well",
+          "price_gold": 563
+        },
+        {
+          "name": "Plan: Floater flamer grenade",
+          "price_gold": 113
+        },
+        {
+          "name": "Plan: Enclave medallion",
+          "price_gold": 750
+        },
+        {
+          "name": "Plan: Hellstorm missile launcher cryo payload",
+          "price_gold": 150
+        },
+        {
+          "name": "Plan: Hellstorm missile launcher napalm payload",
+          "price_gold": 150
+        },
+        {
+          "name": "Plan: Hellstorm missile launcher plasma payload",
+          "price_gold": 150
+        },
+        {
+          "name": "Plan: Medical Malpractice",
+          "price_gold": 1000
+        },
+        {
+          "name": "Plan: Wendigo tube",
+          "price_gold": 1500
+        },
+        {
+          "name": "Plan: Flatwoods Monster Tube",
+          "price_gold": 1500
+        }
+      ],
       "list": 14,
       "location": "Crater",
       "starts_at": "2027-01-04T17:00:00Z",
