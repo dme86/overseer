@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Trinke Nuka-Orange.",
+      "name": "Kaue Kaugummi.",
       "score_reward": 250,
-      "target": 2
+      "target": null
     },
     {
       "name": "Goldstern: Schließe eine tägliche Challenge ab.",
@@ -11,72 +11,66 @@
       "target": 6
     },
     {
-      "name": "Sammle Todeskrallen-Eier.",
+      "name": "Sammle eine Nuka-Grape auf.",
       "score_reward": 250,
-      "target": null
+      "target": 2
     },
     {
-      "name": "Schließe eine Tagesquest ab.",
-      "score_reward": 250,
-      "target": null
-    },
-    {
-      "name": "Töte Insekten.",
-      "score_reward": 250,
-      "target": 5,
-      "tips": [
-        {
-          "title": "Stechflügler Orte inkl Karte in Burning Springs & Appalachia",
-          "url": "https://nukaknights.com/blog/stechfluegler-orte-inkl-karte-in-burning-springs-and-appalachia.html"
-        },
-        {
-          "title": "Insekten: Alle 100% Chance Spawn Orte inkl Karte",
-          "url": "https://nukaknights.com/blog/insekten-alle-100-chance-spawn-orte-inkl-karte.html"
-        },
-        {
-          "title": "Honigbestien: An diesen Orten und Events findet ihr sie",
-          "url": "https://nukaknights.com/blog/honigbestien-an-diesen-orten-und-events-findet-ihr-sie.html"
-        }
-      ]
-    },
-    {
-      "name": "Töte eine Todeskralle.",
+      "name": "Zerstöre einen Aggressotron.",
       "score_reward": 250,
       "target": null,
       "tips": [
         {
-          "title": "Burning Springs: Spawn Karte RAD-Keiler / RAD Skorpione / Todeskrallen / Ogua & Rost Raide...",
-          "url": "https://nukaknights.com/blog/burning-springs-spawn-karte-rad-keiler-rad-skorpione-todeskrallen-ogua-and-rost-raider.html"
+          "title": "Aggressotron - Alle Spawn Orte mit Karte",
+          "url": "https://nukaknights.com/blog/aggressotron-alle-spawn-orte-mit-karte.html"
         }
       ]
     },
     {
-      "name": "Modifiziere ein Rüstungsteil.",
+      "name": "Trinke Nuka-Grape.",
       "score_reward": 250,
-      "target": 5
+      "target": 2
     },
     {
-      "name": "Verwerte Schrott, um Antiseptikum herzustellen.",
+      "name": "Iss einen Fischhappen.",
+      "score_reward": 250,
+      "target": 6,
+      "tips": [
+        {
+          "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
+          "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
+        }
+      ]
+    },
+    {
+      "name": "Erhalte EP.",
+      "score_reward": 250,
+      "target": 2500,
+      "tips": [
+        {
+          "title": "Schneller Leveln, Max EP Buffs, Tipps für Doppel EP Wochenende oder der Spielbrett",
+          "url": "https://nukaknights.com/blog/schneller-und-besser-leveln-solo-and-team-alle-tipps-fuer-das-erfolgreiche-doppel-ep-wochenende.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte einen Gegner in der Skyline-Valley-Region.",
       "score_reward": 250,
       "target": 5,
       "tips": [
         {
-          "title": "Antiseptikum: Schrott & Zecken Orte mit Karte",
-          "url": "https://nukaknights.com/blog/antiseptikum-schrott-and-zecken-orte-mit-karte.html"
-        },
-        {
-          "title": "Tipp für alle Verwerte Schrott Challenges",
-          "url": "https://nukaknights.com/blog/tipp-fuer-alle-verwerte-schrott-challenges.html"
+          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
+          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
         }
       ]
     }
   ],
-  "generated_at": "2026-12-29T19:54:58.718433337Z",
+  "generated_at": "2026-12-30T22:47:30.943059261Z",
   "locale": "de-DE",
-  "period_start": "2026-12-29T17:00:00Z",
-  "period_start_local": "2026-12-29T18:00:00+01:00",
-  "reset_at": "2026-12-30T17:00:00Z",
-  "reset_at_local": "2026-12-30T18:00:00+01:00",
+  "period_start": "2026-12-30T17:00:00Z",
+  "period_start_local": "2026-12-30T18:00:00+01:00",
+  "reset_at": "2026-12-31T17:00:00Z",
+  "reset_at_local": "2026-12-31T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

@@ -1,0 +1,21 @@
+{
+  "enemies": "Robots",
+  "generated_at": "2026-12-30T22:47:30.943059261Z",
+  "locale": "en-US",
+  "location": "Valley Galeria",
+  "mode": "Decryption",
+  "mutations": [
+    "Savage Strike",
+    "Toxic Blood"
+  ],
+  "period_start": "2026-12-30T17:00:00Z",
+  "period_start_local": "2026-12-30T12:00:00-05:00",
+  "reset_at": "2026-12-31T17:00:00Z",
+  "reset_at_local": "2026-12-31T12:00:00-05:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/en/"
+  },
+  "timezone": "America/New_York"
+}

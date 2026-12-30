@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-29T19:54:58.718433337Z",
+  "generated_at": "2026-12-30T22:47:30.943059261Z",
   "locale": "de-DE",
   "offers": [
-    {
-      "active": false,
-      "discount_percent": 50,
-      "ends_at": "2026-12-31T17:00:00Z",
-      "ends_at_local": "2026-12-31T18:00:00+01:00",
-      "item": "Princess Castle Bed",
-      "offer_type": "daily",
-      "price_atoms": 250,
-      "price_text": "250 (50% off!)",
-      "section": "",
-      "starts_at": "2026-12-30T17:00:00Z",
-      "starts_at_local": "2026-12-30T18:00:00+01:00",
-      "subsection": "Week of December 29"
-    },
     {
       "active": false,
       "discount_percent": 50,

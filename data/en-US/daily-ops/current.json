@@ -1,17 +1,17 @@
 {
-  "enemies": "Blood Eagles",
-  "generated_at": "2026-12-29T19:54:58.718433337Z",
+  "enemies": "Robots",
+  "generated_at": "2026-12-30T22:47:30.943059261Z",
   "locale": "en-US",
-  "location": "Vault 94",
-  "mode": "Uplink",
+  "location": "Valley Galeria",
+  "mode": "Decryption",
   "mutations": [
-    "Piercing Gaze",
-    "Swift-Footed"
+    "Savage Strike",
+    "Toxic Blood"
   ],
-  "period_start": "2026-12-29T17:00:00Z",
-  "period_start_local": "2026-12-29T12:00:00-05:00",
-  "reset_at": "2026-12-30T17:00:00Z",
-  "reset_at_local": "2026-12-30T12:00:00-05:00",
+  "period_start": "2026-12-30T17:00:00Z",
+  "period_start_local": "2026-12-30T12:00:00-05:00",
+  "reset_at": "2026-12-31T17:00:00Z",
+  "reset_at_local": "2026-12-31T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

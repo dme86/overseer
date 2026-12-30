@@ -1,31 +1,6 @@
 {
   "schema_version": 1,
   "links": {
-    "[\"de-DE\",\"item\",\"bauplan: plasmaschneider\"]": {
-      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
-      "title": "Plasma cutter",
-      "checked_at": "2026-12-06T23:27:21.213Z"
-    },
-    "[\"en-US\",\"enemy\",\"blood eagles\"]": {
-      "url": "https://fallout.fandom.com/wiki/Blood_Eagles",
-      "title": "Blood Eagles",
-      "checked_at": "2026-12-12T22:04:20.173Z"
-    },
-    "[\"en-US\",\"item\",\"plan: bos medallion\"]": {
-      "url": "https://fallout.fandom.com/wiki/Plan:_BoS_medallion",
-      "title": "Plan: BoS medallion",
-      "checked_at": "2026-12-22T22:01:33.500Z"
-    },
-    "[\"en-US\",\"item\",\"plan: brotherhood recon jet pack\"]": {
-      "url": "https://fallout.fandom.com/wiki/Plan:_Brotherhood_recon_jet_pack",
-      "title": "Plan: Brotherhood recon jet pack",
-      "checked_at": "2026-12-22T22:01:33.500Z"
-    },
-    "[\"en-US\",\"item\",\"plan: emmett mountain disposal signs\"]": {
-      "url": "https://fallout.fandom.com/wiki/Plan:_Emmett_Mountain_Disposal_signs",
-      "title": "Plan: Emmett Mountain Disposal signs",
-      "checked_at": "2026-12-22T22:01:33.500Z"
-    },
     "[\"en-US\",\"item\",\"plan: enclave medallion\"]": {
       "url": "https://fallout.fandom.com/wiki/Plan:_Enclave_medallion",
       "title": "Plan: Enclave medallion",
@@ -35,31 +10,6 @@
       "url": "https://fallout.fandom.com/wiki/Plan:_Floater_flamer_grenade",
       "title": "Plan: Floater flamer grenade",
       "checked_at": "2026-12-29T19:55:03.340Z"
-    },
-    "[\"en-US\",\"item\",\"plan: gauss minigun\"]": {
-      "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_minigun",
-      "title": "Plan: Gauss minigun",
-      "checked_at": "2026-12-22T22:01:33.500Z"
-    },
-    "[\"en-US\",\"item\",\"plan: gauss pistol hardened receiver\"]": {
-      "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_pistol_hardened_receiver",
-      "title": "Plan: Gauss pistol hardened receiver",
-      "checked_at": "2026-12-22T22:01:33.500Z"
-    },
-    "[\"en-US\",\"item\",\"plan: gauss pistol suppressed barrel\"]": {
-      "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_pistol_suppressed_barrel",
-      "title": "Plan: Gauss pistol suppressed barrel",
-      "checked_at": "2026-12-22T22:01:33.500Z"
-    },
-    "[\"en-US\",\"item\",\"plan: gauss pistol vicious receiver\"]": {
-      "url": "https://fallout.fandom.com/wiki/Plan:_Gauss_pistol_vicious_receiver",
-      "title": "Plan: Gauss pistol vicious receiver",
-      "checked_at": "2026-12-22T22:01:33.500Z"
-    },
-    "[\"en-US\",\"item\",\"plan: hello neon sign\"]": {
-      "url": "https://fallout.fandom.com/wiki/Plan:_Hello_neon_sign",
-      "title": "Plan: Hello neon sign",
-      "checked_at": "2026-12-22T22:01:33.500Z"
     },
     "[\"en-US\",\"item\",\"plan: hellstorm missile launcher cryo payload\"]": {
       "url": "https://fallout.fandom.com/wiki/Plan:_Hellstorm_missile_launcher_cryo_payload",
@@ -81,11 +31,6 @@
       "title": "Plan: Medical Malpractice",
       "checked_at": "2026-12-29T19:55:03.340Z"
     },
-    "[\"en-US\",\"item\",\"plan: plasma cutter\"]": {
-      "url": "https://fallout.fandom.com/wiki/Plasma_cutter",
-      "title": "Plasma cutter",
-      "checked_at": "2026-12-06T23:27:21.213Z"
-    },
     "[\"en-US\",\"item\",\"plan: war glaive\"]": {
       "url": "https://fallout.fandom.com/wiki/Plan:_War_glaive",
       "title": "Plan: War glaive",
@@ -100,11 +45,6 @@
       "url": "https://fallout.fandom.com/wiki/Plan:_Wendigo_tube",
       "title": "Plan: Wendigo tube",
       "checked_at": "2026-12-29T19:55:03.340Z"
-    },
-    "[\"en-US\",\"location\",\"vault 94\"]": {
-      "url": "https://fallout.fandom.com/wiki/Vault_94",
-      "title": "Vault 94",
-      "checked_at": "2026-12-08T01:56:49.885Z"
     }
   }
 }

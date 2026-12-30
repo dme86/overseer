@@ -1,19 +1,6 @@
 {
-  "active": [
-    {
-      "active": true,
-      "ends_at": "2026-12-30T17:00:00Z",
-      "ends_at_local": "2026-12-30T12:00:00-05:00",
-      "starts_at": "2026-12-28T17:00:00Z",
-      "starts_at_local": "2026-12-28T12:00:00-05:00",
-      "tags": [
-        "minerva"
-      ],
-      "title": "Minerva (List 13)",
-      "url": "https://nukaknights.com/events/6260987344018975/minerva-list-13/"
-    }
-  ],
-  "generated_at": "2026-12-29T19:54:58.718433337Z",
+  "active": [],
+  "generated_at": "2026-12-30T22:47:30.943059261Z",
   "locale": "en-US",
   "schema_version": 1,
   "source": {

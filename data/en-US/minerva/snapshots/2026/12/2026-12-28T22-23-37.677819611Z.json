@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-12-28T22:23:37.677819611Z",
+  "locale": "en-US",
+  "sale": {
+    "active": true,
+    "big_sale": false,
+    "ends_at": "2026-12-30T17:00:00Z",
+    "ends_at_local": "2026-12-30T12:00:00-05:00",
+    "inventory_complete": true,
+    "items": [
+      {
+        "name": "Plan: Gauss minigun",
+        "price_gold": 563
+      },
+      {
+        "name": "Plan: Gauss pistol suppressed barrel",
+        "price_gold": 113
+      },
+      {
+        "name": "Plan: Gauss pistol vicious receiver",
+        "price_gold": 150
+      },
+      {
+        "name": "Plan: Gauss pistol hardened receiver",
+        "price_gold": 150
+      },
+      {
+        "name": "Plan: Plasma cutter",
+        "price_gold": 2000
+      },
+      {
+        "name": "Plan: Emmett Mountain Disposal signs",
+        "price_gold": 750
+      },
+      {
+        "name": "Plan: Hello neon sign",
+        "price_gold": 750
+      },
+      {
+        "name": "Plan: BoS medallion",
+        "price_gold": 750
+      },
+      {
+        "name": "Plan: Brotherhood recon jet pack",
+        "price_gold": 1500
+      },
+      {
+        "name": "Plan: Steel Bust",
+        "price_gold": 375
+      },
+      {
+        "name": "Plan: Foundry Smelter",
+        "price_gold": 750
+      },
+      {
+        "name": "Plan: Caged Bulb Lights",
+        "price_gold": 150
+      },
+      {
+        "name": "Plan: Burrows Signs",
+        "price_gold": 150
+      },
+      {
+        "name": "Plan: Valley Galleria Signs",
+        "price_gold": 150
+      }
+    ],
+    "list": 13,
+    "location": "Foundation",
+    "starts_at": "2026-12-28T17:00:00Z",
+    "starts_at_local": "2026-12-28T12:00:00-05:00"
+  },
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/minerva-dates-inventory.html"
+  },
+  "timezone": "America/New_York"
+}

@@ -1,0 +1,80 @@
+{
+  "challenges": [
+    {
+      "name": "Kaue Kaugummi.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Sammle eine Nuka-Grape auf.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Zerstöre einen Aggressotron.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Aggressotron - Alle Spawn Orte mit Karte",
+          "url": "https://nukaknights.com/blog/aggressotron-alle-spawn-orte-mit-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Trinke Nuka-Grape.",
+      "score_reward": 250,
+      "target": 2
+    },
+    {
+      "name": "Iss einen Fischhappen.",
+      "score_reward": 250,
+      "target": 6,
+      "tips": [
+        {
+          "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
+          "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
+        }
+      ]
+    },
+    {
+      "name": "Erhalte EP.",
+      "score_reward": 250,
+      "target": 2500,
+      "tips": [
+        {
+          "title": "Schneller Leveln, Max EP Buffs, Tipps für Doppel EP Wochenende oder der Spielbrett",
+          "url": "https://nukaknights.com/blog/schneller-und-besser-leveln-solo-and-team-alle-tipps-fuer-das-erfolgreiche-doppel-ep-wochenende.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte einen Gegner in der Skyline-Valley-Region.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
+          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-30T22:47:30.943059261Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-30T17:00:00Z",
+  "period_start_local": "2026-12-30T18:00:00+01:00",
+  "reset_at": "2026-12-31T17:00:00Z",
+  "reset_at_local": "2026-12-31T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

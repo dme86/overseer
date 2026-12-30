@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Drink Nuka-Orange",
+      "name": "Chew some Bubblegum",
       "score_reward": 250,
-      "target": 2
+      "target": null
     },
     {
       "name": "Gold Star: Complete a Daily Challenge",
@@ -11,72 +11,66 @@
       "target": 6
     },
     {
-      "name": "Collect Deathclaw eggs",
+      "name": "Collect a Nuka-Grape",
       "score_reward": 250,
-      "target": null
+      "target": 2
     },
     {
-      "name": "Complete a Daily Quest",
-      "score_reward": 250,
-      "target": null
-    },
-    {
-      "name": "Kill Insects",
-      "score_reward": 250,
-      "target": 5,
-      "tips": [
-        {
-          "title": "Stingwing Locations incl Map in Burning Springs & Appalachia",
-          "url": "https://nukaknights.com/articles/stingwing-locations-incl-map-in-burning-springs-and-appalachia.html"
-        },
-        {
-          "title": "Insects: All 100% Chance Spawn Locations incl Map",
-          "url": "https://nukaknights.com/articles/insects-all-100-chance-spawn-locations-incl-map.html"
-        },
-        {
-          "title": "Honey beasts: Find them on these locations and events",
-          "url": "https://nukaknights.com/articles/honey-beasts-find-them-on-these-locations-and-events.html"
-        }
-      ]
-    },
-    {
-      "name": "Kill a Deathclaw",
+      "name": "Destroy an Assaultron",
       "score_reward": 250,
       "target": null,
       "tips": [
         {
-          "title": "Burning Springs Spawn Map Radhogs / RAD Scorpions / Deathclaws / Ogua & Rust Raiders",
-          "url": "https://nukaknights.com/articles/burning-springs-spawn-map-radhogs-rad-scorpions-deathclaws-ogua-and-rust-raiders.html"
+          "title": "Assaultron - All Spawn Locations with Map",
+          "url": "https://nukaknights.com/articles/assaultron-all-spawn-locations-with-map.html"
         }
       ]
     },
     {
-      "name": "Mod a piece of Armor",
+      "name": "Drink Nuka-Grape",
       "score_reward": 250,
-      "target": 5
+      "target": 2
     },
     {
-      "name": "Scrap junk to produce Antiseptic",
+      "name": "Eat a Fish Bit",
+      "score_reward": 250,
+      "target": 6,
+      "tips": [
+        {
+          "title": "Fishing: Guide & Datamining of all fish and axolotl",
+          "url": "https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html"
+        }
+      ]
+    },
+    {
+      "name": "Gain XP",
+      "score_reward": 250,
+      "target": 2500,
+      "tips": [
+        {
+          "title": "Faster level up, Max XP Buffs,Tips for Double XP Weekend or Scoreboard",
+          "url": "https://nukaknights.com/articles/faster-and-better-leveling-solo-and-team-all-tips-for-a-successful-double-xp-weekend.html"
+        }
+      ]
+    },
+    {
+      "name": "Kill an Enemy in the Skyline Valley Region",
       "score_reward": 250,
       "target": 5,
       "tips": [
         {
-          "title": "Antiseptics: Junk & Tics Locations with Map",
-          "url": "https://nukaknights.com/articles/antiseptics-junk-and-tics-locations-with-map.html"
-        },
-        {
-          "title": "Tip for all Scrap Junk Challenges",
-          "url": "https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html"
+          "title": "Burning Springs: Map with all locations, regions & no-camp zones",
+          "url": "https://nukaknights.com/articles/burning-springs-map-with-all-locations-regions-and-no-camp-zones.html"
         }
       ]
     }
   ],
-  "generated_at": "2026-12-29T19:54:58.718433337Z",
+  "generated_at": "2026-12-30T22:47:30.943059261Z",
   "locale": "en-US",
-  "period_start": "2026-12-29T17:00:00Z",
-  "period_start_local": "2026-12-29T12:00:00-05:00",
-  "reset_at": "2026-12-30T17:00:00Z",
-  "reset_at_local": "2026-12-30T12:00:00-05:00",
+  "period_start": "2026-12-30T17:00:00Z",
+  "period_start_local": "2026-12-30T12:00:00-05:00",
+  "reset_at": "2026-12-31T17:00:00Z",
+  "reset_at_local": "2026-12-31T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
