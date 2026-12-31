@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Chew some Bubblegum",
+      "name": "Eat a Cooked Meal in a Teammate's C.A.M.P.",
       "score_reward": 250,
-      "target": null
+      "target": 5
     },
     {
       "name": "Gold Star: Complete a Daily Challenge",
@@ -11,66 +11,66 @@
       "target": 6
     },
     {
-      "name": "Collect a Nuka-Grape",
-      "score_reward": 250,
-      "target": 2
-    },
-    {
-      "name": "Destroy an Assaultron",
+      "name": "Complete an Event or Activity while Wearing a Costume",
       "score_reward": 250,
       "target": null,
       "tips": [
         {
-          "title": "Assaultron - All Spawn Locations with Map",
-          "url": "https://nukaknights.com/articles/assaultron-all-spawn-locations-with-map.html"
+          "title": "Costume: What counts as costume? Here is a complete list",
+          "url": "https://nukaknights.com/articles/costume-what-counts-as-costume-check-out-this-complete-list.html"
         }
       ]
     },
     {
-      "name": "Drink Nuka-Grape",
+      "name": "Consume an Alcoholic Beverage while on a Team and Wearing a Costume",
       "score_reward": 250,
-      "target": 2
-    },
-    {
-      "name": "Eat a Fish Bit",
-      "score_reward": 250,
-      "target": 6,
+      "target": 10,
       "tips": [
         {
-          "title": "Fishing: Guide & Datamining of all fish and axolotl",
-          "url": "https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html"
+          "title": "Costume: What counts as costume? Here is a complete list",
+          "url": "https://nukaknights.com/articles/costume-what-counts-as-costume-check-out-this-complete-list.html"
         }
       ]
     },
     {
-      "name": "Gain XP",
+      "name": "Kill a Creature while Wearing a Costume",
       "score_reward": 250,
-      "target": 2500,
+      "target": 10,
       "tips": [
         {
-          "title": "Faster level up, Max XP Buffs,Tips for Double XP Weekend or Scoreboard",
-          "url": "https://nukaknights.com/articles/faster-and-better-leveling-solo-and-team-all-tips-for-a-successful-double-xp-weekend.html"
+          "title": "Costume: What counts as costume? Here is a complete list",
+          "url": "https://nukaknights.com/articles/costume-what-counts-as-costume-check-out-this-complete-list.html"
         }
       ]
     },
     {
-      "name": "Kill an Enemy in the Skyline Valley Region",
+      "name": "Kill a Super Mutant",
       "score_reward": 250,
       "target": 5,
       "tips": [
         {
-          "title": "Burning Springs: Map with all locations, regions & no-camp zones",
-          "url": "https://nukaknights.com/articles/burning-springs-map-with-all-locations-regions-and-no-camp-zones.html"
+          "title": "Super Mutant Spawns: All Locations incl. Map",
+          "url": "https://nukaknights.com/articles/super-mutant-spawns-all-locations-incl-map.html"
         }
       ]
+    },
+    {
+      "name": "Use Photomode in a Teammate's C.A.M.P.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Use an Emote while your Pet is deployed",
+      "score_reward": 250,
+      "target": null
     }
   ],
-  "generated_at": "2026-12-30T22:47:30.943059261Z",
+  "generated_at": "2026-12-31T22:41:03.451840579Z",
   "locale": "en-US",
-  "period_start": "2026-12-30T17:00:00Z",
-  "period_start_local": "2026-12-30T12:00:00-05:00",
-  "reset_at": "2026-12-31T17:00:00Z",
-  "reset_at_local": "2026-12-31T12:00:00-05:00",
+  "period_start": "2026-12-31T17:00:00Z",
+  "period_start_local": "2026-12-31T12:00:00-05:00",
+  "reset_at": "2027-01-01T17:00:00Z",
+  "reset_at_local": "2027-01-01T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

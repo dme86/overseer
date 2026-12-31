@@ -1,17 +1,17 @@
 {
-  "enemies": "Robots",
-  "generated_at": "2026-12-30T22:47:30.943059261Z",
+  "enemies": "Mothman Cultists",
+  "generated_at": "2026-12-31T22:41:03.451840579Z",
   "locale": "en-US",
-  "location": "Valley Galeria",
-  "mode": "Decryption",
+  "location": "Watoga Raider Arena",
+  "mode": "Uplink",
   "mutations": [
-    "Savage Strike",
-    "Toxic Blood"
+    "Piercing Gaze",
+    "Swift-Footed"
   ],
-  "period_start": "2026-12-30T17:00:00Z",
-  "period_start_local": "2026-12-30T12:00:00-05:00",
-  "reset_at": "2026-12-31T17:00:00Z",
-  "reset_at_local": "2026-12-31T12:00:00-05:00",
+  "period_start": "2026-12-31T17:00:00Z",
+  "period_start_local": "2026-12-31T12:00:00-05:00",
+  "reset_at": "2027-01-01T17:00:00Z",
+  "reset_at_local": "2027-01-01T12:00:00-05:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",

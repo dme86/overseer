@@ -1,16 +1,7 @@
 {
-  "active": [],
-  "generated_at": "2026-12-30T22:47:30.943059261Z",
-  "locale": "en-US",
-  "schema_version": 1,
-  "source": {
-    "provider": "Nuka Knights",
-    "url": "https://nukaknights.com/events-calendar.html"
-  },
-  "timezone": "America/New_York",
-  "upcoming": [
+  "active": [
     {
-      "active": false,
+      "active": true,
       "ends_at": "2027-01-04T17:00:00Z",
       "ends_at_local": "2027-01-04T12:00:00-05:00",
       "starts_at": "2026-12-31T17:00:00Z",
@@ -21,7 +12,17 @@
       ],
       "title": "Gold Rush and Double Mutations",
       "url": "https://nukaknights.com/events/6260987344019002/gold-rush-and-double-mutations/"
-    },
+    }
+  ],
+  "generated_at": "2026-12-31T22:41:03.451840579Z",
+  "locale": "en-US",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/events-calendar.html"
+  },
+  "timezone": "America/New_York",
+  "upcoming": [
     {
       "active": false,
       "ends_at": "2027-01-06T17:00:00Z",

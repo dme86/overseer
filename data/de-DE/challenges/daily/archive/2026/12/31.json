@@ -1,0 +1,80 @@
+{
+  "challenges": [
+    {
+      "name": "Iss eine gekochte Mahlzeit im C.A.M.P. eines Teammitglieds.",
+      "score_reward": 250,
+      "target": 5
+    },
+    {
+      "name": "Goldstern: Schließe eine tägliche Challenge ab.",
+      "score_reward": 1000,
+      "target": 6
+    },
+    {
+      "name": "Schließe ein Event oder eine Aktivität ab, während du ein Kostüm trägst.",
+      "score_reward": 250,
+      "target": null,
+      "tips": [
+        {
+          "title": "Kostüme: Was zählt alles? Eine vollständige Liste",
+          "url": "https://nukaknights.com/blog/kostueme-was-zaehlt-alles-eine-vollstaendige-liste.html"
+        }
+      ]
+    },
+    {
+      "name": "Trinke ein alkoholisches Getränk, während du einem Team angehörst und ein Kostüm trägst.",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Kostüme: Was zählt alles? Eine vollständige Liste",
+          "url": "https://nukaknights.com/blog/kostueme-was-zaehlt-alles-eine-vollstaendige-liste.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte eine Kreatur, während du ein Kostüm trägst.",
+      "score_reward": 250,
+      "target": 10,
+      "tips": [
+        {
+          "title": "Kostüme: Was zählt alles? Eine vollständige Liste",
+          "url": "https://nukaknights.com/blog/kostueme-was-zaehlt-alles-eine-vollstaendige-liste.html"
+        }
+      ]
+    },
+    {
+      "name": "Töte einen Supermutanten.",
+      "score_reward": 250,
+      "target": 5,
+      "tips": [
+        {
+          "title": "Supermutanten Spawns: Alle Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/supermutanten-spawns-alle-orte-inkl-karte.html"
+        }
+      ]
+    },
+    {
+      "name": "Benutze den Fotomodus im C.A.M.P. eines Teammitglieds.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Benutze ein Emote, während dein Haustier im Einsatz ist.",
+      "score_reward": 250,
+      "target": null
+    }
+  ],
+  "generated_at": "2026-12-31T22:41:03.451840579Z",
+  "locale": "de-DE",
+  "period_start": "2026-12-31T17:00:00Z",
+  "period_start_local": "2026-12-31T18:00:00+01:00",
+  "reset_at": "2027-01-01T17:00:00Z",
+  "reset_at_local": "2027-01-01T18:00:00+01:00",
+  "schema_version": 1,
+  "source": {
+    "provider": "Nuka Knights",
+    "url": "https://nukaknights.com/"
+  },
+  "timezone": "Europe/Berlin"
+}

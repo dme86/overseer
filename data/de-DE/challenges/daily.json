@@ -1,9 +1,9 @@
 {
   "challenges": [
     {
-      "name": "Kaue Kaugummi.",
+      "name": "Iss eine gekochte Mahlzeit im C.A.M.P. eines Teammitglieds.",
       "score_reward": 250,
-      "target": null
+      "target": 5
     },
     {
       "name": "Goldstern: Schließe eine tägliche Challenge ab.",
@@ -11,66 +11,66 @@
       "target": 6
     },
     {
-      "name": "Sammle eine Nuka-Grape auf.",
-      "score_reward": 250,
-      "target": 2
-    },
-    {
-      "name": "Zerstöre einen Aggressotron.",
+      "name": "Schließe ein Event oder eine Aktivität ab, während du ein Kostüm trägst.",
       "score_reward": 250,
       "target": null,
       "tips": [
         {
-          "title": "Aggressotron - Alle Spawn Orte mit Karte",
-          "url": "https://nukaknights.com/blog/aggressotron-alle-spawn-orte-mit-karte.html"
+          "title": "Kostüme: Was zählt alles? Eine vollständige Liste",
+          "url": "https://nukaknights.com/blog/kostueme-was-zaehlt-alles-eine-vollstaendige-liste.html"
         }
       ]
     },
     {
-      "name": "Trinke Nuka-Grape.",
+      "name": "Trinke ein alkoholisches Getränk, während du einem Team angehörst und ein Kostüm trägst.",
       "score_reward": 250,
-      "target": 2
-    },
-    {
-      "name": "Iss einen Fischhappen.",
-      "score_reward": 250,
-      "target": 6,
+      "target": 10,
       "tips": [
         {
-          "title": "Angeln: Guide & Datamining aller Fische & Axolotl",
-          "url": "https://nukaknights.com/blog/angeln-guide-and-datamining-aller-fische-and-axolotl.html"
+          "title": "Kostüme: Was zählt alles? Eine vollständige Liste",
+          "url": "https://nukaknights.com/blog/kostueme-was-zaehlt-alles-eine-vollstaendige-liste.html"
         }
       ]
     },
     {
-      "name": "Erhalte EP.",
+      "name": "Töte eine Kreatur, während du ein Kostüm trägst.",
       "score_reward": 250,
-      "target": 2500,
+      "target": 10,
       "tips": [
         {
-          "title": "Schneller Leveln, Max EP Buffs, Tipps für Doppel EP Wochenende oder der Spielbrett",
-          "url": "https://nukaknights.com/blog/schneller-und-besser-leveln-solo-and-team-alle-tipps-fuer-das-erfolgreiche-doppel-ep-wochenende.html"
+          "title": "Kostüme: Was zählt alles? Eine vollständige Liste",
+          "url": "https://nukaknights.com/blog/kostueme-was-zaehlt-alles-eine-vollstaendige-liste.html"
         }
       ]
     },
     {
-      "name": "Töte einen Gegner in der Skyline-Valley-Region.",
+      "name": "Töte einen Supermutanten.",
       "score_reward": 250,
       "target": 5,
       "tips": [
         {
-          "title": "Burning Springs: Karte mit allen Orten, Regionen & No-Camp Zones",
-          "url": "https://nukaknights.com/blog/burning-springs-karte-mit-allen-orten-regionen-and-no-camp-zones.html"
+          "title": "Supermutanten Spawns: Alle Orte inkl Karte",
+          "url": "https://nukaknights.com/blog/supermutanten-spawns-alle-orte-inkl-karte.html"
         }
       ]
+    },
+    {
+      "name": "Benutze den Fotomodus im C.A.M.P. eines Teammitglieds.",
+      "score_reward": 250,
+      "target": null
+    },
+    {
+      "name": "Benutze ein Emote, während dein Haustier im Einsatz ist.",
+      "score_reward": 250,
+      "target": null
     }
   ],
-  "generated_at": "2026-12-30T22:47:30.943059261Z",
+  "generated_at": "2026-12-31T22:41:03.451840579Z",
   "locale": "de-DE",
-  "period_start": "2026-12-30T17:00:00Z",
-  "period_start_local": "2026-12-30T18:00:00+01:00",
-  "reset_at": "2026-12-31T17:00:00Z",
-  "reset_at_local": "2026-12-31T18:00:00+01:00",
+  "period_start": "2026-12-31T17:00:00Z",
+  "period_start_local": "2026-12-31T18:00:00+01:00",
+  "reset_at": "2027-01-01T17:00:00Z",
+  "reset_at_local": "2027-01-01T18:00:00+01:00",
   "schema_version": 1,
   "source": {
     "provider": "Nuka Knights",
